@@ -1,0 +1,6 @@
+Scenario,Distance (m),Angle (deg),Predicted xG
+Close-range shot,4.2,82.14,0.6722
+Penalty,11.0,36.81,0.6374
+Long-range shot,36.75,11.37,0.0317
+Tight-angle shot,24.37,3.79,0.0467
+Header after cross,10.5,38.43,0.1494
