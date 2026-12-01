@@ -1,0 +1,19 @@
+version: '3.8'
+
+services:
+  neo4j:
+    image: neo4j:5.15.0-community
+    container_name: footmind-neo4j
+    ports:
+      - "7474:7474" # Port pour l'interface web (Neo4j Browser)
+      - "7687:7687" # Port pour la connexion Bolt (Python driver)
+    environment:
+      - NEO4J_AUTH=neo4j/password123 # Mot de passe par défaut (à changer dans .env)
+      - NEO4J_PLUGINS=["apoc"] # Plugin APOC utile pour les requêtes avancées
+    volumes:
+      - neo4j_data:/data
+      - neo4j_logs:/logs
+
+volumes:
+  neo4j_data:
+  neo4j_logs:

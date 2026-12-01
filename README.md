@@ -541,7 +541,6 @@ NEO4J_PASSWORD=YOUR_PASSWORD
 ADMIN_PASSWORD=YOUR_ADMIN_PASSWORD
 ```
 
-Never commit the `.env` file to GitHub.
 
 ### Step 5 — Start Neo4j
 
