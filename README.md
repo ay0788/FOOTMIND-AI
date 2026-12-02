@@ -231,6 +231,8 @@ Planned methods include:
 predict_xg(shot_features) -> float
 ```
 
+See the [xG inference contract](docs/ml_contract.md) for the input schema, pinned ML dependencies, and a Streamlit example.
+
 The selected preprocessing pipeline and trained model will be serialized in:
 
 ```text
@@ -465,7 +467,7 @@ The repository structure includes both initialized files and planned deliverable
 
 ### Prerequisites
 
-- Python 3.11 or 3.12.
+- Python 3.12 for the pinned ML environment and saved models.
 - Git.
 - Docker Desktop.
 - A compatible code editor.

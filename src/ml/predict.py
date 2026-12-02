@@ -2,7 +2,10 @@
 
 import json
 
+from collections.abc import Mapping
+from decimal import Decimal
 from functools import lru_cache
+from numbers import Real
 
 import numpy as np
 import pandas as pd
@@ -44,10 +47,13 @@ def load_model():
     return model, metadata
 
 
-def predict_xg(shot_features: dict) -> float:
+def predict_xg(shot_features: Mapping[str, object]) -> float:
     """
     Estimate Understat-style xG for a new shot.
     """
+
+    if not isinstance(shot_features, Mapping):
+        raise ValueError("Shot features must be a mapping")
 
     required = {
 
@@ -59,12 +65,12 @@ def predict_xg(shot_features: dict) -> float:
 
     }
 
-    missing = required - set(shot_features)
+    missing = required.difference(shot_features)
 
     if missing:
 
         raise ValueError(
-            f"Missing input fields: {missing}"
+            f"Missing input fields: {', '.join(sorted(missing))}"
         )
 
     row = {}
@@ -73,23 +79,21 @@ def predict_xg(shot_features: dict) -> float:
 
     for column in ["x", "y", "minute"]:
 
+        value = shot_features[column]
+        if isinstance(value, (bool, np.bool_)) or not isinstance(value, (Real, Decimal, str)):
+            raise ValueError(f"{column} must be a finite number")
+
         try:
 
-            row[column] = float(
-                shot_features[column]
-            )
+            row[column] = float(value)
 
-        except (ValueError, TypeError):
+        except (ValueError, TypeError, OverflowError):
 
-            raise ValueError(
-                f"Invalid value for {column}"
-            ) from None
+            raise ValueError(f"{column} must be a finite number") from None
 
         if not np.isfinite(row[column]):
 
-            raise ValueError(
-                f"Invalid value for {column}"
-            )
+            raise ValueError(f"{column} must be a finite number")
 
     if not 0 <= row["x"] <= 1:
 
@@ -104,7 +108,7 @@ def predict_xg(shot_features: dict) -> float:
         and row["minute"].is_integer()
     ):
 
-        raise ValueError("Invalid shot minute")
+        raise ValueError("minute must be an integer between 0 and 130")
 
     # Calculate derived features
 
@@ -145,7 +149,7 @@ def predict_xg(shot_features: dict) -> float:
         if value not in metadata["categories"][column]:
 
             raise ValueError(
-                f"Invalid {column}: {value}"
+                f"Unsupported category for {column}: {value!r}"
             )
 
         row[column] = value
