@@ -1,0 +1,784 @@
+{
+  "best_model": "GAM fractionnaire",
+  "target": "understat_xg",
+  "features": [
+    "x",
+    "y",
+    "distance",
+    "angle",
+    "minute",
+    "situation",
+    "shot_type",
+    "last_action"
+  ],
+  "used_features": [
+    "distance",
+    "angle",
+    "minute",
+    "situation",
+    "shot_type",
+    "last_action"
+  ],
+  "categories": {
+    "situation": [
+      "DirectFreekick",
+      "FromCorner",
+      "OpenPlay",
+      "Penalty",
+      "SetPiece"
+    ],
+    "shot_type": [
+      "Head",
+      "LeftFoot",
+      "OtherBodyPart",
+      "RightFoot"
+    ],
+    "last_action": [
+      "Aerial",
+      "BallRecovery",
+      "BallTouch",
+      "Chipped",
+      "Clearance",
+      "Cross",
+      "Dispossessed",
+      "Foul",
+      "HeadPass",
+      "Interception",
+      "LayOff",
+      "Pass",
+      "Rebound",
+      "Standard",
+      "Tackle",
+      "TakeOn",
+      "Throughball",
+      "Unknown"
+    ]
+  },
+  "sklearn_version": "1.9.1",
+  "random_state": 42,
+  "train_shots": 1180,
+  "train_matches": 293,
+  "minute_min": 0,
+  "minute_max": 102,
+  "selected_configuration": {
+    "config": 8,
+    "knots": 3,
+    "C": 10.0,
+    "fold_scores": [
+      {
+        "rmse": 0.08192022753174003,
+        "mae": 0.0494610369054506,
+        "r2": 0.7278374958592826
+      },
+      {
+        "rmse": 0.0939467867451688,
+        "mae": 0.05256926283427654,
+        "r2": 0.6713580605980469
+      },
+      {
+        "rmse": 0.09105794909529896,
+        "mae": 0.051563708264849156,
+        "r2": 0.6630266185139069
+      },
+      {
+        "rmse": 0.07499580614279813,
+        "mae": 0.04345732363340073,
+        "r2": 0.7803367178282806
+      },
+      {
+        "rmse": 0.09076414061264336,
+        "mae": 0.050934598107072154,
+        "r2": 0.5256010045726883
+      }
+    ],
+    "rmse": 0.08653698202552987,
+    "mae": 0.04959718594900983,
+    "r2": 0.6736319794744411
+  },
+  "selection_cv": [
+    {
+      "config": 6,
+      "knots": 3,
+      "C": 0.1,
+      "fold_scores": [
+        {
+          "rmse": 0.12055599827927742,
+          "mae": 0.0833067057714421,
+          "r2": 0.41058166717718936
+        },
+        {
+          "rmse": 0.1277102816379096,
+          "mae": 0.08568119376648205,
+          "r2": 0.3926894172973968
+        },
+        {
+          "rmse": 0.1203413534947933,
+          "mae": 0.08050428575345023,
+          "r2": 0.41144148039538686
+        },
+        {
+          "rmse": 0.12638438423370782,
+          "mae": 0.08594407901189663,
+          "r2": 0.3761641244626537
+        },
+        {
+          "rmse": 0.10277405278073967,
+          "mae": 0.07810549533444032,
+          "r2": 0.39174998771089964
+        }
+      ],
+      "rmse": 0.11955321408528556,
+      "mae": 0.08270835192754226,
+      "r2": 0.39652533540870527
+    },
+    {
+      "config": 7,
+      "knots": 3,
+      "C": 1.0,
+      "fold_scores": [
+        {
+          "rmse": 0.08683947518070519,
+          "mae": 0.055621566010776766,
+          "r2": 0.6941697972443204
+        },
+        {
+          "rmse": 0.09144588811517139,
+          "mae": 0.05664544443153107,
+          "r2": 0.68862231324433
+        },
+        {
+          "rmse": 0.09403531091658852,
+          "mae": 0.056521128001939064,
+          "r2": 0.6406300188607189
+        },
+        {
+          "rmse": 0.08339412837479124,
+          "mae": 0.052336989735101924,
+          "r2": 0.7283845557662911
+        },
+        {
+          "rmse": 0.08994786061729738,
+          "mae": 0.056814609204164396,
+          "r2": 0.5340955728118816
+        }
+      ],
+      "rmse": 0.08913253264091073,
+      "mae": 0.055587947476702634,
+      "r2": 0.6571804515855084
+    },
+    {
+      "config": 8,
+      "knots": 3,
+      "C": 10.0,
+      "fold_scores": [
+        {
+          "rmse": 0.08192022753174003,
+          "mae": 0.0494610369054506,
+          "r2": 0.7278374958592826
+        },
+        {
+          "rmse": 0.0939467867451688,
+          "mae": 0.05256926283427654,
+          "r2": 0.6713580605980469
+        },
+        {
+          "rmse": 0.09105794909529896,
+          "mae": 0.051563708264849156,
+          "r2": 0.6630266185139069
+        },
+        {
+          "rmse": 0.07499580614279813,
+          "mae": 0.04345732363340073,
+          "r2": 0.7803367178282806
+        },
+        {
+          "rmse": 0.09076414061264336,
+          "mae": 0.050934598107072154,
+          "r2": 0.5256010045726883
+        }
+      ],
+      "rmse": 0.08653698202552987,
+      "mae": 0.04959718594900983,
+      "r2": 0.6736319794744411
+    },
+    {
+      "config": 9,
+      "knots": 5,
+      "C": 0.1,
+      "fold_scores": [
+        {
+          "rmse": 0.10907270965891737,
+          "mae": 0.07350769464283667,
+          "r2": 0.5175212424960551
+        },
+        {
+          "rmse": 0.11813540631484577,
+          "mae": 0.07757475176022513,
+          "r2": 0.4803400078732948
+        },
+        {
+          "rmse": 0.11457567609437673,
+          "mae": 0.07458288004967452,
+          "r2": 0.4664873462120065
+        },
+        {
+          "rmse": 0.11696854002821176,
+          "mae": 0.07699456156117766,
+          "r2": 0.4656551214185197
+        },
+        {
+          "rmse": 0.10080385613029753,
+          "mae": 0.07174673232327913,
+          "r2": 0.41484697771011025
+        }
+      ],
+      "rmse": 0.11191123764532984,
+      "mae": 0.07488132406743861,
+      "r2": 0.4689701391419973
+    },
+    {
+      "config": 10,
+      "knots": 5,
+      "C": 1.0,
+      "fold_scores": [
+        {
+          "rmse": 0.08544405379500263,
+          "mae": 0.05400587433834812,
+          "r2": 0.7039195842016265
+        },
+        {
+          "rmse": 0.09071557860523882,
+          "mae": 0.055621950514141434,
+          "r2": 0.693575932172398
+        },
+        {
+          "rmse": 0.09330542243059597,
+          "mae": 0.05560890922547221,
+          "r2": 0.6461871237720076
+        },
+        {
+          "rmse": 0.08415529402532744,
+          "mae": 0.05253805985329645,
+          "r2": 0.7234036809207278
+        },
+        {
+          "rmse": 0.09165138138112486,
+          "mae": 0.05505620791181019,
+          "r2": 0.516280950320081
+        }
+      ],
+      "rmse": 0.08905434604745795,
+      "mae": 0.05456620036861368,
+      "r2": 0.6566734542773681
+    },
+    {
+      "config": 11,
+      "knots": 5,
+      "C": 10.0,
+      "fold_scores": [
+        {
+          "rmse": 0.08237291356646703,
+          "mae": 0.04952560828820278,
+          "r2": 0.7248212792846108
+        },
+        {
+          "rmse": 0.09377636093556362,
+          "mae": 0.05223020357150988,
+          "r2": 0.672549336391863
+        },
+        {
+          "rmse": 0.09067867014568819,
+          "mae": 0.0510003303754049,
+          "r2": 0.6658279277394936
+        },
+        {
+          "rmse": 0.07660578643959153,
+          "mae": 0.044804815165241575,
+          "r2": 0.7708041953599711
+        },
+        {
+          "rmse": 0.0906987949724357,
+          "mae": 0.05019142275312517,
+          "r2": 0.526283845762396
+        }
+      ],
+      "rmse": 0.08682650521194922,
+      "mae": 0.049550476030696865,
+      "r2": 0.6720573169076668
+    }
+  ],
+  "convergence": {
+    "solver": "lbfgs",
+    "iterations": 41,
+    "max_iterations": 1000,
+    "solver_tolerance": 0.0001,
+    "penalized_loss": 0.3018978215625843,
+    "gradient_inf_norm": 7.472940579949224e-05
+  },
+  "train_seconds": {
+    "gb_original_refit": 0.1751507999997557,
+    "gam_final": 0.03659900000002381
+  },
+  "decision_rule": {
+    "minimum_rmse_improvement_pct": 1.0,
+    "required_on_raw_and_clipped": true,
+    "mae_must_not_increase": true,
+    "paired_ci_must_exclude_zero": true
+  },
+  "serialization_training_max_abs_delta": 0.0,
+  "historical_test": {
+    "shots": 320,
+    "matches": 74,
+    "metrics": [
+      {
+        "variant": "raw",
+        "segment": "all",
+        "model": "gb_original",
+        "shots": 320,
+        "matches": 74,
+        "outside_bounds": 1,
+        "rmse": 0.08910288147151481,
+        "mae": 0.053099230909440166,
+        "r2": 0.7208475481926317
+      },
+      {
+        "variant": "raw",
+        "segment": "all",
+        "model": "gam_final",
+        "shots": 320,
+        "matches": 74,
+        "outside_bounds": 0,
+        "rmse": 0.09014887577878632,
+        "mae": 0.05132534086661378,
+        "r2": 0.7142550397923512
+      },
+      {
+        "variant": "raw",
+        "segment": "<10 m",
+        "model": "gb_original",
+        "shots": 71,
+        "matches": 46,
+        "outside_bounds": 0,
+        "rmse": 0.1496664190017405,
+        "mae": 0.11890026807485407,
+        "r2": 0.5894760757431372
+      },
+      {
+        "variant": "raw",
+        "segment": "<10 m",
+        "model": "gam_final",
+        "shots": 71,
+        "matches": 46,
+        "outside_bounds": 0,
+        "rmse": 0.1541725715952925,
+        "mae": 0.11939426697237072,
+        "r2": 0.5643838529250049
+      },
+      {
+        "variant": "raw",
+        "segment": "10–18 m",
+        "model": "gb_original",
+        "shots": 129,
+        "matches": 65,
+        "outside_bounds": 1,
+        "rmse": 0.08334080218685501,
+        "mae": 0.05380693939616969,
+        "r2": 0.6505236177830005
+      },
+      {
+        "variant": "raw",
+        "segment": "10–18 m",
+        "model": "gam_final",
+        "shots": 129,
+        "matches": 65,
+        "outside_bounds": 0,
+        "rmse": 0.08150467706415937,
+        "mae": 0.05056962700447119,
+        "r2": 0.6657529826892697
+      },
+      {
+        "variant": "raw",
+        "segment": ">18 m",
+        "model": "gb_original",
+        "shots": 120,
+        "matches": 50,
+        "outside_bounds": 0,
+        "rmse": 0.021249895971373233,
+        "mae": 0.013406163963336019,
+        "r2": 0.35460076792410977
+      },
+      {
+        "variant": "raw",
+        "segment": ">18 m",
+        "model": "gam_final",
+        "shots": 120,
+        "matches": 50,
+        "outside_bounds": 0,
+        "rmse": 0.021606679097301854,
+        "mae": 0.011863618655844196,
+        "r2": 0.3327464833010243
+      },
+      {
+        "variant": "raw",
+        "segment": "DirectFreekick",
+        "model": "gb_original",
+        "shots": 4,
+        "matches": 4,
+        "outside_bounds": 0,
+        "rmse": 0.016921888232135758,
+        "mae": 0.01422541943612313,
+        "r2": 0.15628951730311325
+      },
+      {
+        "variant": "raw",
+        "segment": "DirectFreekick",
+        "model": "gam_final",
+        "shots": 4,
+        "matches": 4,
+        "outside_bounds": 0,
+        "rmse": 0.0070322947960382845,
+        "mae": 0.005948225242487516,
+        "r2": 0.8542898058105075
+      },
+      {
+        "variant": "raw",
+        "segment": "FromCorner",
+        "model": "gb_original",
+        "shots": 51,
+        "matches": 34,
+        "outside_bounds": 0,
+        "rmse": 0.0938841789900015,
+        "mae": 0.0619428393318471,
+        "r2": 0.3958433614480399
+      },
+      {
+        "variant": "raw",
+        "segment": "FromCorner",
+        "model": "gam_final",
+        "shots": 51,
+        "matches": 34,
+        "outside_bounds": 0,
+        "rmse": 0.08981078379571579,
+        "mae": 0.055599417179634826,
+        "r2": 0.44713168699486905
+      },
+      {
+        "variant": "raw",
+        "segment": "OpenPlay",
+        "model": "gb_original",
+        "shots": 248,
+        "matches": 74,
+        "outside_bounds": 0,
+        "rmse": 0.08988381519667124,
+        "mae": 0.05170722318563231,
+        "r2": 0.7120585011974625
+      },
+      {
+        "variant": "raw",
+        "segment": "OpenPlay",
+        "model": "gam_final",
+        "shots": 248,
+        "matches": 74,
+        "outside_bounds": 0,
+        "rmse": 0.09251565180808743,
+        "mae": 0.051851855825198544,
+        "r2": 0.6949495355754449
+      },
+      {
+        "variant": "raw",
+        "segment": "Penalty",
+        "model": "gb_original",
+        "shots": 3,
+        "matches": 3,
+        "outside_bounds": 0,
+        "rmse": 0.04142324537771047,
+        "mae": 0.04142324537771047,
+        "r2": null
+      },
+      {
+        "variant": "raw",
+        "segment": "Penalty",
+        "model": "gam_final",
+        "shots": 3,
+        "matches": 3,
+        "outside_bounds": 0,
+        "rmse": 0.026174484063490114,
+        "mae": 0.025724986846976366,
+        "r2": null
+      },
+      {
+        "variant": "raw",
+        "segment": "SetPiece",
+        "model": "gb_original",
+        "shots": 14,
+        "matches": 11,
+        "outside_bounds": 1,
+        "rmse": 0.07613306410755677,
+        "mae": 0.05915045151301519,
+        "r2": 0.1657991125792937
+      },
+      {
+        "variant": "raw",
+        "segment": "SetPiece",
+        "model": "gam_final",
+        "shots": 14,
+        "matches": 11,
+        "outside_bounds": 0,
+        "rmse": 0.06776863313247897,
+        "mae": 0.044879335356779786,
+        "r2": 0.339030405671055
+      },
+      {
+        "variant": "clipped",
+        "segment": "all",
+        "model": "gb_original",
+        "shots": 320,
+        "matches": 74,
+        "outside_bounds": 0,
+        "rmse": 0.08910266866568203,
+        "mae": 0.05309687275302229,
+        "r2": 0.7208488815995443
+      },
+      {
+        "variant": "clipped",
+        "segment": "all",
+        "model": "gam_final",
+        "shots": 320,
+        "matches": 74,
+        "outside_bounds": 0,
+        "rmse": 0.09014887577878632,
+        "mae": 0.05132534086661378,
+        "r2": 0.7142550397923512
+      },
+      {
+        "variant": "clipped",
+        "segment": "<10 m",
+        "model": "gb_original",
+        "shots": 71,
+        "matches": 46,
+        "outside_bounds": 0,
+        "rmse": 0.1496664190017405,
+        "mae": 0.11890026807485407,
+        "r2": 0.5894760757431372
+      },
+      {
+        "variant": "clipped",
+        "segment": "<10 m",
+        "model": "gam_final",
+        "shots": 71,
+        "matches": 46,
+        "outside_bounds": 0,
+        "rmse": 0.1541725715952925,
+        "mae": 0.11939426697237072,
+        "r2": 0.5643838529250049
+      },
+      {
+        "variant": "clipped",
+        "segment": "10–18 m",
+        "model": "gb_original",
+        "shots": 129,
+        "matches": 65,
+        "outside_bounds": 0,
+        "rmse": 0.0833402377974925,
+        "mae": 0.05380108970583075,
+        "r2": 0.6505283511208022
+      },
+      {
+        "variant": "clipped",
+        "segment": "10–18 m",
+        "model": "gam_final",
+        "shots": 129,
+        "matches": 65,
+        "outside_bounds": 0,
+        "rmse": 0.08150467706415937,
+        "mae": 0.05056962700447119,
+        "r2": 0.6657529826892697
+      },
+      {
+        "variant": "clipped",
+        "segment": ">18 m",
+        "model": "gb_original",
+        "shots": 120,
+        "matches": 50,
+        "outside_bounds": 0,
+        "rmse": 0.021249895971373233,
+        "mae": 0.013406163963336019,
+        "r2": 0.35460076792410977
+      },
+      {
+        "variant": "clipped",
+        "segment": ">18 m",
+        "model": "gam_final",
+        "shots": 120,
+        "matches": 50,
+        "outside_bounds": 0,
+        "rmse": 0.021606679097301854,
+        "mae": 0.011863618655844196,
+        "r2": 0.3327464833010243
+      },
+      {
+        "variant": "clipped",
+        "segment": "DirectFreekick",
+        "model": "gb_original",
+        "shots": 4,
+        "matches": 4,
+        "outside_bounds": 0,
+        "rmse": 0.016921888232135758,
+        "mae": 0.01422541943612313,
+        "r2": 0.15628951730311325
+      },
+      {
+        "variant": "clipped",
+        "segment": "DirectFreekick",
+        "model": "gam_final",
+        "shots": 4,
+        "matches": 4,
+        "outside_bounds": 0,
+        "rmse": 0.0070322947960382845,
+        "mae": 0.005948225242487516,
+        "r2": 0.8542898058105075
+      },
+      {
+        "variant": "clipped",
+        "segment": "FromCorner",
+        "model": "gb_original",
+        "shots": 51,
+        "matches": 34,
+        "outside_bounds": 0,
+        "rmse": 0.0938841789900015,
+        "mae": 0.0619428393318471,
+        "r2": 0.3958433614480399
+      },
+      {
+        "variant": "clipped",
+        "segment": "FromCorner",
+        "model": "gam_final",
+        "shots": 51,
+        "matches": 34,
+        "outside_bounds": 0,
+        "rmse": 0.08981078379571579,
+        "mae": 0.055599417179634826,
+        "r2": 0.44713168699486905
+      },
+      {
+        "variant": "clipped",
+        "segment": "OpenPlay",
+        "model": "gb_original",
+        "shots": 248,
+        "matches": 74,
+        "outside_bounds": 0,
+        "rmse": 0.08988381519667124,
+        "mae": 0.05170722318563231,
+        "r2": 0.7120585011974625
+      },
+      {
+        "variant": "clipped",
+        "segment": "OpenPlay",
+        "model": "gam_final",
+        "shots": 248,
+        "matches": 74,
+        "outside_bounds": 0,
+        "rmse": 0.09251565180808743,
+        "mae": 0.051851855825198544,
+        "r2": 0.6949495355754449
+      },
+      {
+        "variant": "clipped",
+        "segment": "Penalty",
+        "model": "gb_original",
+        "shots": 3,
+        "matches": 3,
+        "outside_bounds": 0,
+        "rmse": 0.04142324537771047,
+        "mae": 0.04142324537771047,
+        "r2": null
+      },
+      {
+        "variant": "clipped",
+        "segment": "Penalty",
+        "model": "gam_final",
+        "shots": 3,
+        "matches": 3,
+        "outside_bounds": 0,
+        "rmse": 0.026174484063490114,
+        "mae": 0.025724986846976366,
+        "r2": null
+      },
+      {
+        "variant": "clipped",
+        "segment": "SetPiece",
+        "model": "gb_original",
+        "shots": 14,
+        "matches": 11,
+        "outside_bounds": 0,
+        "rmse": 0.07612737112793923,
+        "mae": 0.05909655079489212,
+        "r2": 0.16592386550088123
+      },
+      {
+        "variant": "clipped",
+        "segment": "SetPiece",
+        "model": "gam_final",
+        "shots": 14,
+        "matches": 11,
+        "outside_bounds": 0,
+        "rmse": 0.06776863313247897,
+        "mae": 0.044879335356779786,
+        "r2": 0.339030405671055
+      }
+    ],
+    "paired_fixture_bootstrap": [
+      {
+        "variant": "raw",
+        "gam_minus_gb_rmse": 0.0010459943072715083,
+        "rmse_gain_pct": -1.1739174872878788,
+        "ci_95_low": -0.0051369135141731,
+        "ci_95_high": 0.006897487017022841,
+        "mae_delta": -0.0017738900428263885
+      },
+      {
+        "variant": "clipped",
+        "gam_minus_gb_rmse": 0.0010462071131042833,
+        "rmse_gain_pct": -1.1741591231455795,
+        "ci_95_low": -0.005136908147570934,
+        "ci_95_high": 0.006897907569897971,
+        "mae_delta": -0.001771531886408509
+      }
+    ],
+    "bootstrap_draws": 4000,
+    "prediction_time_median_ms": {
+      "gb_original": {
+        "one_shot": 5.518799999663315,
+        "batch": 6.7018999998254
+      },
+      "gam_final": {
+        "one_shot": 6.169300000237854,
+        "batch": 6.401600000117469
+      }
+    },
+    "serialized_bytes": {
+      "gb_original": 89037,
+      "gam_final": 6076
+    },
+    "integration_predictions": [
+      0.24093232875064582,
+      0.09285794050790312,
+      0.6466735606597553
+    ]
+  },
+  "recommendation": "KEEP BASELINE",
+  "test_metrics": {
+    "raw": {
+      "rmse": 0.09014887577878632,
+      "mae": 0.05132534086661378,
+      "r2": 0.7142550397923512,
+      "outside_bounds": 0
+    },
+    "clipped": {
+      "rmse": 0.09014887577878632,
+      "mae": 0.05132534086661378,
+      "r2": 0.7142550397923512,
+      "outside_bounds": 0
+    }
+  }
+}
