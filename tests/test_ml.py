@@ -155,3 +155,51 @@ def test_reproducible_prediction(valid_shot):
         prediction_2
 
     )
+
+
+@pytest.mark.parametrize("shot", [None, [], "invalid"])
+def test_prediction_requires_a_mapping(shot):
+    with pytest.raises(ValueError, match="Shot features must be a mapping"):
+        predict_xg(shot)
+
+
+@pytest.mark.parametrize(
+    ("field", "value"),
+    [
+        ("minute", True),
+        ("minute", np.bool_(False)),
+        ("x", False),
+        ("x", float("nan")),
+        ("y", float("inf")),
+        ("minute", "-inf"),
+        ("minute", 10**1000),
+        ("minute", None),
+        ("minute", [60]),
+        ("minute", "not a number"),
+    ],
+)
+def test_prediction_rejects_invalid_numeric_values(valid_shot, field, value):
+    with pytest.raises(ValueError, match=f"{field} must be a finite number"):
+        predict_xg({**valid_shot, field: value})
+
+
+@pytest.mark.parametrize("minute", [-1, 60.5, 131])
+def test_prediction_rejects_minutes_outside_the_contract(valid_shot, minute):
+    with pytest.raises(ValueError, match="minute must be an integer between 0 and 130"):
+        predict_xg({**valid_shot, "minute": minute})
+
+
+def test_blocked_pass_is_explicitly_rejected(valid_shot):
+    _, metadata = load_model()
+    assert "BlockedPass" not in metadata["categories"]["last_action"]
+    with pytest.raises(ValueError, match="Unsupported category for last_action: 'BlockedPass'"):
+        predict_xg({**valid_shot, "last_action": "BlockedPass"})
+
+
+def test_prediction_preserves_reference_and_missing_action():
+    shot = {"x": .9, "y": .5, "minute": 60, "situation": "OpenPlay", "shot_type": "RightFoot"}
+    reference = predict_xg(shot)
+    assert reference == pytest.approx(0.2887504419019999, abs=1e-12, rel=0)
+    assert predict_xg({**shot, "last_action": None}) == reference
+    assert predict_xg({**shot, "last_action": "Goal"}) == reference
+    assert predict_xg({**shot, "x": "0.9", "minute": np.int64(60)}) == reference
