@@ -1,0 +1,66 @@
+{
+    "best_model": "Gradient Boosting",
+    "target": "understat_xg",
+    "features": [
+        "x",
+        "y",
+        "distance",
+        "angle",
+        "minute",
+        "situation",
+        "shot_type",
+        "last_action"
+    ],
+    "categories": {
+        "situation": [
+            "DirectFreekick",
+            "FromCorner",
+            "OpenPlay",
+            "Penalty",
+            "SetPiece"
+        ],
+        "shot_type": [
+            "Head",
+            "LeftFoot",
+            "OtherBodyPart",
+            "RightFoot"
+        ],
+        "last_action": [
+            "Aerial",
+            "BallRecovery",
+            "BallTouch",
+            "Chipped",
+            "Clearance",
+            "Cross",
+            "Dispossessed",
+            "Foul",
+            "HeadPass",
+            "Interception",
+            "LayOff",
+            "Pass",
+            "Rebound",
+            "Standard",
+            "Tackle",
+            "TakeOn",
+            "Throughball",
+            "Unknown"
+        ]
+    },
+    "sklearn_version": "1.9.1",
+    "random_state": 42,
+    "train_shots": 1180,
+    "test_shots": 320,
+    "train_matches": 293,
+    "test_matches": 74,
+    "minute_min": 0,
+    "minute_max": 102,
+    "best_cv_rmse": 0.08755102318023832,
+    "baseline_cv_rmse": 0.1543067365970417,
+    "beats_baseline_cv": true,
+    "test_metrics": {
+        "MAE": 0.053099230909440166,
+        "RMSE": 0.08910288147151481,
+        "R2": 0.7208475481926317,
+        "Outside_bounds": 1
+    }
+}

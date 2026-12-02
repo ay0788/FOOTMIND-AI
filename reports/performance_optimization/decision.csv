@@ -1,0 +1,2 @@
+rmse_improvement_pct,pooled_rmse_delta_ci_low,pooled_rmse_delta_ci_high,minimum_improvement_pct,candidate_supported
+-0.4281499052989135,-0.0002203412245815571,0.0010472004204607915,1.0,False
