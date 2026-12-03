@@ -1,0 +1,25 @@
+{
+  "ok": true,
+  "data": [
+    {
+      "zone": "Surface de réparation",
+      "shots": 1031,
+      "mean_xg": 0.15857726584435242,
+      "total_xg": 163.4931610855274
+    },
+    {
+      "zone": "Hors surface (Zone dangereuse)",
+      "shots": 460,
+      "mean_xg": 0.03810900343258095,
+      "total_xg": 17.53014157898724
+    },
+    {
+      "zone": "Loin du but",
+      "shots": 9,
+      "mean_xg": 0.002585383959942394,
+      "total_xg": 0.023268455639481544
+    }
+  ],
+  "error": null,
+  "namespace": "footmind:v1:b08a541ff3041fc875e924178fb938eaf34dea6d9e5ffb0169c7cacd2ea8e068"
+}

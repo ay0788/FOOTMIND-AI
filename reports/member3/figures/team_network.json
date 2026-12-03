@@ -1,0 +1,777 @@
+{
+  "ok": true,
+  "data": {
+    "nodes": [
+      {
+        "id": "Match:19134466",
+        "label": "19134466",
+        "type": "Match",
+        "properties": {
+          "score": "0-2",
+          "fixture_id": "19134466",
+          "date": "2024-08-24"
+        }
+      },
+      {
+        "id": "Match:19134475",
+        "label": "19134475",
+        "type": "Match",
+        "properties": {
+          "score": "1-1",
+          "fixture_id": "19134475",
+          "date": "2024-09-01"
+        }
+      },
+      {
+        "id": "Match:19134485",
+        "label": "19134485",
+        "type": "Match",
+        "properties": {
+          "score": "0-0",
+          "fixture_id": "19134485",
+          "date": "2024-09-21"
+        }
+      },
+      {
+        "id": "Match:19134497",
+        "label": "19134497",
+        "type": "Match",
+        "properties": {
+          "score": "2-1",
+          "fixture_id": "19134497",
+          "date": "2024-09-28"
+        }
+      },
+      {
+        "id": "Player:12408",
+        "label": "Daniel Muñoz",
+        "type": "Player",
+        "properties": {
+          "name": "Daniel Muñoz",
+          "player_id": "12408"
+        }
+      },
+      {
+        "id": "Player:12409",
+        "label": "Adam Wharton",
+        "type": "Player",
+        "properties": {
+          "name": "Adam Wharton",
+          "player_id": "12409"
+        }
+      },
+      {
+        "id": "Player:2182",
+        "label": "Jefferson Lerma",
+        "type": "Player",
+        "properties": {
+          "name": "Jefferson Lerma",
+          "player_id": "2182"
+        }
+      },
+      {
+        "id": "Player:5675",
+        "label": "Ismaila Sarr",
+        "type": "Player",
+        "properties": {
+          "name": "Ismaila Sarr",
+          "player_id": "5675"
+        }
+      },
+      {
+        "id": "Player:5735",
+        "label": "Jean-Philippe Mateta",
+        "type": "Player",
+        "properties": {
+          "name": "Jean-Philippe Mateta",
+          "player_id": "5735"
+        }
+      },
+      {
+        "id": "Player:6145",
+        "label": "Daichi Kamada",
+        "type": "Player",
+        "properties": {
+          "name": "Daichi Kamada",
+          "player_id": "6145"
+        }
+      },
+      {
+        "id": "Player:8214",
+        "label": "Tyrick Mitchell",
+        "type": "Player",
+        "properties": {
+          "name": "Tyrick Mitchell",
+          "player_id": "8214"
+        }
+      },
+      {
+        "id": "Player:8666",
+        "label": "Cheick Oumar Doucoure",
+        "type": "Player",
+        "properties": {
+          "name": "Cheick Oumar Doucoure",
+          "player_id": "8666"
+        }
+      },
+      {
+        "id": "Player:8706",
+        "label": "Eberechi Eze",
+        "type": "Player",
+        "properties": {
+          "name": "Eberechi Eze",
+          "player_id": "8706"
+        }
+      },
+      {
+        "id": "Shot:586044",
+        "label": "586044",
+        "type": "Shot",
+        "properties": {
+          "minute": 15,
+          "distance": 15.62932854509894,
+          "understat_xg": 0.3175390064716339,
+          "shot_id": "586044",
+          "y": 0.6730000305175782,
+          "angle": 18.068494175565736,
+          "xG": 0.3175390064716339,
+          "x": 0.9019999694824219
+        }
+      },
+      {
+        "id": "Shot:586061",
+        "label": "586061",
+        "type": "Shot",
+        "properties": {
+          "minute": 73,
+          "distance": 8.210137284014337,
+          "understat_xg": 0.31859028339385986,
+          "shot_id": "586061",
+          "y": 0.47900001525878905,
+          "angle": 47.615841593893876,
+          "xG": 0.31859028339385986,
+          "x": 0.9230000305175782
+        }
+      },
+      {
+        "id": "Shot:586062",
+        "label": "586062",
+        "type": "Shot",
+        "properties": {
+          "minute": 76,
+          "distance": 11.406156143331753,
+          "understat_xg": 0.07810547202825546,
+          "shot_id": "586062",
+          "y": 0.5429999923706055,
+          "angle": 34.66440031124818,
+          "xG": 0.07810547202825546,
+          "x": 0.895
+        }
+      },
+      {
+        "id": "Shot:589748",
+        "label": "589748",
+        "type": "Shot",
+        "properties": {
+          "minute": 15,
+          "distance": 24.65840828863186,
+          "understat_xg": 0.02049708180129528,
+          "shot_id": "589748",
+          "y": 0.34400001525878904,
+          "angle": 15.323992443178422,
+          "xG": 0.02049708180129528,
+          "x": 0.7880000305175782
+        }
+      },
+      {
+        "id": "Shot:589758",
+        "label": "589758",
+        "type": "Shot",
+        "properties": {
+          "minute": 52,
+          "distance": 18.10204157879198,
+          "understat_xg": 0.0534110851585865,
+          "shot_id": "589758",
+          "y": 0.644000015258789,
+          "angle": 19.524565663569636,
+          "xG": 0.0534110851585865,
+          "x": 0.855
+        }
+      },
+      {
+        "id": "Shot:589762",
+        "label": "589762",
+        "type": "Shot",
+        "properties": {
+          "minute": 83,
+          "distance": 19.717435370922587,
+          "understat_xg": 0.04083238169550896,
+          "shot_id": "589762",
+          "y": 0.285,
+          "angle": 14.466130070051557,
+          "xG": 0.04083238169550896,
+          "x": 0.874000015258789
+        }
+      },
+      {
+        "id": "Shot:592637",
+        "label": "592637",
+        "type": "Shot",
+        "properties": {
+          "minute": 71,
+          "distance": 11.798723895336439,
+          "understat_xg": 0.39958420395851135,
+          "shot_id": "592637",
+          "y": 0.47299999237060547,
+          "angle": 34.14117114571122,
+          "xG": 0.39958420395851135,
+          "x": 0.889000015258789
+        }
+      },
+      {
+        "id": "Shot:594081",
+        "label": "594081",
+        "type": "Shot",
+        "properties": {
+          "minute": 25,
+          "distance": 5.8211360575063065,
+          "understat_xg": 0.14386223256587982,
+          "shot_id": "594081",
+          "y": 0.55,
+          "angle": 59.35665812619661,
+          "xG": 0.14386223256587982,
+          "x": 0.955
+        }
+      },
+      {
+        "id": "Shot:594082",
+        "label": "594082",
+        "type": "Shot",
+        "properties": {
+          "minute": 25,
+          "distance": 15.63298545568833,
+          "understat_xg": 0.05272280424833298,
+          "shot_id": "594082",
+          "y": 0.5640000152587891,
+          "angle": 25.44562617917903,
+          "xG": 0.05272280424833298,
+          "x": 0.8569999694824219
+        }
+      },
+      {
+        "id": "Shot:594092",
+        "label": "594092",
+        "type": "Shot",
+        "properties": {
+          "minute": 71,
+          "distance": 24.720308302127748,
+          "understat_xg": 0.02684110403060913,
+          "shot_id": "594092",
+          "y": 0.5220000076293946,
+          "angle": 16.8145228297226,
+          "xG": 0.02684110403060913,
+          "x": 0.765
+        }
+      },
+      {
+        "id": "Situation:FromCorner",
+        "label": "FromCorner",
+        "type": "Situation",
+        "properties": {
+          "name": "FromCorner"
+        }
+      },
+      {
+        "id": "Situation:OpenPlay",
+        "label": "OpenPlay",
+        "type": "Situation",
+        "properties": {
+          "name": "OpenPlay"
+        }
+      },
+      {
+        "id": "Situation:SetPiece",
+        "label": "SetPiece",
+        "type": "Situation",
+        "properties": {
+          "name": "SetPiece"
+        }
+      },
+      {
+        "id": "Team:Crystal Palace",
+        "label": "Crystal Palace",
+        "type": "Team",
+        "properties": {
+          "name": "Crystal Palace",
+          "team_id": "Crystal Palace"
+        }
+      },
+      {
+        "id": "Zone:Hors surface (Zone dangereuse)",
+        "label": "Hors surface (Zone dangereuse)",
+        "type": "Zone",
+        "properties": {
+          "name": "Hors surface (Zone dangereuse)"
+        }
+      },
+      {
+        "id": "Zone:Surface de réparation",
+        "label": "Surface de réparation",
+        "type": "Zone",
+        "properties": {
+          "name": "Surface de réparation"
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": "Player:12408|ASSISTS|Shot:594092",
+        "source": "Player:12408",
+        "target": "Shot:594092",
+        "type": "ASSISTS"
+      },
+      {
+        "id": "Player:12408|PLAYS_FOR|Team:Crystal Palace",
+        "source": "Player:12408",
+        "target": "Team:Crystal Palace",
+        "type": "PLAYS_FOR"
+      },
+      {
+        "id": "Player:12408|TAKES_SHOT|Shot:594081",
+        "source": "Player:12408",
+        "target": "Shot:594081",
+        "type": "TAKES_SHOT"
+      },
+      {
+        "id": "Player:12409|ASSISTS|Shot:586044",
+        "source": "Player:12409",
+        "target": "Shot:586044",
+        "type": "ASSISTS"
+      },
+      {
+        "id": "Player:12409|ASSISTS|Shot:589758",
+        "source": "Player:12409",
+        "target": "Shot:589758",
+        "type": "ASSISTS"
+      },
+      {
+        "id": "Player:12409|PLAYS_FOR|Team:Crystal Palace",
+        "source": "Player:12409",
+        "target": "Team:Crystal Palace",
+        "type": "PLAYS_FOR"
+      },
+      {
+        "id": "Player:12409|TAKES_SHOT|Shot:589748",
+        "source": "Player:12409",
+        "target": "Shot:589748",
+        "type": "TAKES_SHOT"
+      },
+      {
+        "id": "Player:2182|ASSISTS|Shot:594081",
+        "source": "Player:2182",
+        "target": "Shot:594081",
+        "type": "ASSISTS"
+      },
+      {
+        "id": "Player:2182|PLAYS_FOR|Team:Crystal Palace",
+        "source": "Player:2182",
+        "target": "Team:Crystal Palace",
+        "type": "PLAYS_FOR"
+      },
+      {
+        "id": "Player:5675|ASSISTS|Shot:586061",
+        "source": "Player:5675",
+        "target": "Shot:586061",
+        "type": "ASSISTS"
+      },
+      {
+        "id": "Player:5675|ASSISTS|Shot:589762",
+        "source": "Player:5675",
+        "target": "Shot:589762",
+        "type": "ASSISTS"
+      },
+      {
+        "id": "Player:5675|ASSISTS|Shot:592637",
+        "source": "Player:5675",
+        "target": "Shot:592637",
+        "type": "ASSISTS"
+      },
+      {
+        "id": "Player:5675|PLAYS_FOR|Team:Crystal Palace",
+        "source": "Player:5675",
+        "target": "Team:Crystal Palace",
+        "type": "PLAYS_FOR"
+      },
+      {
+        "id": "Player:5675|TAKES_SHOT|Shot:586062",
+        "source": "Player:5675",
+        "target": "Shot:586062",
+        "type": "TAKES_SHOT"
+      },
+      {
+        "id": "Player:5735|PLAYS_FOR|Team:Crystal Palace",
+        "source": "Player:5735",
+        "target": "Team:Crystal Palace",
+        "type": "PLAYS_FOR"
+      },
+      {
+        "id": "Player:5735|TAKES_SHOT|Shot:586061",
+        "source": "Player:5735",
+        "target": "Shot:586061",
+        "type": "TAKES_SHOT"
+      },
+      {
+        "id": "Player:6145|ASSISTS|Shot:589748",
+        "source": "Player:6145",
+        "target": "Shot:589748",
+        "type": "ASSISTS"
+      },
+      {
+        "id": "Player:6145|ASSISTS|Shot:594082",
+        "source": "Player:6145",
+        "target": "Shot:594082",
+        "type": "ASSISTS"
+      },
+      {
+        "id": "Player:6145|PLAYS_FOR|Team:Crystal Palace",
+        "source": "Player:6145",
+        "target": "Team:Crystal Palace",
+        "type": "PLAYS_FOR"
+      },
+      {
+        "id": "Player:6145|TAKES_SHOT|Shot:589762",
+        "source": "Player:6145",
+        "target": "Shot:589762",
+        "type": "TAKES_SHOT"
+      },
+      {
+        "id": "Player:8214|ASSISTS|Shot:586062",
+        "source": "Player:8214",
+        "target": "Shot:586062",
+        "type": "ASSISTS"
+      },
+      {
+        "id": "Player:8214|PLAYS_FOR|Team:Crystal Palace",
+        "source": "Player:8214",
+        "target": "Team:Crystal Palace",
+        "type": "PLAYS_FOR"
+      },
+      {
+        "id": "Player:8666|PLAYS_FOR|Team:Crystal Palace",
+        "source": "Player:8666",
+        "target": "Team:Crystal Palace",
+        "type": "PLAYS_FOR"
+      },
+      {
+        "id": "Player:8666|TAKES_SHOT|Shot:589758",
+        "source": "Player:8666",
+        "target": "Shot:589758",
+        "type": "TAKES_SHOT"
+      },
+      {
+        "id": "Player:8706|PLAYS_FOR|Team:Crystal Palace",
+        "source": "Player:8706",
+        "target": "Team:Crystal Palace",
+        "type": "PLAYS_FOR"
+      },
+      {
+        "id": "Player:8706|TAKES_SHOT|Shot:586044",
+        "source": "Player:8706",
+        "target": "Shot:586044",
+        "type": "TAKES_SHOT"
+      },
+      {
+        "id": "Player:8706|TAKES_SHOT|Shot:592637",
+        "source": "Player:8706",
+        "target": "Shot:592637",
+        "type": "TAKES_SHOT"
+      },
+      {
+        "id": "Player:8706|TAKES_SHOT|Shot:594082",
+        "source": "Player:8706",
+        "target": "Shot:594082",
+        "type": "TAKES_SHOT"
+      },
+      {
+        "id": "Player:8706|TAKES_SHOT|Shot:594092",
+        "source": "Player:8706",
+        "target": "Shot:594092",
+        "type": "TAKES_SHOT"
+      },
+      {
+        "id": "Shot:586044|FOR_TEAM|Team:Crystal Palace",
+        "source": "Shot:586044",
+        "target": "Team:Crystal Palace",
+        "type": "FOR_TEAM"
+      },
+      {
+        "id": "Shot:586044|HAS_SITUATION|Situation:OpenPlay",
+        "source": "Shot:586044",
+        "target": "Situation:OpenPlay",
+        "type": "HAS_SITUATION"
+      },
+      {
+        "id": "Shot:586044|LOCATED_IN|Zone:Surface de réparation",
+        "source": "Shot:586044",
+        "target": "Zone:Surface de réparation",
+        "type": "LOCATED_IN"
+      },
+      {
+        "id": "Shot:586044|OCCURS_IN|Match:19134466",
+        "source": "Shot:586044",
+        "target": "Match:19134466",
+        "type": "OCCURS_IN"
+      },
+      {
+        "id": "Shot:586061|FOR_TEAM|Team:Crystal Palace",
+        "source": "Shot:586061",
+        "target": "Team:Crystal Palace",
+        "type": "FOR_TEAM"
+      },
+      {
+        "id": "Shot:586061|HAS_SITUATION|Situation:OpenPlay",
+        "source": "Shot:586061",
+        "target": "Situation:OpenPlay",
+        "type": "HAS_SITUATION"
+      },
+      {
+        "id": "Shot:586061|LOCATED_IN|Zone:Surface de réparation",
+        "source": "Shot:586061",
+        "target": "Zone:Surface de réparation",
+        "type": "LOCATED_IN"
+      },
+      {
+        "id": "Shot:586061|OCCURS_IN|Match:19134466",
+        "source": "Shot:586061",
+        "target": "Match:19134466",
+        "type": "OCCURS_IN"
+      },
+      {
+        "id": "Shot:586062|FOR_TEAM|Team:Crystal Palace",
+        "source": "Shot:586062",
+        "target": "Team:Crystal Palace",
+        "type": "FOR_TEAM"
+      },
+      {
+        "id": "Shot:586062|HAS_SITUATION|Situation:OpenPlay",
+        "source": "Shot:586062",
+        "target": "Situation:OpenPlay",
+        "type": "HAS_SITUATION"
+      },
+      {
+        "id": "Shot:586062|LOCATED_IN|Zone:Surface de réparation",
+        "source": "Shot:586062",
+        "target": "Zone:Surface de réparation",
+        "type": "LOCATED_IN"
+      },
+      {
+        "id": "Shot:586062|OCCURS_IN|Match:19134466",
+        "source": "Shot:586062",
+        "target": "Match:19134466",
+        "type": "OCCURS_IN"
+      },
+      {
+        "id": "Shot:589748|FOR_TEAM|Team:Crystal Palace",
+        "source": "Shot:589748",
+        "target": "Team:Crystal Palace",
+        "type": "FOR_TEAM"
+      },
+      {
+        "id": "Shot:589748|HAS_SITUATION|Situation:OpenPlay",
+        "source": "Shot:589748",
+        "target": "Situation:OpenPlay",
+        "type": "HAS_SITUATION"
+      },
+      {
+        "id": "Shot:589748|LOCATED_IN|Zone:Hors surface (Zone dangereuse)",
+        "source": "Shot:589748",
+        "target": "Zone:Hors surface (Zone dangereuse)",
+        "type": "LOCATED_IN"
+      },
+      {
+        "id": "Shot:589748|OCCURS_IN|Match:19134475",
+        "source": "Shot:589748",
+        "target": "Match:19134475",
+        "type": "OCCURS_IN"
+      },
+      {
+        "id": "Shot:589758|FOR_TEAM|Team:Crystal Palace",
+        "source": "Shot:589758",
+        "target": "Team:Crystal Palace",
+        "type": "FOR_TEAM"
+      },
+      {
+        "id": "Shot:589758|HAS_SITUATION|Situation:SetPiece",
+        "source": "Shot:589758",
+        "target": "Situation:SetPiece",
+        "type": "HAS_SITUATION"
+      },
+      {
+        "id": "Shot:589758|LOCATED_IN|Zone:Surface de réparation",
+        "source": "Shot:589758",
+        "target": "Zone:Surface de réparation",
+        "type": "LOCATED_IN"
+      },
+      {
+        "id": "Shot:589758|OCCURS_IN|Match:19134475",
+        "source": "Shot:589758",
+        "target": "Match:19134475",
+        "type": "OCCURS_IN"
+      },
+      {
+        "id": "Shot:589762|FOR_TEAM|Team:Crystal Palace",
+        "source": "Shot:589762",
+        "target": "Team:Crystal Palace",
+        "type": "FOR_TEAM"
+      },
+      {
+        "id": "Shot:589762|HAS_SITUATION|Situation:OpenPlay",
+        "source": "Shot:589762",
+        "target": "Situation:OpenPlay",
+        "type": "HAS_SITUATION"
+      },
+      {
+        "id": "Shot:589762|LOCATED_IN|Zone:Surface de réparation",
+        "source": "Shot:589762",
+        "target": "Zone:Surface de réparation",
+        "type": "LOCATED_IN"
+      },
+      {
+        "id": "Shot:589762|OCCURS_IN|Match:19134475",
+        "source": "Shot:589762",
+        "target": "Match:19134475",
+        "type": "OCCURS_IN"
+      },
+      {
+        "id": "Shot:592637|FOR_TEAM|Team:Crystal Palace",
+        "source": "Shot:592637",
+        "target": "Team:Crystal Palace",
+        "type": "FOR_TEAM"
+      },
+      {
+        "id": "Shot:592637|HAS_SITUATION|Situation:OpenPlay",
+        "source": "Shot:592637",
+        "target": "Situation:OpenPlay",
+        "type": "HAS_SITUATION"
+      },
+      {
+        "id": "Shot:592637|LOCATED_IN|Zone:Surface de réparation",
+        "source": "Shot:592637",
+        "target": "Zone:Surface de réparation",
+        "type": "LOCATED_IN"
+      },
+      {
+        "id": "Shot:592637|OCCURS_IN|Match:19134485",
+        "source": "Shot:592637",
+        "target": "Match:19134485",
+        "type": "OCCURS_IN"
+      },
+      {
+        "id": "Shot:594081|FOR_TEAM|Team:Crystal Palace",
+        "source": "Shot:594081",
+        "target": "Team:Crystal Palace",
+        "type": "FOR_TEAM"
+      },
+      {
+        "id": "Shot:594081|HAS_SITUATION|Situation:FromCorner",
+        "source": "Shot:594081",
+        "target": "Situation:FromCorner",
+        "type": "HAS_SITUATION"
+      },
+      {
+        "id": "Shot:594081|LOCATED_IN|Zone:Surface de réparation",
+        "source": "Shot:594081",
+        "target": "Zone:Surface de réparation",
+        "type": "LOCATED_IN"
+      },
+      {
+        "id": "Shot:594081|OCCURS_IN|Match:19134497",
+        "source": "Shot:594081",
+        "target": "Match:19134497",
+        "type": "OCCURS_IN"
+      },
+      {
+        "id": "Shot:594082|FOR_TEAM|Team:Crystal Palace",
+        "source": "Shot:594082",
+        "target": "Team:Crystal Palace",
+        "type": "FOR_TEAM"
+      },
+      {
+        "id": "Shot:594082|HAS_SITUATION|Situation:FromCorner",
+        "source": "Shot:594082",
+        "target": "Situation:FromCorner",
+        "type": "HAS_SITUATION"
+      },
+      {
+        "id": "Shot:594082|LOCATED_IN|Zone:Surface de réparation",
+        "source": "Shot:594082",
+        "target": "Zone:Surface de réparation",
+        "type": "LOCATED_IN"
+      },
+      {
+        "id": "Shot:594082|OCCURS_IN|Match:19134497",
+        "source": "Shot:594082",
+        "target": "Match:19134497",
+        "type": "OCCURS_IN"
+      },
+      {
+        "id": "Shot:594092|FOR_TEAM|Team:Crystal Palace",
+        "source": "Shot:594092",
+        "target": "Team:Crystal Palace",
+        "type": "FOR_TEAM"
+      },
+      {
+        "id": "Shot:594092|HAS_SITUATION|Situation:FromCorner",
+        "source": "Shot:594092",
+        "target": "Situation:FromCorner",
+        "type": "HAS_SITUATION"
+      },
+      {
+        "id": "Shot:594092|LOCATED_IN|Zone:Hors surface (Zone dangereuse)",
+        "source": "Shot:594092",
+        "target": "Zone:Hors surface (Zone dangereuse)",
+        "type": "LOCATED_IN"
+      },
+      {
+        "id": "Shot:594092|OCCURS_IN|Match:19134497",
+        "source": "Shot:594092",
+        "target": "Match:19134497",
+        "type": "OCCURS_IN"
+      },
+      {
+        "id": "Team:Crystal Palace|PARTICIPATES_IN|Match:19134466",
+        "source": "Team:Crystal Palace",
+        "target": "Match:19134466",
+        "type": "PARTICIPATES_IN"
+      },
+      {
+        "id": "Team:Crystal Palace|PARTICIPATES_IN|Match:19134475",
+        "source": "Team:Crystal Palace",
+        "target": "Match:19134475",
+        "type": "PARTICIPATES_IN"
+      },
+      {
+        "id": "Team:Crystal Palace|PARTICIPATES_IN|Match:19134485",
+        "source": "Team:Crystal Palace",
+        "target": "Match:19134485",
+        "type": "PARTICIPATES_IN"
+      },
+      {
+        "id": "Team:Crystal Palace|PARTICIPATES_IN|Match:19134497",
+        "source": "Team:Crystal Palace",
+        "target": "Match:19134497",
+        "type": "PARTICIPATES_IN"
+      }
+    ],
+    "truncated": true,
+    "shot_limit": 10,
+    "statistics": {
+      "shots": 10,
+      "total_xg": 1.4519856553524733,
+      "mean_xg": 0.14519856553524732
+    },
+    "scope": "Displayed shots only; sample, not full season"
+  },
+  "error": null,
+  "namespace": "footmind:v1:b08a541ff3041fc875e924178fb938eaf34dea6d9e5ffb0169c7cacd2ea8e068"
+}

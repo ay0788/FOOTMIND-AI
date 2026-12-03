@@ -1,0 +1,1360 @@
+{
+  "source": "Pandas reference, not Cypher execution",
+  "rows": [
+    {
+      "player": "Bruno Fernandes",
+      "assisted_shots": 17,
+      "assisted_xg": 1.0708753187209368
+    },
+    {
+      "player": "Enzo Fernández",
+      "assisted_shots": 15,
+      "assisted_xg": 0.9677921682596207
+    },
+    {
+      "player": "Alex Iwobi",
+      "assisted_shots": 14,
+      "assisted_xg": 2.256846459582448
+    },
+    {
+      "player": "Dominik Szoboszlai",
+      "assisted_shots": 13,
+      "assisted_xg": 1.0081886649131775
+    },
+    {
+      "player": "Martin Odegaard",
+      "assisted_shots": 13,
+      "assisted_xg": 1.5229441709816456
+    },
+    {
+      "player": "Bernardo Silva",
+      "assisted_shots": 12,
+      "assisted_xg": 0.8731270581483841
+    },
+    {
+      "player": "Bruno Guimarães",
+      "assisted_shots": 12,
+      "assisted_xg": 1.3066077008843422
+    },
+    {
+      "player": "Phil Foden",
+      "assisted_shots": 12,
+      "assisted_xg": 1.72433708794415
+    },
+    {
+      "player": "Youri Tielemans",
+      "assisted_shots": 12,
+      "assisted_xg": 2.296192318201065
+    },
+    {
+      "player": "Cody Gakpo",
+      "assisted_shots": 11,
+      "assisted_xg": 2.1867354344576597
+    },
+    {
+      "player": "Cole Palmer",
+      "assisted_shots": 11,
+      "assisted_xg": 2.0785039262846112
+    },
+    {
+      "player": "Gabriel Martinelli",
+      "assisted_shots": 11,
+      "assisted_xg": 1.1092822905629873
+    },
+    {
+      "player": "Pedro Neto",
+      "assisted_shots": 11,
+      "assisted_xg": 2.291584982536733
+    },
+    {
+      "player": "Pedro Porro",
+      "assisted_shots": 11,
+      "assisted_xg": 1.273739356547594
+    },
+    {
+      "player": "Andreas Pereira",
+      "assisted_shots": 10,
+      "assisted_xg": 1.2980656800791621
+    },
+    {
+      "player": "Kaoru Mitoma",
+      "assisted_shots": 10,
+      "assisted_xg": 1.426241571083665
+    },
+    {
+      "player": "Declan Rice",
+      "assisted_shots": 9,
+      "assisted_xg": 1.28307381644845
+    },
+    {
+      "player": "Ismaila Sarr",
+      "assisted_shots": 9,
+      "assisted_xg": 2.6253774017095566
+    },
+    {
+      "player": "Justin Kluivert",
+      "assisted_shots": 9,
+      "assisted_xg": 1.0839798338711262
+    },
+    {
+      "player": "Leif Davis",
+      "assisted_shots": 9,
+      "assisted_xg": 0.6085197953507304
+    },
+    {
+      "player": "Lewis Hall",
+      "assisted_shots": 9,
+      "assisted_xg": 1.2925018053501844
+    },
+    {
+      "player": "Marcus Tavernier",
+      "assisted_shots": 9,
+      "assisted_xg": 1.2800222728401423
+    },
+    {
+      "player": "Matheus Cunha",
+      "assisted_shots": 9,
+      "assisted_xg": 0.777066289447248
+    },
+    {
+      "player": "Morgan Gibbs-White",
+      "assisted_shots": 9,
+      "assisted_xg": 0.751916766166687
+    },
+    {
+      "player": "Trent Alexander-Arnold",
+      "assisted_shots": 9,
+      "assisted_xg": 2.6336483657360077
+    },
+    {
+      "player": "Andrew Robertson",
+      "assisted_shots": 8,
+      "assisted_xg": 0.3911080379039049
+    },
+    {
+      "player": "Anthony Elanga",
+      "assisted_shots": 8,
+      "assisted_xg": 0.7515464322641492
+    },
+    {
+      "player": "Antoine Semenyo",
+      "assisted_shots": 8,
+      "assisted_xg": 0.45220527425408363
+    },
+    {
+      "player": "Antonee Robinson",
+      "assisted_shots": 8,
+      "assisted_xg": 0.9952453915029764
+    },
+    {
+      "player": "Casemiro",
+      "assisted_shots": 8,
+      "assisted_xg": 0.8766452744603157
+    },
+    {
+      "player": "Dejan Kulusevski",
+      "assisted_shots": 8,
+      "assisted_xg": 0.47890857979655266
+    },
+    {
+      "player": "Jack Harrison",
+      "assisted_shots": 8,
+      "assisted_xg": 0.8003886751830578
+    },
+    {
+      "player": "Jacob Murphy",
+      "assisted_shots": 8,
+      "assisted_xg": 1.1683702617883682
+    },
+    {
+      "player": "Mikkel Damsgaard",
+      "assisted_shots": 8,
+      "assisted_xg": 1.469029739499092
+    },
+    {
+      "player": "Mohamed Salah",
+      "assisted_shots": 8,
+      "assisted_xg": 0.7388613056391478
+    },
+    {
+      "player": "Morgan Rogers",
+      "assisted_shots": 8,
+      "assisted_xg": 1.0656024478375912
+    },
+    {
+      "player": "Omari Hutchinson",
+      "assisted_shots": 8,
+      "assisted_xg": 1.0646112710237503
+    },
+    {
+      "player": "Ryan Christie",
+      "assisted_shots": 8,
+      "assisted_xg": 0.5383702572435141
+    },
+    {
+      "player": "Alexis Mac Allister",
+      "assisted_shots": 7,
+      "assisted_xg": 0.36127432249486446
+    },
+    {
+      "player": "Bilal El Khannouss",
+      "assisted_shots": 7,
+      "assisted_xg": 0.7230296190828085
+    },
+    {
+      "player": "Eberechi Eze",
+      "assisted_shots": 7,
+      "assisted_xg": 0.805281731300056
+    },
+    {
+      "player": "Ilkay Gündogan",
+      "assisted_shots": 7,
+      "assisted_xg": 0.5870019476860762
+    },
+    {
+      "player": "Jack Clarke",
+      "assisted_shots": 7,
+      "assisted_xg": 1.215639652684331
+    },
+    {
+      "player": "Luis Díaz",
+      "assisted_shots": 7,
+      "assisted_xg": 2.2571026161313057
+    },
+    {
+      "player": "Mateo Kovacic",
+      "assisted_shots": 7,
+      "assisted_xg": 0.716710589826107
+    },
+    {
+      "player": "Rayan Ait Nouri",
+      "assisted_shots": 7,
+      "assisted_xg": 0.19428133592009544
+    },
+    {
+      "player": "Abdoulaye Doucouré",
+      "assisted_shots": 6,
+      "assisted_xg": 0.34259630599990487
+    },
+    {
+      "player": "Amad Diallo Traore",
+      "assisted_shots": 6,
+      "assisted_xg": 1.0318164005875587
+    },
+    {
+      "player": "Anthony Gordon",
+      "assisted_shots": 6,
+      "assisted_xg": 0.4145890139043331
+    },
+    {
+      "player": "Brennan Johnson",
+      "assisted_shots": 6,
+      "assisted_xg": 0.616475285962224
+    },
+    {
+      "player": "Bryan Mbeumo",
+      "assisted_shots": 6,
+      "assisted_xg": 0.7937919702380896
+    },
+    {
+      "player": "Bukayo Saka",
+      "assisted_shots": 6,
+      "assisted_xg": 1.9793284060433507
+    },
+    {
+      "player": "Dwight McNeil",
+      "assisted_shots": 6,
+      "assisted_xg": 0.6485157986171544
+    },
+    {
+      "player": "Jack Grealish",
+      "assisted_shots": 6,
+      "assisted_xg": 0.23105284664779902
+    },
+    {
+      "player": "Jacob Ramsey",
+      "assisted_shots": 6,
+      "assisted_xg": 0.6906303083524108
+    },
+    {
+      "player": "James Maddison",
+      "assisted_shots": 6,
+      "assisted_xg": 0.3770564803853631
+    },
+    {
+      "player": "Jarrod Bowen",
+      "assisted_shots": 6,
+      "assisted_xg": 1.3313520923256874
+    },
+    {
+      "player": "Jean-Ricner Bellegarde",
+      "assisted_shots": 6,
+      "assisted_xg": 1.0790932718664408
+    },
+    {
+      "player": "Jéremy Doku",
+      "assisted_shots": 6,
+      "assisted_xg": 1.409936048090458
+    },
+    {
+      "player": "Lewis Cook",
+      "assisted_shots": 6,
+      "assisted_xg": 0.8268700540065765
+    },
+    {
+      "player": "Marcus Rashford",
+      "assisted_shots": 6,
+      "assisted_xg": 1.0527723655104637
+    },
+    {
+      "player": "Milos Kerkez",
+      "assisted_shots": 6,
+      "assisted_xg": 1.6690447069704533
+    },
+    {
+      "player": "Moisés Caicedo",
+      "assisted_shots": 6,
+      "assisted_xg": 0.738621648401022
+    },
+    {
+      "player": "Noni Madueke",
+      "assisted_shots": 6,
+      "assisted_xg": 0.5582894096150994
+    },
+    {
+      "player": "Simon Adingra",
+      "assisted_shots": 6,
+      "assisted_xg": 0.8997670598328114
+    },
+    {
+      "player": "Sávio",
+      "assisted_shots": 6,
+      "assisted_xg": 1.242955107241869
+    },
+    {
+      "player": "Adama Traoré",
+      "assisted_shots": 5,
+      "assisted_xg": 0.7553655933588743
+    },
+    {
+      "player": "Callum Hudson-Odoi",
+      "assisted_shots": 5,
+      "assisted_xg": 0.3467915393412113
+    },
+    {
+      "player": "Chris Wood",
+      "assisted_shots": 5,
+      "assisted_xg": 1.0220104102045298
+    },
+    {
+      "player": "Curtis Jones",
+      "assisted_shots": 5,
+      "assisted_xg": 0.5963567681610584
+    },
+    {
+      "player": "Daichi Kamada",
+      "assisted_shots": 5,
+      "assisted_xg": 0.47447523660957813
+    },
+    {
+      "player": "Dango Ouattara",
+      "assisted_shots": 5,
+      "assisted_xg": 0.9725375045090914
+    },
+    {
+      "player": "Daniel Muñoz",
+      "assisted_shots": 5,
+      "assisted_xg": 0.35315653309226036
+    },
+    {
+      "player": "Elliot Anderson",
+      "assisted_shots": 5,
+      "assisted_xg": 0.9728244347497821
+    },
+    {
+      "player": "Estupiñán",
+      "assisted_shots": 5,
+      "assisted_xg": 0.6409456469118595
+    },
+    {
+      "player": "Facundo Buonanotte",
+      "assisted_shots": 5,
+      "assisted_xg": 0.7989517971873283
+    },
+    {
+      "player": "Gonçalo Guedes",
+      "assisted_shots": 5,
+      "assisted_xg": 0.6296512000262737
+    },
+    {
+      "player": "Jan Paul van Hecke",
+      "assisted_shots": 5,
+      "assisted_xg": 0.6350903958082199
+    },
+    {
+      "player": "Lucas Paquetá",
+      "assisted_shots": 5,
+      "assisted_xg": 0.3593639973551035
+    },
+    {
+      "player": "Mateus Fernandes",
+      "assisted_shots": 5,
+      "assisted_xg": 0.39142386615276337
+    },
+    {
+      "player": "Matheus Nunes",
+      "assisted_shots": 5,
+      "assisted_xg": 0.5797136016190052
+    },
+    {
+      "player": "Neco Williams",
+      "assisted_shots": 5,
+      "assisted_xg": 1.0138899385929108
+    },
+    {
+      "player": "Nicolas Jackson",
+      "assisted_shots": 5,
+      "assisted_xg": 0.6451428346335888
+    },
+    {
+      "player": "Reiss Nelson",
+      "assisted_shots": 5,
+      "assisted_xg": 0.44837950728833675
+    },
+    {
+      "player": "Ryan Manning",
+      "assisted_shots": 5,
+      "assisted_xg": 1.0486434139311314
+    },
+    {
+      "player": "Sandro Tonali",
+      "assisted_shots": 5,
+      "assisted_xg": 0.2999847661703825
+    },
+    {
+      "player": "Sasa Lukic",
+      "assisted_shots": 5,
+      "assisted_xg": 0.9710610173642635
+    },
+    {
+      "player": "Aaron Wan-Bissaka",
+      "assisted_shots": 4,
+      "assisted_xg": 0.14082539267838
+    },
+    {
+      "player": "Alejandro Garnacho",
+      "assisted_shots": 4,
+      "assisted_xg": 0.9949579313397408
+    },
+    {
+      "player": "Alexander Isak",
+      "assisted_shots": 4,
+      "assisted_xg": 0.5549683608114719
+    },
+    {
+      "player": "Brajan Gruda",
+      "assisted_shots": 4,
+      "assisted_xg": 0.8943423796445131
+    },
+    {
+      "player": "Carlos Baleba",
+      "assisted_shots": 4,
+      "assisted_xg": 0.19002588279545307
+    },
+    {
+      "player": "Christian Eriksen",
+      "assisted_shots": 4,
+      "assisted_xg": 0.8012473983690143
+    },
+    {
+      "player": "Iyenoma Destiny Udogie",
+      "assisted_shots": 4,
+      "assisted_xg": 0.5432264693081379
+    },
+    {
+      "player": "Jack Hinshelwood",
+      "assisted_shots": 4,
+      "assisted_xg": 0.4277849309146404
+    },
+    {
+      "player": "Jadon Sancho",
+      "assisted_shots": 4,
+      "assisted_xg": 0.313006104901433
+    },
+    {
+      "player": "Joe Willock",
+      "assisted_shots": 4,
+      "assisted_xg": 0.7101424485445023
+    },
+    {
+      "player": "John McGinn",
+      "assisted_shots": 4,
+      "assisted_xg": 0.3809658754616976
+    },
+    {
+      "player": "Joshua Zirkzee",
+      "assisted_shots": 4,
+      "assisted_xg": 0.35354378819465637
+    },
+    {
+      "player": "João Pedro",
+      "assisted_shots": 4,
+      "assisted_xg": 0.8661526683717966
+    },
+    {
+      "player": "Kevin De Bruyne",
+      "assisted_shots": 4,
+      "assisted_xg": 0.5169986486434937
+    },
+    {
+      "player": "Leandro Trossard",
+      "assisted_shots": 4,
+      "assisted_xg": 0.47808349318802357
+    },
+    {
+      "player": "Mads Roerslev",
+      "assisted_shots": 4,
+      "assisted_xg": 0.6605974603444338
+    },
+    {
+      "player": "Matt O'Riley",
+      "assisted_shots": 4,
+      "assisted_xg": 0.7605244908481836
+    },
+    {
+      "player": "Max Kilman",
+      "assisted_shots": 4,
+      "assisted_xg": 0.2427816428244114
+    },
+    {
+      "player": "Mohammed Kudus",
+      "assisted_shots": 4,
+      "assisted_xg": 0.22068852931261063
+    },
+    {
+      "player": "Ollie Watkins",
+      "assisted_shots": 4,
+      "assisted_xg": 0.3591493330895901
+    },
+    {
+      "player": "Pablo Sarabia",
+      "assisted_shots": 4,
+      "assisted_xg": 0.15278645418584347
+    },
+    {
+      "player": "Tom Cairney",
+      "assisted_shots": 4,
+      "assisted_xg": 0.5527294706553221
+    },
+    {
+      "player": "Will Hughes",
+      "assisted_shots": 4,
+      "assisted_xg": 0.2509523071348667
+    },
+    {
+      "player": "Ashley Young",
+      "assisted_shots": 3,
+      "assisted_xg": 0.2276819497346878
+    },
+    {
+      "player": "Carlos Soler",
+      "assisted_shots": 3,
+      "assisted_xg": 0.13209540396928787
+    },
+    {
+      "player": "Danny Welbeck",
+      "assisted_shots": 3,
+      "assisted_xg": 0.6246507987380028
+    },
+    {
+      "player": "David Brooks",
+      "assisted_shots": 3,
+      "assisted_xg": 0.38613427244126797
+    },
+    {
+      "player": "Diogo Dalot",
+      "assisted_shots": 3,
+      "assisted_xg": 0.09552803076803684
+    },
+    {
+      "player": "Emile Smith-Rowe",
+      "assisted_shots": 3,
+      "assisted_xg": 0.14487412571907043
+    },
+    {
+      "player": "Ethan Nwaneri",
+      "assisted_shots": 3,
+      "assisted_xg": 0.11417369451373816
+    },
+    {
+      "player": "Fabian Schär",
+      "assisted_shots": 3,
+      "assisted_xg": 0.18080647476017475
+    },
+    {
+      "player": "Harry Maguire",
+      "assisted_shots": 3,
+      "assisted_xg": 0.740932509303093
+    },
+    {
+      "player": "Harry Winks",
+      "assisted_shots": 3,
+      "assisted_xg": 0.1655423901975155
+    },
+    {
+      "player": "Jean-Philippe Mateta",
+      "assisted_shots": 3,
+      "assisted_xg": 0.4968203119933605
+    },
+    {
+      "player": "Jesper Lindstrom",
+      "assisted_shots": 3,
+      "assisted_xg": 0.6565504893660545
+    },
+    {
+      "player": "Joe Ayodele-Aribo",
+      "assisted_shots": 3,
+      "assisted_xg": 0.6153282802551985
+    },
+    {
+      "player": "Josko Gvardiol",
+      "assisted_shots": 3,
+      "assisted_xg": 0.2563901487737894
+    },
+    {
+      "player": "Jota Silva",
+      "assisted_shots": 3,
+      "assisted_xg": 0.170929042622447
+    },
+    {
+      "player": "João Gomes",
+      "assisted_shots": 3,
+      "assisted_xg": 0.1509932093322277
+    },
+    {
+      "player": "Justin Devenny",
+      "assisted_shots": 3,
+      "assisted_xg": 0.15947802178561687
+    },
+    {
+      "player": "Jørgen Strand Larsen",
+      "assisted_shots": 3,
+      "assisted_xg": 0.4946386869996786
+    },
+    {
+      "player": "Kai Havertz",
+      "assisted_shots": 3,
+      "assisted_xg": 0.35591984540224075
+    },
+    {
+      "player": "Kevin Schade",
+      "assisted_shots": 3,
+      "assisted_xg": 0.4927694797515869
+    },
+    {
+      "player": "Kobbie Mainoo",
+      "assisted_shots": 3,
+      "assisted_xg": 0.5954881235957146
+    },
+    {
+      "player": "Leon Bailey",
+      "assisted_shots": 3,
+      "assisted_xg": 0.7035583332180977
+    },
+    {
+      "player": "Liam Delap",
+      "assisted_shots": 3,
+      "assisted_xg": 0.5247649997472763
+    },
+    {
+      "player": "Manuel Akanji",
+      "assisted_shots": 3,
+      "assisted_xg": 0.10367265902459621
+    },
+    {
+      "player": "Marc Cucurella",
+      "assisted_shots": 3,
+      "assisted_xg": 0.7685004025697708
+    },
+    {
+      "player": "Mikel Merino",
+      "assisted_shots": 3,
+      "assisted_xg": 0.16383761540055275
+    },
+    {
+      "player": "Niclas Füllkrug",
+      "assisted_shots": 3,
+      "assisted_xg": 0.32065464556217194
+    },
+    {
+      "player": "Nélson Semedo",
+      "assisted_shots": 3,
+      "assisted_xg": 0.4838666208088398
+    },
+    {
+      "player": "Patrick Dorgu",
+      "assisted_shots": 3,
+      "assisted_xg": 0.12177784368395805
+    },
+    {
+      "player": "Paul Onuachu",
+      "assisted_shots": 3,
+      "assisted_xg": 0.16498758643865585
+    },
+    {
+      "player": "Ryan Gravenberch",
+      "assisted_shots": 3,
+      "assisted_xg": 0.2565363012254238
+    },
+    {
+      "player": "Ryan Sessegnon",
+      "assisted_shots": 3,
+      "assisted_xg": 0.2419864609837532
+    },
+    {
+      "player": "Taylor Harwood-Bellis",
+      "assisted_shots": 3,
+      "assisted_xg": 0.8101681377738714
+    },
+    {
+      "player": "Tyrick Mitchell",
+      "assisted_shots": 3,
+      "assisted_xg": 0.8035615980625153
+    },
+    {
+      "player": "Vitalii Mykolenko",
+      "assisted_shots": 3,
+      "assisted_xg": 0.1076975530013442
+    },
+    {
+      "player": "Vitaly Janelt",
+      "assisted_shots": 3,
+      "assisted_xg": 0.21950187254697084
+    },
+    {
+      "player": "Yankuba Minteh",
+      "assisted_shots": 3,
+      "assisted_xg": 0.11327114515006542
+    },
+    {
+      "player": "Yasin Ayari",
+      "assisted_shots": 3,
+      "assisted_xg": 0.693609319627285
+    },
+    {
+      "player": "Adam Armstrong",
+      "assisted_shots": 2,
+      "assisted_xg": 0.1726192608475685
+    },
+    {
+      "player": "Adam Wharton",
+      "assisted_shots": 2,
+      "assisted_xg": 0.3709500916302204
+    },
+    {
+      "player": "Alex Scott",
+      "assisted_shots": 2,
+      "assisted_xg": 0.1584042189642787
+    },
+    {
+      "player": "Carlos Alcaraz",
+      "assisted_shots": 2,
+      "assisted_xg": 0.37225794792175293
+    },
+    {
+      "player": "Christian Nørgaard",
+      "assisted_shots": 2,
+      "assisted_xg": 0.03817620687186718
+    },
+    {
+      "player": "Conor Chaplin",
+      "assisted_shots": 2,
+      "assisted_xg": 0.02863865438848734
+    },
+    {
+      "player": "Crysencio Summerville",
+      "assisted_shots": 2,
+      "assisted_xg": 0.41068853437900543
+    },
+    {
+      "player": "Dan Burn",
+      "assisted_shots": 2,
+      "assisted_xg": 0.39768735878169537
+    },
+    {
+      "player": "Dara O'Shea",
+      "assisted_shots": 2,
+      "assisted_xg": 0.6307773236185312
+    },
+    {
+      "player": "Edson Álvarez",
+      "assisted_shots": 2,
+      "assisted_xg": 0.04414208419620991
+    },
+    {
+      "player": "Emerson",
+      "assisted_shots": 2,
+      "assisted_xg": 0.09193371050059795
+    },
+    {
+      "player": "Erling Haaland",
+      "assisted_shots": 2,
+      "assisted_xg": 0.27780395932495594
+    },
+    {
+      "player": "Evanilson",
+      "assisted_shots": 2,
+      "assisted_xg": 0.17125631123781204
+    },
+    {
+      "player": "Fabio Carvalho",
+      "assisted_shots": 2,
+      "assisted_xg": 0.13975991681218147
+    },
+    {
+      "player": "Georginio Rutter",
+      "assisted_shots": 2,
+      "assisted_xg": 0.09363401308655739
+    },
+    {
+      "player": "Harry Wilson",
+      "assisted_shots": 2,
+      "assisted_xg": 0.15837937593460083
+    },
+    {
+      "player": "Harvey Elliott",
+      "assisted_shots": 2,
+      "assisted_xg": 0.1284919548779726
+    },
+    {
+      "player": "Iliman Ndiaye",
+      "assisted_shots": 2,
+      "assisted_xg": 0.14331330358982086
+    },
+    {
+      "player": "James Justin",
+      "assisted_shots": 2,
+      "assisted_xg": 0.06560420989990234
+    },
+    {
+      "player": "James McAtee",
+      "assisted_shots": 2,
+      "assisted_xg": 0.5023497343063354
+    },
+    {
+      "player": "James Tarkowski",
+      "assisted_shots": 2,
+      "assisted_xg": 0.12284399848431349
+    },
+    {
+      "player": "James Ward-Prowse",
+      "assisted_shots": 2,
+      "assisted_xg": 0.14946002140641212
+    },
+    {
+      "player": "Jamie Vardy",
+      "assisted_shots": 2,
+      "assisted_xg": 0.0813822727650404
+    },
+    {
+      "player": "Joelinton",
+      "assisted_shots": 2,
+      "assisted_xg": 0.15506764873862267
+    },
+    {
+      "player": "Jordan Ayew",
+      "assisted_shots": 2,
+      "assisted_xg": 0.17534127458930016
+    },
+    {
+      "player": "Julio Enciso",
+      "assisted_shots": 2,
+      "assisted_xg": 0.05097375437617302
+    },
+    {
+      "player": "Kieran Trippier",
+      "assisted_shots": 2,
+      "assisted_xg": 0.05375231243669987
+    },
+    {
+      "player": "Kristoffer Ajer",
+      "assisted_shots": 2,
+      "assisted_xg": 0.12572231609374285
+    },
+    {
+      "player": "Lloyd Kelly",
+      "assisted_shots": 2,
+      "assisted_xg": 0.3751976788043976
+    },
+    {
+      "player": "Lucas Bergvall",
+      "assisted_shots": 2,
+      "assisted_xg": 0.04911724478006363
+    },
+    {
+      "player": "Luis Sinisterra",
+      "assisted_shots": 2,
+      "assisted_xg": 0.6254261126741767
+    },
+    {
+      "player": "Manuel Ugarte",
+      "assisted_shots": 2,
+      "assisted_xg": 0.623878613114357
+    },
+    {
+      "player": "Marc Guehi",
+      "assisted_shots": 2,
+      "assisted_xg": 0.5005808621644974
+    },
+    {
+      "player": "Marco Asensio",
+      "assisted_shots": 2,
+      "assisted_xg": 0.09907198324799538
+    },
+    {
+      "player": "Mario Lemina",
+      "assisted_shots": 2,
+      "assisted_xg": 0.20882069692015648
+    },
+    {
+      "player": "Marshall Munetsi",
+      "assisted_shots": 2,
+      "assisted_xg": 0.10564424842596054
+    },
+    {
+      "player": "Mathias Jensen",
+      "assisted_shots": 2,
+      "assisted_xg": 0.8301900327205658
+    },
+    {
+      "player": "Mathys Tel",
+      "assisted_shots": 2,
+      "assisted_xg": 0.06211874075233936
+    },
+    {
+      "player": "Nicolás Domínguez",
+      "assisted_shots": 2,
+      "assisted_xg": 0.07055874355137348
+    },
+    {
+      "player": "Noussair Mazraoui",
+      "assisted_shots": 2,
+      "assisted_xg": 0.4019796531647444
+    },
+    {
+      "player": "Ola Aina",
+      "assisted_shots": 2,
+      "assisted_xg": 0.31329967826604843
+    },
+    {
+      "player": "Omar Marmoush",
+      "assisted_shots": 2,
+      "assisted_xg": 0.1082615852355957
+    },
+    {
+      "player": "Pape Sarr",
+      "assisted_shots": 2,
+      "assisted_xg": 0.07650095969438553
+    },
+    {
+      "player": "Reece James",
+      "assisted_shots": 2,
+      "assisted_xg": 0.10908043384552002
+    },
+    {
+      "player": "Rodrigo Muniz",
+      "assisted_shots": 2,
+      "assisted_xg": 0.07068104296922684
+    },
+    {
+      "player": "Ross Barkley",
+      "assisted_shots": 2,
+      "assisted_xg": 0.14524120278656483
+    },
+    {
+      "player": "Ryan Yates",
+      "assisted_shots": 2,
+      "assisted_xg": 0.1406821273267269
+    },
+    {
+      "player": "Rúben Dias",
+      "assisted_shots": 2,
+      "assisted_xg": 0.05536547303199768
+    },
+    {
+      "player": "Son Heung-Min",
+      "assisted_shots": 2,
+      "assisted_xg": 0.06793132796883583
+    },
+    {
+      "player": "Tomas Soucek",
+      "assisted_shots": 2,
+      "assisted_xg": 0.09563226252794266
+    },
+    {
+      "player": "Tyler Adams",
+      "assisted_shots": 2,
+      "assisted_xg": 0.32333359494805336
+    },
+    {
+      "player": "William Smallbone",
+      "assisted_shots": 2,
+      "assisted_xg": 0.06379545666277409
+    },
+    {
+      "player": "Willian",
+      "assisted_shots": 2,
+      "assisted_xg": 0.05712981894612312
+    },
+    {
+      "player": "Wilson Odobert",
+      "assisted_shots": 2,
+      "assisted_xg": 0.11244203243404627
+    },
+    {
+      "player": "Yoane Wissa",
+      "assisted_shots": 2,
+      "assisted_xg": 0.14859046414494514
+    },
+    {
+      "player": "Yukinari Sugawara",
+      "assisted_shots": 2,
+      "assisted_xg": 0.14380872808396816
+    },
+    {
+      "player": "Aaron Cresswell",
+      "assisted_shots": 1,
+      "assisted_xg": 0.054210029542446136
+    },
+    {
+      "player": "Abdul Fatawu",
+      "assisted_shots": 1,
+      "assisted_xg": 0.0623001828789711
+    },
+    {
+      "player": "Amadou Onana",
+      "assisted_shots": 1,
+      "assisted_xg": 0.04703458398580551
+    },
+    {
+      "player": "André",
+      "assisted_shots": 1,
+      "assisted_xg": 0.09338956326246262
+    },
+    {
+      "player": "Antony",
+      "assisted_shots": 1,
+      "assisted_xg": 0.010082212276756763
+    },
+    {
+      "player": "Archie Gray",
+      "assisted_shots": 1,
+      "assisted_xg": 0.03898044303059578
+    },
+    {
+      "player": "Axel Tuanzebe",
+      "assisted_shots": 1,
+      "assisted_xg": 0.026383714750409126
+    },
+    {
+      "player": "Ben Brereton Díaz",
+      "assisted_shots": 1,
+      "assisted_xg": 0.030219756066799164
+    },
+    {
+      "player": "Ben Chilwell",
+      "assisted_shots": 1,
+      "assisted_xg": 0.05055457726120949
+    },
+    {
+      "player": "Boubakary Soumare",
+      "assisted_shots": 1,
+      "assisted_xg": 0.015159119851887226
+    },
+    {
+      "player": "Callum Wilson",
+      "assisted_shots": 1,
+      "assisted_xg": 0.019894713535904884
+    },
+    {
+      "player": "Cameron Burgess",
+      "assisted_shots": 1,
+      "assisted_xg": 0.01346988882869482
+    },
+    {
+      "player": "Carlos Forbs",
+      "assisted_shots": 1,
+      "assisted_xg": 0.03507748618721962
+    },
+    {
+      "player": "Chimuanya Ugochukwu",
+      "assisted_shots": 1,
+      "assisted_xg": 0.12393573671579361
+    },
+    {
+      "player": "Christopher Nkunku",
+      "assisted_shots": 1,
+      "assisted_xg": 0.07290854305028915
+    },
+    {
+      "player": "Craig Dawson",
+      "assisted_shots": 1,
+      "assisted_xg": 0.057655010372400284
+    },
+    {
+      "player": "Danny Ings",
+      "assisted_shots": 1,
+      "assisted_xg": 0.30436453223228455
+    },
+    {
+      "player": "Darwin Núñez",
+      "assisted_shots": 1,
+      "assisted_xg": 0.05780287832021713
+    },
+    {
+      "player": "Diego Gómez",
+      "assisted_shots": 1,
+      "assisted_xg": 0.04723750799894333
+    },
+    {
+      "player": "Diogo Jota",
+      "assisted_shots": 1,
+      "assisted_xg": 0.05613001808524132
+    },
+    {
+      "player": "Dominic Calvert-Lewin",
+      "assisted_shots": 1,
+      "assisted_xg": 0.027036655694246292
+    },
+    {
+      "player": "Ethan Pinnock",
+      "assisted_shots": 1,
+      "assisted_xg": 0.059095390141010284
+    },
+    {
+      "player": "Gabriel",
+      "assisted_shots": 1,
+      "assisted_xg": 0.11126524955034256
+    },
+    {
+      "player": "George Hirst",
+      "assisted_shots": 1,
+      "assisted_xg": 0.06151195615530014
+    },
+    {
+      "player": "Harvey Barnes",
+      "assisted_shots": 1,
+      "assisted_xg": 0.3216659724712372
+    },
+    {
+      "player": "Hee-Chan Hwang",
+      "assisted_shots": 1,
+      "assisted_xg": 0.014090562239289284
+    },
+    {
+      "player": "Ian Maatsen",
+      "assisted_shots": 1,
+      "assisted_xg": 0.08273781090974808
+    },
+    {
+      "player": "Ibrahima Konaté",
+      "assisted_shots": 1,
+      "assisted_xg": 0.03540341183543205
+    },
+    {
+      "player": "Idrissa Gueye",
+      "assisted_shots": 1,
+      "assisted_xg": 0.06510977447032928
+    },
+    {
+      "player": "Jack Taylor",
+      "assisted_shots": 1,
+      "assisted_xg": 0.052048370242118835
+    },
+    {
+      "player": "Jacob Greaves",
+      "assisted_shots": 1,
+      "assisted_xg": 0.061039038002491
+    },
+    {
+      "player": "Jakub Kiwior",
+      "assisted_shots": 1,
+      "assisted_xg": 0.07606532424688339
+    },
+    {
+      "player": "James Garner",
+      "assisted_shots": 1,
+      "assisted_xg": 0.026950553059577942
+    },
+    {
+      "player": "Jean-Clair Todibo",
+      "assisted_shots": 1,
+      "assisted_xg": 0.007142075337469578
+    },
+    {
+      "player": "Jefferson Lerma",
+      "assisted_shots": 1,
+      "assisted_xg": 0.14386223256587982
+    },
+    {
+      "player": "Jens Cajuste",
+      "assisted_shots": 1,
+      "assisted_xg": 0.03072384186089039
+    },
+    {
+      "player": "Jhon Durán",
+      "assisted_shots": 1,
+      "assisted_xg": 0.05140981823205948
+    },
+    {
+      "player": "João Félix",
+      "assisted_shots": 1,
+      "assisted_xg": 0.07647290825843811
+    },
+    {
+      "player": "Kalvin Phillips",
+      "assisted_shots": 1,
+      "assisted_xg": 0.08390778303146362
+    },
+    {
+      "player": "Kenny Tete",
+      "assisted_shots": 1,
+      "assisted_xg": 0.0449378602206707
+    },
+    {
+      "player": "Kiernan Dewsbury-Hall",
+      "assisted_shots": 1,
+      "assisted_xg": 0.06536677479743958
+    },
+    {
+      "player": "Konstantinos Mavropanos",
+      "assisted_shots": 1,
+      "assisted_xg": 0.2951253056526184
+    },
+    {
+      "player": "Levi Colwill",
+      "assisted_shots": 1,
+      "assisted_xg": 0.04366569221019745
+    },
+    {
+      "player": "Lisandro Martínez",
+      "assisted_shots": 1,
+      "assisted_xg": 0.050078392028808594
+    },
+    {
+      "player": "Malo Gusto",
+      "assisted_shots": 1,
+      "assisted_xg": 0.09564448148012161
+    },
+    {
+      "player": "Mason Mount",
+      "assisted_shots": 1,
+      "assisted_xg": 0.09431314468383789
+    },
+    {
+      "player": "Mats Wieffer",
+      "assisted_shots": 1,
+      "assisted_xg": 0.09818664938211441
+    },
+    {
+      "player": "Maxence Lacroix",
+      "assisted_shots": 1,
+      "assisted_xg": 0.09813690185546875
+    },
+    {
+      "player": "Murillo",
+      "assisted_shots": 1,
+      "assisted_xg": 0.06839937716722488
+    },
+    {
+      "player": "Nico O'Reilly",
+      "assisted_shots": 1,
+      "assisted_xg": 0.07866261154413223
+    },
+    {
+      "player": "Nikola Milenkovic",
+      "assisted_shots": 1,
+      "assisted_xg": 0.016365941613912582
+    },
+    {
+      "player": "Raheem Sterling",
+      "assisted_shots": 1,
+      "assisted_xg": 0.0441930890083313
+    },
+    {
+      "player": "Rasmus Højlund",
+      "assisted_shots": 1,
+      "assisted_xg": 0.01786896586418152
+    },
+    {
+      "player": "Raúl Jiménez",
+      "assisted_shots": 1,
+      "assisted_xg": 0.09372971951961517
+    },
+    {
+      "player": "Riccardo Calafiori",
+      "assisted_shots": 1,
+      "assisted_xg": 0.12224210053682327
+    },
+    {
+      "player": "Rico Lewis",
+      "assisted_shots": 1,
+      "assisted_xg": 0.04070940986275673
+    },
+    {
+      "player": "Rodrigo Bentancur",
+      "assisted_shots": 1,
+      "assisted_xg": 0.01711953990161419
+    },
+    {
+      "player": "Sean Longstaff",
+      "assisted_shots": 1,
+      "assisted_xg": 0.05242461338639259
+    },
+    {
+      "player": "Sepp van den Berg",
+      "assisted_shots": 1,
+      "assisted_xg": 0.040236696600914
+    },
+    {
+      "player": "Stephy Mavididi",
+      "assisted_shots": 1,
+      "assisted_xg": 0.02053631842136383
+    },
+    {
+      "player": "Sven Botman",
+      "assisted_shots": 1,
+      "assisted_xg": 0.5923099517822266
+    },
+    {
+      "player": "Thomas Partey",
+      "assisted_shots": 1,
+      "assisted_xg": 0.09467197209596634
+    },
+    {
+      "player": "Tim Iroegbunam",
+      "assisted_shots": 1,
+      "assisted_xg": 0.06684548407793045
+    },
+    {
+      "player": "Timothy Castagne",
+      "assisted_shots": 1,
+      "assisted_xg": 0.37324225902557373
+    },
+    {
+      "player": "Virgil van Dijk",
+      "assisted_shots": 1,
+      "assisted_xg": 0.0279384758323431
+    },
+    {
+      "player": "Vladimir Coufal",
+      "assisted_shots": 1,
+      "assisted_xg": 0.02182728797197342
+    },
+    {
+      "player": "Yehor Yarmolyuk",
+      "assisted_shots": 1,
+      "assisted_xg": 0.05927535519003868
+    }
+  ]
+}

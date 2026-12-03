@@ -1,0 +1,22 @@
+{
+  "Q1": {
+    "matches_pandas": true,
+    "rows": 351
+  },
+  "Q2": {
+    "matches_pandas": true,
+    "rows": 351
+  },
+  "Q3": {
+    "matches_pandas": true,
+    "rows": 271
+  },
+  "Q4": {
+    "matches_pandas": true,
+    "rows": 20
+  },
+  "Q5": {
+    "matches_pandas": true,
+    "rows": 3
+  }
+}

@@ -803,3 +803,10 @@ Developed as part of the Data Science & Knowledge Engineering program at ESI.
 
 </div>
 
+
+
+## Knowledge Graph - livraison Membre 3
+
+Module Neo4j, cinq requêtes validées et page Streamlit : [installation](docs/knowledge_graph/setup.md), [contrat Python](docs/knowledge_graph/streamlit_integration.md), [rapport et preuves](reports/member3/technical_report.md).
+
+Depuis la racine : `python -m src.graph.build_graph`, puis `python -m streamlit run app/pages/04_Knowledge_Explorer.py`. Configurer .env et démarrer Neo4j au préalable.

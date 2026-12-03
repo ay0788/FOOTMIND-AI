@@ -1,0 +1,429 @@
+{
+  "namespace": "footmind:v1:b08a541ff3041fc875e924178fb938eaf34dea6d9e5ffb0169c7cacd2ea8e068",
+  "nodes": {
+    "Player": 351,
+    "Team": 20,
+    "Match": 367,
+    "Shot": 1500,
+    "Situation": 5,
+    "Zone": 3
+  },
+  "relationships": {
+    "ASSISTS": 1046,
+    "PLAYS_FOR": 354,
+    "TAKES_SHOT": 1500,
+    "FOR_TEAM": 1500,
+    "HAS_SITUATION": 1500,
+    "LOCATED_IN": 1500,
+    "OCCURS_IN": 1500,
+    "PARTICIPATES_IN": 734
+  },
+  "unresolved_assists": [
+    {
+      "shot_id": "614954",
+      "assisted_by": "Sander Berge",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "613849",
+      "assisted_by": "Antonín Kinsky",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "608666",
+      "assisted_by": "Hamza Choudhury",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "625871",
+      "assisted_by": "Emiliano Martinez",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "605205",
+      "assisted_by": "Victor Kristiansen",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "609510",
+      "assisted_by": "James Hill",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "626205",
+      "assisted_by": "Cameron Archer",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "627166",
+      "assisted_by": "Kyle Walker-Peters",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "592409",
+      "assisted_by": "Dean Huijsen",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "600106",
+      "assisted_by": "Sam Morsy",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "636310",
+      "assisted_by": "Keane Lewis-Potter",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "627870",
+      "assisted_by": "Valentino Livramento",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "602958",
+      "assisted_by": "Jurriën Timber",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "595442",
+      "assisted_by": "Marcos Senesi",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "591180",
+      "assisted_by": "Marcos Senesi",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "632775",
+      "assisted_by": "Keane Lewis-Potter",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "618087",
+      "assisted_by": "Lucas Digne",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "601016",
+      "assisted_by": "Keane Lewis-Potter",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "594127",
+      "assisted_by": "Jurriën Timber",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "590983",
+      "assisted_by": "Lucas Digne",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "606264",
+      "assisted_by": "Sander Berge",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "588950",
+      "assisted_by": "Lewis Dunk",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "612647",
+      "assisted_by": "Cameron Archer",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "614939",
+      "assisted_by": "Kyle Walker-Peters",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "629301",
+      "assisted_by": "Konstantinos Tsimikas",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "609894",
+      "assisted_by": "Harrison Armstrong",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "626920",
+      "assisted_by": "Oscar Bobb",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "635120",
+      "assisted_by": "David Raya",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "617141",
+      "assisted_by": "Conor Townsend",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "609780",
+      "assisted_by": "Jakub Moder",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "598909",
+      "assisted_by": "Romeo Lavia",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "627243",
+      "assisted_by": "Solly March",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "590854",
+      "assisted_by": "Harrison Reed",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "606318",
+      "assisted_by": "Victor Kristiansen",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "597036",
+      "assisted_by": "André Onana",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "608416",
+      "assisted_by": "Ali Al-Hamadi",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "618085",
+      "assisted_by": "Lucas Digne",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "602956",
+      "assisted_by": "Jorginho",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "601663",
+      "assisted_by": "Kyle Walker",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "609550",
+      "assisted_by": "Rodrigo Gomes",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "619560",
+      "assisted_by": "Kieran Tierney",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "598513",
+      "assisted_by": "Tariq Lamptey",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "627659",
+      "assisted_by": "Ben Johnson",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "611864",
+      "assisted_by": "Wes Burns",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "611673",
+      "assisted_by": "Victor Kristiansen",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "605365",
+      "assisted_by": "Lucas Digne",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "617198",
+      "assisted_by": "Ederson",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "597112",
+      "assisted_by": "Victor Kristiansen",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "625720",
+      "assisted_by": "James Ward-Prowse",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "623221",
+      "assisted_by": "Wesley Fofana",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "584780",
+      "assisted_by": "James Milner",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "609163",
+      "assisted_by": "Kyle Walker-Peters",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "600163",
+      "assisted_by": "Ferdi Kadioglu",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "606303",
+      "assisted_by": "Philip Billing",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "613353",
+      "assisted_by": "José Sá",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "609953",
+      "assisted_by": "Keane Lewis-Potter",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "627681",
+      "assisted_by": "Konstantinos Tsimikas",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "611536",
+      "assisted_by": "Joshua King",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "632799",
+      "assisted_by": "Cameron Archer",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "606995",
+      "assisted_by": "Hamza Choudhury",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "597107",
+      "assisted_by": "Kyle Walker-Peters",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "631475",
+      "assisted_by": "Jay Robinson",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "608696",
+      "assisted_by": "Dean Huijsen",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "633320",
+      "assisted_by": "Valentino Livramento",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "588959",
+      "assisted_by": "Lewis Dunk",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "625420",
+      "assisted_by": "Ben White",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "631563",
+      "assisted_by": "Myles Lewis-Skelly",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "612316",
+      "assisted_by": "Chris Richards",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "631901",
+      "assisted_by": "James Ward-Prowse",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "621848",
+      "assisted_by": "Tyrique George",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "632090",
+      "assisted_by": "Konstantinos Tsimikas",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "629078",
+      "assisted_by": "Oleksandr Zinchenko",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "625131",
+      "assisted_by": "Ben Johnson",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "632731",
+      "assisted_by": "Sander Berge",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "590985",
+      "assisted_by": "Lucas Digne",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "611589",
+      "assisted_by": "Konstantinos Tsimikas",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "605440",
+      "assisted_by": "Philip Billing",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "635672",
+      "assisted_by": "Joel Ward",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "589230",
+      "assisted_by": "Sander Berge",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "636259",
+      "assisted_by": "James Ward-Prowse",
+      "reason": "unobserved, ambiguous or self-assist"
+    },
+    {
+      "shot_id": "606260",
+      "assisted_by": "Jurriën Timber",
+      "reason": "unobserved, ambiguous or self-assist"
+    }
+  ],
+  "status": "imported"
+}
