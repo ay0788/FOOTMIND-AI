@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "data": {
+    "nodes": {
+      "Player": 351,
+      "Team": 20,
+      "Match": 367,
+      "Shot": 1500,
+      "Situation": 5,
+      "Zone": 3
+    },
+    "relationships": {
+      "ASSISTS": 1046,
+      "TAKES_SHOT": 1500,
+      "PLAYS_FOR": 354,
+      "PARTICIPATES_IN": 734,
+      "FOR_TEAM": 1500,
+      "LOCATED_IN": 1500,
+      "OCCURS_IN": 1500,
+      "HAS_SITUATION": 1500
+    },
+    "total_relationships": 9634
+  },
+  "error": null,
+  "namespace": "footmind:v1:b08a541ff3041fc875e924178fb938eaf34dea6d9e5ffb0169c7cacd2ea8e068"
+}

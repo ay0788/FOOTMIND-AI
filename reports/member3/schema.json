@@ -1,0 +1,73 @@
+{
+  "ok": true,
+  "data": [
+    {
+      "name": "footmind_match",
+      "type": "UNIQUENESS",
+      "labelsOrTypes": [
+        "Match"
+      ],
+      "properties": [
+        "namespace",
+        "fixture_id"
+      ]
+    },
+    {
+      "name": "footmind_player",
+      "type": "UNIQUENESS",
+      "labelsOrTypes": [
+        "Player"
+      ],
+      "properties": [
+        "namespace",
+        "player_id"
+      ]
+    },
+    {
+      "name": "footmind_shot",
+      "type": "UNIQUENESS",
+      "labelsOrTypes": [
+        "Shot"
+      ],
+      "properties": [
+        "namespace",
+        "shot_id"
+      ]
+    },
+    {
+      "name": "footmind_situation",
+      "type": "UNIQUENESS",
+      "labelsOrTypes": [
+        "Situation"
+      ],
+      "properties": [
+        "namespace",
+        "name"
+      ]
+    },
+    {
+      "name": "footmind_team",
+      "type": "UNIQUENESS",
+      "labelsOrTypes": [
+        "Team"
+      ],
+      "properties": [
+        "namespace",
+        "team_id"
+      ]
+    },
+    {
+      "name": "footmind_zone",
+      "type": "UNIQUENESS",
+      "labelsOrTypes": [
+        "Zone"
+      ],
+      "properties": [
+        "namespace",
+        "name"
+      ]
+    }
+  ],
+  "error": null,
+  "namespace": "footmind:v1:b08a541ff3041fc875e924178fb938eaf34dea6d9e5ffb0169c7cacd2ea8e068"
+}

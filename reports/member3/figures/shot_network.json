@@ -1,0 +1,141 @@
+{
+  "ok": true,
+  "data": {
+    "nodes": [
+      {
+        "id": "Match:19134935",
+        "label": "19134935",
+        "type": "Match",
+        "properties": {
+          "score": "4-1",
+          "fixture_id": "19134935",
+          "date": "2025-02-25"
+        }
+      },
+      {
+        "id": "Player:5675",
+        "label": "Ismaila Sarr",
+        "type": "Player",
+        "properties": {
+          "name": "Ismaila Sarr",
+          "player_id": "5675"
+        }
+      },
+      {
+        "id": "Player:8706",
+        "label": "Eberechi Eze",
+        "type": "Player",
+        "properties": {
+          "name": "Eberechi Eze",
+          "player_id": "8706"
+        }
+      },
+      {
+        "id": "Shot:619501",
+        "label": "619501",
+        "type": "Shot",
+        "properties": {
+          "minute": 37,
+          "distance": 10.012495422793704,
+          "understat_xg": 0.6034481525421143,
+          "shot_id": "619501",
+          "y": 0.544000015258789,
+          "angle": 38.843968278125445,
+          "xG": 0.6034481525421143,
+          "x": 0.909000015258789
+        }
+      },
+      {
+        "id": "Situation:OpenPlay",
+        "label": "OpenPlay",
+        "type": "Situation",
+        "properties": {
+          "name": "OpenPlay"
+        }
+      },
+      {
+        "id": "Team:Crystal Palace",
+        "label": "Crystal Palace",
+        "type": "Team",
+        "properties": {
+          "name": "Crystal Palace",
+          "team_id": "Crystal Palace"
+        }
+      },
+      {
+        "id": "Zone:Surface de réparation",
+        "label": "Surface de réparation",
+        "type": "Zone",
+        "properties": {
+          "name": "Surface de réparation"
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": "Player:5675|PLAYS_FOR|Team:Crystal Palace",
+        "source": "Player:5675",
+        "target": "Team:Crystal Palace",
+        "type": "PLAYS_FOR"
+      },
+      {
+        "id": "Player:5675|TAKES_SHOT|Shot:619501",
+        "source": "Player:5675",
+        "target": "Shot:619501",
+        "type": "TAKES_SHOT"
+      },
+      {
+        "id": "Player:8706|ASSISTS|Shot:619501",
+        "source": "Player:8706",
+        "target": "Shot:619501",
+        "type": "ASSISTS"
+      },
+      {
+        "id": "Player:8706|PLAYS_FOR|Team:Crystal Palace",
+        "source": "Player:8706",
+        "target": "Team:Crystal Palace",
+        "type": "PLAYS_FOR"
+      },
+      {
+        "id": "Shot:619501|FOR_TEAM|Team:Crystal Palace",
+        "source": "Shot:619501",
+        "target": "Team:Crystal Palace",
+        "type": "FOR_TEAM"
+      },
+      {
+        "id": "Shot:619501|HAS_SITUATION|Situation:OpenPlay",
+        "source": "Shot:619501",
+        "target": "Situation:OpenPlay",
+        "type": "HAS_SITUATION"
+      },
+      {
+        "id": "Shot:619501|LOCATED_IN|Zone:Surface de réparation",
+        "source": "Shot:619501",
+        "target": "Zone:Surface de réparation",
+        "type": "LOCATED_IN"
+      },
+      {
+        "id": "Shot:619501|OCCURS_IN|Match:19134935",
+        "source": "Shot:619501",
+        "target": "Match:19134935",
+        "type": "OCCURS_IN"
+      },
+      {
+        "id": "Team:Crystal Palace|PARTICIPATES_IN|Match:19134935",
+        "source": "Team:Crystal Palace",
+        "target": "Match:19134935",
+        "type": "PARTICIPATES_IN"
+      }
+    ],
+    "truncated": false,
+    "shot_limit": 10,
+    "statistics": {
+      "shots": 1,
+      "total_xg": 0.6034481525421143,
+      "mean_xg": 0.6034481525421143
+    },
+    "scope": "Displayed shots only; sample, not full season"
+  },
+  "error": null,
+  "namespace": "footmind:v1:b08a541ff3041fc875e924178fb938eaf34dea6d9e5ffb0169c7cacd2ea8e068"
+}

@@ -1,0 +1,125 @@
+{
+  "source": "Pandas reference, not Cypher execution",
+  "rows": [
+    {
+      "team": "Liverpool",
+      "shots": 102,
+      "total_xg": 15.120025917887688,
+      "mean_xg": 0.14823554821458518
+    },
+    {
+      "team": "Brighton",
+      "shots": 86,
+      "total_xg": 12.664493909105659,
+      "mean_xg": 0.14726155708262392
+    },
+    {
+      "team": "Southampton",
+      "shots": 44,
+      "total_xg": 6.432473632507026,
+      "mean_xg": 0.14619258255697787
+    },
+    {
+      "team": "Crystal Palace",
+      "shots": 64,
+      "total_xg": 9.311344343237579,
+      "mean_xg": 0.14548975536308717
+    },
+    {
+      "team": "Aston Villa",
+      "shots": 76,
+      "total_xg": 10.738938099704683,
+      "mean_xg": 0.1413018171013774
+    },
+    {
+      "team": "Bournemouth",
+      "shots": 93,
+      "total_xg": 12.455609989352524,
+      "mean_xg": 0.13393129020809166
+    },
+    {
+      "team": "Newcastle United",
+      "shots": 80,
+      "total_xg": 10.60105699300766,
+      "mean_xg": 0.13251321241259575
+    },
+    {
+      "team": "Manchester United",
+      "shots": 79,
+      "total_xg": 10.358872586861253,
+      "mean_xg": 0.13112496945393992
+    },
+    {
+      "team": "Brentford",
+      "shots": 65,
+      "total_xg": 8.485589792020619,
+      "mean_xg": 0.13054753526185567
+    },
+    {
+      "team": "Chelsea",
+      "shots": 88,
+      "total_xg": 10.663569297641516,
+      "mean_xg": 0.12117692383683541
+    },
+    {
+      "team": "Arsenal",
+      "shots": 83,
+      "total_xg": 10.025386578403413,
+      "mean_xg": 0.12078779010124595
+    },
+    {
+      "team": "Fulham",
+      "shots": 93,
+      "total_xg": 10.941083249635994,
+      "mean_xg": 0.11764605644769886
+    },
+    {
+      "team": "Nottingham Forest",
+      "shots": 71,
+      "total_xg": 8.185459333471954,
+      "mean_xg": 0.11528815962636554
+    },
+    {
+      "team": "Manchester City",
+      "shots": 102,
+      "total_xg": 11.416932291351259,
+      "mean_xg": 0.11193070873873782
+    },
+    {
+      "team": "Ipswich",
+      "shots": 61,
+      "total_xg": 6.311885074712336,
+      "mean_xg": 0.10347352581495634
+    },
+    {
+      "team": "Wolverhampton Wanderers",
+      "shots": 69,
+      "total_xg": 6.375549521762878,
+      "mean_xg": 0.09239926843134605
+    },
+    {
+      "team": "West Ham",
+      "shots": 67,
+      "total_xg": 6.104545949026942,
+      "mean_xg": 0.09111262610487973
+    },
+    {
+      "team": "Everton",
+      "shots": 58,
+      "total_xg": 5.090247127227485,
+      "mean_xg": 0.08776288150392215
+    },
+    {
+      "team": "Leicester",
+      "shots": 52,
+      "total_xg": 4.510456793941557,
+      "mean_xg": 0.08673955372964534
+    },
+    {
+      "team": "Tottenham",
+      "shots": 67,
+      "total_xg": 5.253050639294088,
+      "mean_xg": 0.07840374088498639
+    }
+  ]
+}

@@ -1,0 +1,2111 @@
+{
+  "source": "Pandas reference, not Cypher execution",
+  "rows": [
+    {
+      "player": "Mohamed Salah",
+      "shots": 22,
+      "total_xg": 5.557024290785193,
+      "mean_xg": 0.2525920132175088
+    },
+    {
+      "player": "Ollie Watkins",
+      "shots": 16,
+      "total_xg": 4.709317781031132,
+      "mean_xg": 0.29433236131444573
+    },
+    {
+      "player": "Erling Haaland",
+      "shots": 18,
+      "total_xg": 4.082499319687486,
+      "mean_xg": 0.22680551776041588
+    },
+    {
+      "player": "Dango Ouattara",
+      "shots": 13,
+      "total_xg": 3.328768514096737,
+      "mean_xg": 0.2560591164689798
+    },
+    {
+      "player": "João Pedro",
+      "shots": 9,
+      "total_xg": 3.1915544979274273,
+      "mean_xg": 0.3546171664363808
+    },
+    {
+      "player": "Alexander Isak",
+      "shots": 14,
+      "total_xg": 2.972375888377428,
+      "mean_xg": 0.21231256345553057
+    },
+    {
+      "player": "Gabriel Martinelli",
+      "shots": 14,
+      "total_xg": 2.9464350901544094,
+      "mean_xg": 0.21045964929674352
+    },
+    {
+      "player": "Nicolas Jackson",
+      "shots": 15,
+      "total_xg": 2.596017800271511,
+      "mean_xg": 0.17306785335143407
+    },
+    {
+      "player": "Bruno Fernandes",
+      "shots": 17,
+      "total_xg": 2.5876773027703166,
+      "mean_xg": 0.1522163119276657
+    },
+    {
+      "player": "Harvey Barnes",
+      "shots": 18,
+      "total_xg": 2.482751954346895,
+      "mean_xg": 0.13793066413038307
+    },
+    {
+      "player": "Bryan Mbeumo",
+      "shots": 17,
+      "total_xg": 2.4118770034983754,
+      "mean_xg": 0.14187511785284562
+    },
+    {
+      "player": "Antoine Semenyo",
+      "shots": 19,
+      "total_xg": 2.401296941563487,
+      "mean_xg": 0.12638404955597302
+    },
+    {
+      "player": "Rodrigo Muniz",
+      "shots": 12,
+      "total_xg": 2.25064189825207,
+      "mean_xg": 0.18755349152100584
+    },
+    {
+      "player": "Ismaila Sarr",
+      "shots": 8,
+      "total_xg": 2.2425297796726227,
+      "mean_xg": 0.28031622245907784
+    },
+    {
+      "player": "Raúl Jiménez",
+      "shots": 17,
+      "total_xg": 2.211115579120815,
+      "mean_xg": 0.1300656223012244
+    },
+    {
+      "player": "Luis Díaz",
+      "shots": 15,
+      "total_xg": 2.1968952920287848,
+      "mean_xg": 0.14645968613525231
+    },
+    {
+      "player": "Paul Onuachu",
+      "shots": 7,
+      "total_xg": 2.053785864263773,
+      "mean_xg": 0.29339798060911043
+    },
+    {
+      "player": "Morgan Gibbs-White",
+      "shots": 15,
+      "total_xg": 1.8650735672563314,
+      "mean_xg": 0.12433823781708876
+    },
+    {
+      "player": "Joshua Zirkzee",
+      "shots": 6,
+      "total_xg": 1.8455386962741613,
+      "mean_xg": 0.3075897827123602
+    },
+    {
+      "player": "Chris Wood",
+      "shots": 10,
+      "total_xg": 1.8290828838944435,
+      "mean_xg": 0.18290828838944434
+    },
+    {
+      "player": "Kaoru Mitoma",
+      "shots": 6,
+      "total_xg": 1.8017649129033089,
+      "mean_xg": 0.3002941521505515
+    },
+    {
+      "player": "Daniel Muñoz",
+      "shots": 7,
+      "total_xg": 1.8014546744525433,
+      "mean_xg": 0.2573506677789347
+    },
+    {
+      "player": "Evanilson",
+      "shots": 8,
+      "total_xg": 1.7553920708596706,
+      "mean_xg": 0.21942400885745883
+    },
+    {
+      "player": "Kevin Schade",
+      "shots": 10,
+      "total_xg": 1.6985411178320646,
+      "mean_xg": 0.16985411178320647
+    },
+    {
+      "player": "Dominic Calvert-Lewin",
+      "shots": 8,
+      "total_xg": 1.6761579625308514,
+      "mean_xg": 0.20951974531635642
+    },
+    {
+      "player": "Marcus Tavernier",
+      "shots": 10,
+      "total_xg": 1.6570168156176805,
+      "mean_xg": 0.16570168156176807
+    },
+    {
+      "player": "Diogo Jota",
+      "shots": 7,
+      "total_xg": 1.5354000814259052,
+      "mean_xg": 0.21934286877512932
+    },
+    {
+      "player": "Christian Nørgaard",
+      "shots": 5,
+      "total_xg": 1.4707380905747414,
+      "mean_xg": 0.2941476181149483
+    },
+    {
+      "player": "Eddie Nketiah",
+      "shots": 6,
+      "total_xg": 1.4536441676318645,
+      "mean_xg": 0.24227402793864408
+    },
+    {
+      "player": "Pedro Neto",
+      "shots": 13,
+      "total_xg": 1.4258428933098912,
+      "mean_xg": 0.10968022256229933
+    },
+    {
+      "player": "Cole Palmer",
+      "shots": 17,
+      "total_xg": 1.4251779457554221,
+      "mean_xg": 0.08383399680914248
+    },
+    {
+      "player": "Dejan Kulusevski",
+      "shots": 7,
+      "total_xg": 1.410638004541397,
+      "mean_xg": 0.2015197149344853
+    },
+    {
+      "player": "Leandro Trossard",
+      "shots": 11,
+      "total_xg": 1.4006569320335984,
+      "mean_xg": 0.12733244836669078
+    },
+    {
+      "player": "Tomas Soucek",
+      "shots": 7,
+      "total_xg": 1.395841309800744,
+      "mean_xg": 0.1994059014001063
+    },
+    {
+      "player": "Eberechi Eze",
+      "shots": 13,
+      "total_xg": 1.3546918630599976,
+      "mean_xg": 0.10420706638923058
+    },
+    {
+      "player": "Enzo Fernández",
+      "shots": 3,
+      "total_xg": 1.3544390201568604,
+      "mean_xg": 0.4514796733856201
+    },
+    {
+      "player": "Anthony Gordon",
+      "shots": 9,
+      "total_xg": 1.3424262925982475,
+      "mean_xg": 0.14915847695536083
+    },
+    {
+      "player": "Yoane Wissa",
+      "shots": 11,
+      "total_xg": 1.3011522144079208,
+      "mean_xg": 0.11828656494617462
+    },
+    {
+      "player": "Jhon Durán",
+      "shots": 8,
+      "total_xg": 1.268381156027317,
+      "mean_xg": 0.15854764450341463
+    },
+    {
+      "player": "Darwin Núñez",
+      "shots": 7,
+      "total_xg": 1.2674341648817062,
+      "mean_xg": 0.18106202355452947
+    },
+    {
+      "player": "Kai Havertz",
+      "shots": 8,
+      "total_xg": 1.266674928367138,
+      "mean_xg": 0.15833436604589224
+    },
+    {
+      "player": "Anthony Elanga",
+      "shots": 8,
+      "total_xg": 1.2605826891958714,
+      "mean_xg": 0.15757283614948392
+    },
+    {
+      "player": "Fabian Schär",
+      "shots": 3,
+      "total_xg": 1.2160659804940224,
+      "mean_xg": 0.4053553268313408
+    },
+    {
+      "player": "Adam Armstrong",
+      "shots": 5,
+      "total_xg": 1.1861606538295746,
+      "mean_xg": 0.23723213076591493
+    },
+    {
+      "player": "Jørgen Strand Larsen",
+      "shots": 9,
+      "total_xg": 1.1831160448491573,
+      "mean_xg": 0.13145733831657302
+    },
+    {
+      "player": "Yankuba Minteh",
+      "shots": 8,
+      "total_xg": 1.1764449961483479,
+      "mean_xg": 0.14705562451854348
+    },
+    {
+      "player": "Noni Madueke",
+      "shots": 8,
+      "total_xg": 1.1732852384448051,
+      "mean_xg": 0.14666065480560064
+    },
+    {
+      "player": "Rasmus Højlund",
+      "shots": 3,
+      "total_xg": 1.1700807511806488,
+      "mean_xg": 0.39002691706021625
+    },
+    {
+      "player": "Danny Welbeck",
+      "shots": 11,
+      "total_xg": 1.164719596505165,
+      "mean_xg": 0.10588359968228774
+    },
+    {
+      "player": "Patson Daka",
+      "shots": 5,
+      "total_xg": 1.159712833352387,
+      "mean_xg": 0.23194256667047738
+    },
+    {
+      "player": "Liam Delap",
+      "shots": 9,
+      "total_xg": 1.146513368934393,
+      "mean_xg": 0.12739037432604366
+    },
+    {
+      "player": "Jamie Vardy",
+      "shots": 6,
+      "total_xg": 1.123867318034172,
+      "mean_xg": 0.187311219672362
+    },
+    {
+      "player": "Omar Marmoush",
+      "shots": 8,
+      "total_xg": 1.0803011171519756,
+      "mean_xg": 0.13503763964399695
+    },
+    {
+      "player": "Sávio",
+      "shots": 11,
+      "total_xg": 1.0731849633157253,
+      "mean_xg": 0.09756226939233867
+    },
+    {
+      "player": "Georginio Rutter",
+      "shots": 9,
+      "total_xg": 1.0524036586284637,
+      "mean_xg": 0.11693373984760708
+    },
+    {
+      "player": "Marcus Rashford",
+      "shots": 6,
+      "total_xg": 1.027882132679224,
+      "mean_xg": 0.17131368877987066
+    },
+    {
+      "player": "Emile Smith-Rowe",
+      "shots": 7,
+      "total_xg": 1.0257763992995024,
+      "mean_xg": 0.14653948561421462
+    },
+    {
+      "player": "Morgan Rogers",
+      "shots": 8,
+      "total_xg": 1.0053188055753708,
+      "mean_xg": 0.12566485069692135
+    },
+    {
+      "player": "Sammie Szmodics",
+      "shots": 3,
+      "total_xg": 0.9691343009471893,
+      "mean_xg": 0.3230447669823964
+    },
+    {
+      "player": "Simon Adingra",
+      "shots": 5,
+      "total_xg": 0.9583375155925751,
+      "mean_xg": 0.19166750311851502
+    },
+    {
+      "player": "Marco Asensio",
+      "shots": 5,
+      "total_xg": 0.9573822412639856,
+      "mean_xg": 0.19147644825279714
+    },
+    {
+      "player": "Jean-Philippe Mateta",
+      "shots": 5,
+      "total_xg": 0.9400483686476946,
+      "mean_xg": 0.18800967372953892
+    },
+    {
+      "player": "Jack Hinshelwood",
+      "shots": 4,
+      "total_xg": 0.9302118439227343,
+      "mean_xg": 0.23255296098068357
+    },
+    {
+      "player": "Omari Hutchinson",
+      "shots": 10,
+      "total_xg": 0.9233444556593895,
+      "mean_xg": 0.09233444556593895
+    },
+    {
+      "player": "Cody Gakpo",
+      "shots": 7,
+      "total_xg": 0.9145833477377892,
+      "mean_xg": 0.1306547639625413
+    },
+    {
+      "player": "Kevin De Bruyne",
+      "shots": 8,
+      "total_xg": 0.9094044808298349,
+      "mean_xg": 0.11367556010372937
+    },
+    {
+      "player": "Alejandro Garnacho",
+      "shots": 11,
+      "total_xg": 0.896962720900774,
+      "mean_xg": 0.081542065536434
+    },
+    {
+      "player": "Jarrod Bowen",
+      "shots": 11,
+      "total_xg": 0.884048605337739,
+      "mean_xg": 0.08036805503070354
+    },
+    {
+      "player": "Mateus Fernandes",
+      "shots": 10,
+      "total_xg": 0.8584463624283671,
+      "mean_xg": 0.08584463624283671
+    },
+    {
+      "player": "Iliman Ndiaye",
+      "shots": 6,
+      "total_xg": 0.858334980905056,
+      "mean_xg": 0.14305583015084267
+    },
+    {
+      "player": "Michail Antonio",
+      "shots": 4,
+      "total_xg": 0.8397272378206253,
+      "mean_xg": 0.20993180945515633
+    },
+    {
+      "player": "Rayan Ait Nouri",
+      "shots": 7,
+      "total_xg": 0.8319639824330807,
+      "mean_xg": 0.11885199749044009
+    },
+    {
+      "player": "David Brooks",
+      "shots": 6,
+      "total_xg": 0.8115481734275818,
+      "mean_xg": 0.13525802890459696
+    },
+    {
+      "player": "Martin Odegaard",
+      "shots": 5,
+      "total_xg": 0.8110900223255157,
+      "mean_xg": 0.16221800446510315
+    },
+    {
+      "player": "Mikel Merino",
+      "shots": 9,
+      "total_xg": 0.7792775426059961,
+      "mean_xg": 0.08658639362288846
+    },
+    {
+      "player": "Justin Kluivert",
+      "shots": 10,
+      "total_xg": 0.7774076731875539,
+      "mean_xg": 0.07774076731875539
+    },
+    {
+      "player": "Harry Wilson",
+      "shots": 7,
+      "total_xg": 0.7661211863160133,
+      "mean_xg": 0.10944588375943047
+    },
+    {
+      "player": "Sasa Lukic",
+      "shots": 4,
+      "total_xg": 0.7535806680098176,
+      "mean_xg": 0.1883951670024544
+    },
+    {
+      "player": "Ibrahima Konaté",
+      "shots": 6,
+      "total_xg": 0.7409259229898453,
+      "mean_xg": 0.12348765383164088
+    },
+    {
+      "player": "Gabriel",
+      "shots": 5,
+      "total_xg": 0.7144735716283321,
+      "mean_xg": 0.14289471432566642
+    },
+    {
+      "player": "Levi Colwill",
+      "shots": 3,
+      "total_xg": 0.7125373752787709,
+      "mean_xg": 0.23751245842625698
+    },
+    {
+      "player": "Bukayo Saka",
+      "shots": 8,
+      "total_xg": 0.7004423514008522,
+      "mean_xg": 0.08755529392510653
+    },
+    {
+      "player": "Nikola Milenkovic",
+      "shots": 2,
+      "total_xg": 0.6899024397134781,
+      "mean_xg": 0.34495121985673904
+    },
+    {
+      "player": "Amad Diallo Traore",
+      "shots": 8,
+      "total_xg": 0.6847867136821151,
+      "mean_xg": 0.08559833921026438
+    },
+    {
+      "player": "Ilkay Gündogan",
+      "shots": 6,
+      "total_xg": 0.6759232301265001,
+      "mean_xg": 0.11265387168775003
+    },
+    {
+      "player": "Nathan Broadhead",
+      "shots": 4,
+      "total_xg": 0.6551647447049618,
+      "mean_xg": 0.16379118617624044
+    },
+    {
+      "player": "Crysencio Summerville",
+      "shots": 4,
+      "total_xg": 0.6520795710384846,
+      "mean_xg": 0.16301989275962114
+    },
+    {
+      "player": "Jaden Philogene-Bidace",
+      "shots": 5,
+      "total_xg": 0.6515040583908558,
+      "mean_xg": 0.13030081167817115
+    },
+    {
+      "player": "Christopher Nkunku",
+      "shots": 6,
+      "total_xg": 0.6428386680781841,
+      "mean_xg": 0.10713977801303069
+    },
+    {
+      "player": "Kenny Tete",
+      "shots": 5,
+      "total_xg": 0.6322448533028364,
+      "mean_xg": 0.1264489706605673
+    },
+    {
+      "player": "Alex Iwobi",
+      "shots": 10,
+      "total_xg": 0.6306863054633141,
+      "mean_xg": 0.06306863054633141
+    },
+    {
+      "player": "Julio Enciso",
+      "shots": 10,
+      "total_xg": 0.6265401290729642,
+      "mean_xg": 0.06265401290729641
+    },
+    {
+      "player": "Mohammed Kudus",
+      "shots": 8,
+      "total_xg": 0.6082120835781097,
+      "mean_xg": 0.07602651044726372
+    },
+    {
+      "player": "Yasin Ayari",
+      "shots": 6,
+      "total_xg": 0.6030165925621986,
+      "mean_xg": 0.10050276542703311
+    },
+    {
+      "player": "Gonçalo Guedes",
+      "shots": 6,
+      "total_xg": 0.6024471884593368,
+      "mean_xg": 0.10040786474322279
+    },
+    {
+      "player": "Wout Faes",
+      "shots": 3,
+      "total_xg": 0.5934391990303993,
+      "mean_xg": 0.19781306634346643
+    },
+    {
+      "player": "Richarlison",
+      "shots": 1,
+      "total_xg": 0.5901252627372742,
+      "mean_xg": 0.5901252627372742
+    },
+    {
+      "player": "Matheus Cunha",
+      "shots": 12,
+      "total_xg": 0.5842948984354734,
+      "mean_xg": 0.048691241536289454
+    },
+    {
+      "player": "James Maddison",
+      "shots": 5,
+      "total_xg": 0.567792933434248,
+      "mean_xg": 0.1135585866868496
+    },
+    {
+      "player": "Conor Bradley",
+      "shots": 1,
+      "total_xg": 0.5641074180603027,
+      "mean_xg": 0.5641074180603027
+    },
+    {
+      "player": "Pablo Sarabia",
+      "shots": 6,
+      "total_xg": 0.5576817207038403,
+      "mean_xg": 0.09294695345064004
+    },
+    {
+      "player": "Mason Mount",
+      "shots": 5,
+      "total_xg": 0.5536211244761944,
+      "mean_xg": 0.11072422489523888
+    },
+    {
+      "player": "Rico Lewis",
+      "shots": 1,
+      "total_xg": 0.5455998182296753,
+      "mean_xg": 0.5455998182296753
+    },
+    {
+      "player": "Manuel Akanji",
+      "shots": 6,
+      "total_xg": 0.5344103015959263,
+      "mean_xg": 0.08906838359932105
+    },
+    {
+      "player": "Virgil van Dijk",
+      "shots": 3,
+      "total_xg": 0.5342111960053444,
+      "mean_xg": 0.17807039866844812
+    },
+    {
+      "player": "Andreas Pereira",
+      "shots": 8,
+      "total_xg": 0.5259055830538273,
+      "mean_xg": 0.06573819788172841
+    },
+    {
+      "player": "Declan Rice",
+      "shots": 9,
+      "total_xg": 0.5216621682047844,
+      "mean_xg": 0.05796246313386493
+    },
+    {
+      "player": "Joe Ayodele-Aribo",
+      "shots": 1,
+      "total_xg": 0.5211701989173889,
+      "mean_xg": 0.5211701989173889
+    },
+    {
+      "player": "Beto",
+      "shots": 4,
+      "total_xg": 0.5210376679897308,
+      "mean_xg": 0.1302594169974327
+    },
+    {
+      "player": "Joelinton",
+      "shots": 5,
+      "total_xg": 0.5202504172921181,
+      "mean_xg": 0.10405008345842362
+    },
+    {
+      "player": "João Gomes",
+      "shots": 6,
+      "total_xg": 0.5190087109804153,
+      "mean_xg": 0.08650145183006923
+    },
+    {
+      "player": "Elliot Anderson",
+      "shots": 6,
+      "total_xg": 0.5169270075857639,
+      "mean_xg": 0.08615450126429398
+    },
+    {
+      "player": "Jéremy Doku",
+      "shots": 5,
+      "total_xg": 0.5106009040027857,
+      "mean_xg": 0.10212018080055714
+    },
+    {
+      "player": "Lucas Paquetá",
+      "shots": 5,
+      "total_xg": 0.5046575833112001,
+      "mean_xg": 0.10093151666224003
+    },
+    {
+      "player": "Conor Chaplin",
+      "shots": 2,
+      "total_xg": 0.5022241733968258,
+      "mean_xg": 0.2511120866984129
+    },
+    {
+      "player": "Fabio Carvalho",
+      "shots": 1,
+      "total_xg": 0.5010765194892883,
+      "mean_xg": 0.5010765194892883
+    },
+    {
+      "player": "Abdoulaye Doucouré",
+      "shots": 4,
+      "total_xg": 0.4902299530804157,
+      "mean_xg": 0.12255748827010393
+    },
+    {
+      "player": "Marc Cucurella",
+      "shots": 5,
+      "total_xg": 0.48825449775904417,
+      "mean_xg": 0.09765089955180883
+    },
+    {
+      "player": "Amadou Onana",
+      "shots": 2,
+      "total_xg": 0.48240797966718674,
+      "mean_xg": 0.24120398983359337
+    },
+    {
+      "player": "William Smallbone",
+      "shots": 3,
+      "total_xg": 0.4769399166107178,
+      "mean_xg": 0.1589799722035726
+    },
+    {
+      "player": "Jack Clarke",
+      "shots": 6,
+      "total_xg": 0.4722760319709778,
+      "mean_xg": 0.07871267199516296
+    },
+    {
+      "player": "Ryan Sessegnon",
+      "shots": 1,
+      "total_xg": 0.46209463477134705,
+      "mean_xg": 0.46209463477134705
+    },
+    {
+      "player": "Nélson Semedo",
+      "shots": 3,
+      "total_xg": 0.45759284822270274,
+      "mean_xg": 0.1525309494075676
+    },
+    {
+      "player": "Mikkel Damsgaard",
+      "shots": 5,
+      "total_xg": 0.4509272389113903,
+      "mean_xg": 0.09018544778227806
+    },
+    {
+      "player": "Luis Sinisterra",
+      "shots": 4,
+      "total_xg": 0.4507608786225319,
+      "mean_xg": 0.11269021965563297
+    },
+    {
+      "player": "Emmanuel Agbadou",
+      "shots": 2,
+      "total_xg": 0.4476391617208719,
+      "mean_xg": 0.22381958086043596
+    },
+    {
+      "player": "Adama Traoré",
+      "shots": 3,
+      "total_xg": 0.4421980232000351,
+      "mean_xg": 0.14739934106667837
+    },
+    {
+      "player": "Jack Harrison",
+      "shots": 5,
+      "total_xg": 0.4381227642297745,
+      "mean_xg": 0.0876245528459549
+    },
+    {
+      "player": "Tyler Dibling",
+      "shots": 3,
+      "total_xg": 0.4317415598779917,
+      "mean_xg": 0.1439138532926639
+    },
+    {
+      "player": "Diego Gómez",
+      "shots": 2,
+      "total_xg": 0.42349351570010185,
+      "mean_xg": 0.21174675785005093
+    },
+    {
+      "player": "James McAtee",
+      "shots": 1,
+      "total_xg": 0.4231225252151489,
+      "mean_xg": 0.4231225252151489
+    },
+    {
+      "player": "Marshall Munetsi",
+      "shots": 2,
+      "total_xg": 0.4150312691926956,
+      "mean_xg": 0.2075156345963478
+    },
+    {
+      "player": "James Justin",
+      "shots": 5,
+      "total_xg": 0.4079508613795042,
+      "mean_xg": 0.08159017227590085
+    },
+    {
+      "player": "Mateo Kovacic",
+      "shots": 12,
+      "total_xg": 0.4001093953847885,
+      "mean_xg": 0.03334244961539904
+    },
+    {
+      "player": "Tyrick Mitchell",
+      "shots": 1,
+      "total_xg": 0.39725711941719055,
+      "mean_xg": 0.39725711941719055
+    },
+    {
+      "player": "Dominik Szoboszlai",
+      "shots": 7,
+      "total_xg": 0.39684973284602165,
+      "mean_xg": 0.056692818978003094
+    },
+    {
+      "player": "Son Heung-Min",
+      "shots": 7,
+      "total_xg": 0.39492655359208584,
+      "mean_xg": 0.05641807908458369
+    },
+    {
+      "player": "Lisandro Martínez",
+      "shots": 2,
+      "total_xg": 0.38907619193196297,
+      "mean_xg": 0.19453809596598148
+    },
+    {
+      "player": "Ramón Sosa",
+      "shots": 2,
+      "total_xg": 0.3865056708455086,
+      "mean_xg": 0.1932528354227543
+    },
+    {
+      "player": "Jota Silva",
+      "shots": 3,
+      "total_xg": 0.38399268686771393,
+      "mean_xg": 0.12799756228923798
+    },
+    {
+      "player": "Donyell Malen",
+      "shots": 2,
+      "total_xg": 0.3801330588757992,
+      "mean_xg": 0.1900665294378996
+    },
+    {
+      "player": "Callum Wilson",
+      "shots": 1,
+      "total_xg": 0.37713372707366943,
+      "mean_xg": 0.37713372707366943
+    },
+    {
+      "player": "Issa Diop",
+      "shots": 2,
+      "total_xg": 0.3537208363413811,
+      "mean_xg": 0.17686041817069054
+    },
+    {
+      "player": "Matt O'Riley",
+      "shots": 3,
+      "total_xg": 0.3490699790418148,
+      "mean_xg": 0.11635665968060493
+    },
+    {
+      "player": "Diogo Dalot",
+      "shots": 2,
+      "total_xg": 0.3394929561764002,
+      "mean_xg": 0.1697464780882001
+    },
+    {
+      "player": "Sandro Tonali",
+      "shots": 7,
+      "total_xg": 0.3339390214532614,
+      "mean_xg": 0.04770557449332306
+    },
+    {
+      "player": "Maxence Lacroix",
+      "shots": 5,
+      "total_xg": 0.31439901515841484,
+      "mean_xg": 0.06287980303168297
+    },
+    {
+      "player": "Harry Maguire",
+      "shots": 4,
+      "total_xg": 0.3142249137163162,
+      "mean_xg": 0.07855622842907906
+    },
+    {
+      "player": "Daniel Jebbison",
+      "shots": 1,
+      "total_xg": 0.30272725224494934,
+      "mean_xg": 0.30272725224494934
+    },
+    {
+      "player": "Emerson",
+      "shots": 4,
+      "total_xg": 0.30182806495577097,
+      "mean_xg": 0.07545701623894274
+    },
+    {
+      "player": "Pedro Porro",
+      "shots": 10,
+      "total_xg": 0.30092059075832367,
+      "mean_xg": 0.030092059075832366
+    },
+    {
+      "player": "Harvey Elliott",
+      "shots": 5,
+      "total_xg": 0.3006477411836386,
+      "mean_xg": 0.06012954823672771
+    },
+    {
+      "player": "Alexis Mac Allister",
+      "shots": 6,
+      "total_xg": 0.29706212133169174,
+      "mean_xg": 0.04951035355528196
+    },
+    {
+      "player": "Jacob Ramsey",
+      "shots": 3,
+      "total_xg": 0.2954331114888191,
+      "mean_xg": 0.09847770382960637
+    },
+    {
+      "player": "Dan Burn",
+      "shots": 4,
+      "total_xg": 0.29060683213174343,
+      "mean_xg": 0.07265170803293586
+    },
+    {
+      "player": "Jacob Murphy",
+      "shots": 5,
+      "total_xg": 0.2859222833067179,
+      "mean_xg": 0.05718445666134357
+    },
+    {
+      "player": "Joachim Andersen",
+      "shots": 6,
+      "total_xg": 0.2844197303056717,
+      "mean_xg": 0.04740328838427862
+    },
+    {
+      "player": "Josko Gvardiol",
+      "shots": 4,
+      "total_xg": 0.2840674165636301,
+      "mean_xg": 0.07101685414090753
+    },
+    {
+      "player": "Pape Sarr",
+      "shots": 7,
+      "total_xg": 0.28222908079624176,
+      "mean_xg": 0.04031844011374882
+    },
+    {
+      "player": "Andrew Robertson",
+      "shots": 4,
+      "total_xg": 0.27250582352280617,
+      "mean_xg": 0.06812645588070154
+    },
+    {
+      "player": "Brennan Johnson",
+      "shots": 4,
+      "total_xg": 0.2673369459807873,
+      "mean_xg": 0.06683423649519682
+    },
+    {
+      "player": "Armel Bella Kotchap",
+      "shots": 1,
+      "total_xg": 0.2672498822212219,
+      "mean_xg": 0.2672498822212219
+    },
+    {
+      "player": "Neco Williams",
+      "shots": 7,
+      "total_xg": 0.2623892789706588,
+      "mean_xg": 0.03748418271009411
+    },
+    {
+      "player": "Lucas Bergvall",
+      "shots": 4,
+      "total_xg": 0.24966633319854736,
+      "mean_xg": 0.06241658329963684
+    },
+    {
+      "player": "Wilson Odobert",
+      "shots": 4,
+      "total_xg": 0.24936517886817455,
+      "mean_xg": 0.06234129471704364
+    },
+    {
+      "player": "Matthew Cash",
+      "shots": 5,
+      "total_xg": 0.24382243864238262,
+      "mean_xg": 0.048764487728476524
+    },
+    {
+      "player": "Leon Bailey",
+      "shots": 4,
+      "total_xg": 0.24143931083381176,
+      "mean_xg": 0.06035982770845294
+    },
+    {
+      "player": "Bernardo Silva",
+      "shots": 5,
+      "total_xg": 0.23632926028221846,
+      "mean_xg": 0.047265852056443694
+    },
+    {
+      "player": "Ryan Christie",
+      "shots": 5,
+      "total_xg": 0.22157556749880314,
+      "mean_xg": 0.044315113499760625
+    },
+    {
+      "player": "Pau Torres",
+      "shots": 4,
+      "total_xg": 0.2196641555055976,
+      "mean_xg": 0.0549160388763994
+    },
+    {
+      "player": "Carlos Alcaraz",
+      "shots": 6,
+      "total_xg": 0.21778134535998106,
+      "mean_xg": 0.03629689089333018
+    },
+    {
+      "player": "Jean-Ricner Bellegarde",
+      "shots": 3,
+      "total_xg": 0.21749699115753174,
+      "mean_xg": 0.07249899705251057
+    },
+    {
+      "player": "Ethan Nwaneri",
+      "shots": 4,
+      "total_xg": 0.215384591370821,
+      "mean_xg": 0.05384614784270525
+    },
+    {
+      "player": "Jordan Ayew",
+      "shots": 4,
+      "total_xg": 0.21285906806588173,
+      "mean_xg": 0.05321476701647043
+    },
+    {
+      "player": "Marc Guehi",
+      "shots": 3,
+      "total_xg": 0.21079160645604134,
+      "mean_xg": 0.07026386881868045
+    },
+    {
+      "player": "Cristian Romero",
+      "shots": 3,
+      "total_xg": 0.2095655705779791,
+      "mean_xg": 0.06985519019265969
+    },
+    {
+      "player": "Ross Barkley",
+      "shots": 3,
+      "total_xg": 0.20755297411233187,
+      "mean_xg": 0.06918432470411062
+    },
+    {
+      "player": "Trent Alexander-Arnold",
+      "shots": 5,
+      "total_xg": 0.20335569232702255,
+      "mean_xg": 0.04067113846540451
+    },
+    {
+      "player": "Jadon Sancho",
+      "shots": 3,
+      "total_xg": 0.20029079914093018,
+      "mean_xg": 0.06676359971364339
+    },
+    {
+      "player": "Curtis Jones",
+      "shots": 4,
+      "total_xg": 0.19991877488791943,
+      "mean_xg": 0.049979693721979856
+    },
+    {
+      "player": "Taiwo Awoniyi",
+      "shots": 2,
+      "total_xg": 0.19887305051088333,
+      "mean_xg": 0.09943652525544167
+    },
+    {
+      "player": "Nicolás Domínguez",
+      "shots": 2,
+      "total_xg": 0.19752423465251923,
+      "mean_xg": 0.09876211732625961
+    },
+    {
+      "player": "Bilal El Khannouss",
+      "shots": 5,
+      "total_xg": 0.18950167298316956,
+      "mean_xg": 0.03790033459663391
+    },
+    {
+      "player": "Phil Foden",
+      "shots": 5,
+      "total_xg": 0.18635541200637817,
+      "mean_xg": 0.037271082401275635
+    },
+    {
+      "player": "Ryan Yates",
+      "shots": 4,
+      "total_xg": 0.1793318036943674,
+      "mean_xg": 0.04483295092359185
+    },
+    {
+      "player": "Manuel Ugarte",
+      "shots": 6,
+      "total_xg": 0.17473469860851765,
+      "mean_xg": 0.029122449768086273
+    },
+    {
+      "player": "Bruno Guimarães",
+      "shots": 3,
+      "total_xg": 0.17175835929811,
+      "mean_xg": 0.05725278643270334
+    },
+    {
+      "player": "Reiss Nelson",
+      "shots": 2,
+      "total_xg": 0.16800808906555176,
+      "mean_xg": 0.08400404453277588
+    },
+    {
+      "player": "Niclas Füllkrug",
+      "shots": 2,
+      "total_xg": 0.1678449511528015,
+      "mean_xg": 0.08392247557640076
+    },
+    {
+      "player": "Takehiro Tomiyasu",
+      "shots": 1,
+      "total_xg": 0.16684184968471527,
+      "mean_xg": 0.16684184968471527
+    },
+    {
+      "player": "Stephy Mavididi",
+      "shots": 3,
+      "total_xg": 0.16411428898572922,
+      "mean_xg": 0.05470476299524307
+    },
+    {
+      "player": "Jan Paul van Hecke",
+      "shots": 3,
+      "total_xg": 0.15901398472487926,
+      "mean_xg": 0.053004661574959755
+    },
+    {
+      "player": "Evan Ferguson",
+      "shots": 2,
+      "total_xg": 0.1576152890920639,
+      "mean_xg": 0.07880764454603195
+    },
+    {
+      "player": "Gabriel Jesus",
+      "shots": 2,
+      "total_xg": 0.15499569475650787,
+      "mean_xg": 0.07749784737825394
+    },
+    {
+      "player": "Jefferson Lerma",
+      "shots": 5,
+      "total_xg": 0.1515442170202732,
+      "mean_xg": 0.030308843404054642
+    },
+    {
+      "player": "Vitalii Mykolenko",
+      "shots": 3,
+      "total_xg": 0.15023968601599336,
+      "mean_xg": 0.05007989533866445
+    },
+    {
+      "player": "Chimuanya Ugochukwu",
+      "shots": 2,
+      "total_xg": 0.1480179876089096,
+      "mean_xg": 0.0740089938044548
+    },
+    {
+      "player": "Noussair Mazraoui",
+      "shots": 3,
+      "total_xg": 0.1467800149694085,
+      "mean_xg": 0.0489266716564695
+    },
+    {
+      "player": "Mathys Tel",
+      "shots": 3,
+      "total_xg": 0.14609223138540983,
+      "mean_xg": 0.04869741046180328
+    },
+    {
+      "player": "Matt Doherty",
+      "shots": 2,
+      "total_xg": 0.14587412029504776,
+      "mean_xg": 0.07293706014752388
+    },
+    {
+      "player": "Dominic Solanke",
+      "shots": 3,
+      "total_xg": 0.14540700614452362,
+      "mean_xg": 0.04846900204817454
+    },
+    {
+      "player": "Rodrigo Bentancur",
+      "shots": 2,
+      "total_xg": 0.14387862011790276,
+      "mean_xg": 0.07193931005895138
+    },
+    {
+      "player": "Idrissa Gueye",
+      "shots": 6,
+      "total_xg": 0.14367480296641588,
+      "mean_xg": 0.023945800494402647
+    },
+    {
+      "player": "Mario Lemina",
+      "shots": 3,
+      "total_xg": 0.14139758981764317,
+      "mean_xg": 0.047132529939214386
+    },
+    {
+      "player": "Cameron Burgess",
+      "shots": 2,
+      "total_xg": 0.1411847397685051,
+      "mean_xg": 0.07059236988425255
+    },
+    {
+      "player": "Konstantinos Mavropanos",
+      "shots": 3,
+      "total_xg": 0.14009923208504915,
+      "mean_xg": 0.04669974402834972
+    },
+    {
+      "player": "Sean Longstaff",
+      "shots": 2,
+      "total_xg": 0.1396670863032341,
+      "mean_xg": 0.06983354315161705
+    },
+    {
+      "player": "Nico González",
+      "shots": 1,
+      "total_xg": 0.13937696814537048,
+      "mean_xg": 0.13937696814537048
+    },
+    {
+      "player": "Ryan Gravenberch",
+      "shots": 3,
+      "total_xg": 0.13910431787371635,
+      "mean_xg": 0.04636810595790545
+    },
+    {
+      "player": "Timothy Castagne",
+      "shots": 2,
+      "total_xg": 0.1385563313961029,
+      "mean_xg": 0.06927816569805145
+    },
+    {
+      "player": "Daichi Kamada",
+      "shots": 3,
+      "total_xg": 0.1302616586908698,
+      "mean_xg": 0.0434205528969566
+    },
+    {
+      "player": "Lewis Cook",
+      "shots": 3,
+      "total_xg": 0.12917413655668497,
+      "mean_xg": 0.04305804551889499
+    },
+    {
+      "player": "Illia Zabarnyi",
+      "shots": 1,
+      "total_xg": 0.1287432610988617,
+      "mean_xg": 0.1287432610988617
+    },
+    {
+      "player": "Raheem Sterling",
+      "shots": 1,
+      "total_xg": 0.1276182383298874,
+      "mean_xg": 0.1276182383298874
+    },
+    {
+      "player": "Christian Eriksen",
+      "shots": 2,
+      "total_xg": 0.12744923681020737,
+      "mean_xg": 0.06372461840510368
+    },
+    {
+      "player": "Luke Thomas",
+      "shots": 2,
+      "total_xg": 0.12656861543655396,
+      "mean_xg": 0.06328430771827698
+    },
+    {
+      "player": "Wilfred Ndidi",
+      "shots": 4,
+      "total_xg": 0.12591900117695332,
+      "mean_xg": 0.03147975029423833
+    },
+    {
+      "player": "Alex Scott",
+      "shots": 3,
+      "total_xg": 0.12292847689241171,
+      "mean_xg": 0.040976158964137234
+    },
+    {
+      "player": "Renato Veiga",
+      "shots": 2,
+      "total_xg": 0.1215277761220932,
+      "mean_xg": 0.0607638880610466
+    },
+    {
+      "player": "Dwight McNeil",
+      "shots": 3,
+      "total_xg": 0.11935175955295563,
+      "mean_xg": 0.03978391985098521
+    },
+    {
+      "player": "Jack Grealish",
+      "shots": 2,
+      "total_xg": 0.1178564727306366,
+      "mean_xg": 0.0589282363653183
+    },
+    {
+      "player": "Carlos Soler",
+      "shots": 3,
+      "total_xg": 0.11703156493604183,
+      "mean_xg": 0.039010521645347275
+    },
+    {
+      "player": "Youri Tielemans",
+      "shots": 3,
+      "total_xg": 0.11624637991189957,
+      "mean_xg": 0.03874879330396652
+    },
+    {
+      "player": "Taylor Harwood-Bellis",
+      "shots": 3,
+      "total_xg": 0.11587248928844929,
+      "mean_xg": 0.038624163096149765
+    },
+    {
+      "player": "Kamaldeen Sulemana",
+      "shots": 3,
+      "total_xg": 0.11435326561331749,
+      "mean_xg": 0.03811775520443916
+    },
+    {
+      "player": "João Félix",
+      "shots": 1,
+      "total_xg": 0.11370589584112167,
+      "mean_xg": 0.11370589584112167
+    },
+    {
+      "player": "Facundo Buonanotte",
+      "shots": 4,
+      "total_xg": 0.11338264402002096,
+      "mean_xg": 0.02834566100500524
+    },
+    {
+      "player": "Calvin Bassey",
+      "shots": 2,
+      "total_xg": 0.11317551881074905,
+      "mean_xg": 0.05658775940537453
+    },
+    {
+      "player": "Enes Ünal",
+      "shots": 2,
+      "total_xg": 0.11059970408678055,
+      "mean_xg": 0.055299852043390274
+    },
+    {
+      "player": "Jean-Clair Todibo",
+      "shots": 2,
+      "total_xg": 0.11012272164225578,
+      "mean_xg": 0.05506136082112789
+    },
+    {
+      "player": "Kalvin Phillips",
+      "shots": 3,
+      "total_xg": 0.1098550520837307,
+      "mean_xg": 0.0366183506945769
+    },
+    {
+      "player": "Lewis Miley",
+      "shots": 2,
+      "total_xg": 0.10959389433264732,
+      "mean_xg": 0.05479694716632366
+    },
+    {
+      "player": "Vitaly Janelt",
+      "shots": 4,
+      "total_xg": 0.10799593664705753,
+      "mean_xg": 0.026998984161764383
+    },
+    {
+      "player": "Yehor Yarmolyuk",
+      "shots": 2,
+      "total_xg": 0.10795604065060616,
+      "mean_xg": 0.05397802032530308
+    },
+    {
+      "player": "Estupiñán",
+      "shots": 4,
+      "total_xg": 0.10368943028151989,
+      "mean_xg": 0.025922357570379972
+    },
+    {
+      "player": "Ian Maatsen",
+      "shots": 4,
+      "total_xg": 0.10203961934894323,
+      "mean_xg": 0.02550990483723581
+    },
+    {
+      "player": "Orel Mangala",
+      "shots": 3,
+      "total_xg": 0.10076410323381424,
+      "mean_xg": 0.033588034411271415
+    },
+    {
+      "player": "Radu Dragusin",
+      "shots": 1,
+      "total_xg": 0.10053130984306335,
+      "mean_xg": 0.10053130984306335
+    },
+    {
+      "player": "Mats Wieffer",
+      "shots": 3,
+      "total_xg": 0.10000105760991573,
+      "mean_xg": 0.03333368586997191
+    },
+    {
+      "player": "Ola Aina",
+      "shots": 1,
+      "total_xg": 0.09848412126302719,
+      "mean_xg": 0.09848412126302719
+    },
+    {
+      "player": "Nico O'Reilly",
+      "shots": 2,
+      "total_xg": 0.09790695458650589,
+      "mean_xg": 0.048953477293252945
+    },
+    {
+      "player": "Sepp van den Berg",
+      "shots": 2,
+      "total_xg": 0.09699632227420807,
+      "mean_xg": 0.048498161137104034
+    },
+    {
+      "player": "Mads Roerslev",
+      "shots": 2,
+      "total_xg": 0.09484276175498962,
+      "mean_xg": 0.04742138087749481
+    },
+    {
+      "player": "Nathan Butler-Oyedeji",
+      "shots": 1,
+      "total_xg": 0.09475569427013397,
+      "mean_xg": 0.09475569427013397
+    },
+    {
+      "player": "Kobbie Mainoo",
+      "shots": 1,
+      "total_xg": 0.09409131109714508,
+      "mean_xg": 0.09409131109714508
+    },
+    {
+      "player": "Danny Ings",
+      "shots": 1,
+      "total_xg": 0.09172333031892776,
+      "mean_xg": 0.09172333031892776
+    },
+    {
+      "player": "Moisés Caicedo",
+      "shots": 4,
+      "total_xg": 0.09162942972034216,
+      "mean_xg": 0.02290735743008554
+    },
+    {
+      "player": "Dara O'Shea",
+      "shots": 2,
+      "total_xg": 0.09143087267875671,
+      "mean_xg": 0.04571543633937836
+    },
+    {
+      "player": "George Hirst",
+      "shots": 2,
+      "total_xg": 0.09092168882489204,
+      "mean_xg": 0.04546084441244602
+    },
+    {
+      "player": "Carlos Baleba",
+      "shots": 4,
+      "total_xg": 0.09051019325852394,
+      "mean_xg": 0.022627548314630985
+    },
+    {
+      "player": "Kiernan Dewsbury-Hall",
+      "shots": 1,
+      "total_xg": 0.08943549543619156,
+      "mean_xg": 0.08943549543619156
+    },
+    {
+      "player": "Milos Kerkez",
+      "shots": 4,
+      "total_xg": 0.08871257863938808,
+      "mean_xg": 0.02217814465984702
+    },
+    {
+      "player": "Ben Brereton Díaz",
+      "shots": 2,
+      "total_xg": 0.08603354915976524,
+      "mean_xg": 0.04301677457988262
+    },
+    {
+      "player": "Antonee Robinson",
+      "shots": 1,
+      "total_xg": 0.08590345084667206,
+      "mean_xg": 0.08590345084667206
+    },
+    {
+      "player": "Iyenoma Destiny Udogie",
+      "shots": 1,
+      "total_xg": 0.08490917831659317,
+      "mean_xg": 0.08490917831659317
+    },
+    {
+      "player": "Ezri Konsa Ngoyo",
+      "shots": 1,
+      "total_xg": 0.08367904275655746,
+      "mean_xg": 0.08367904275655746
+    },
+    {
+      "player": "Willy Boly",
+      "shots": 1,
+      "total_xg": 0.08295150846242905,
+      "mean_xg": 0.08295150846242905
+    },
+    {
+      "player": "Reece James",
+      "shots": 1,
+      "total_xg": 0.08292550593614578,
+      "mean_xg": 0.08292550593614578
+    },
+    {
+      "player": "Álex Moreno",
+      "shots": 2,
+      "total_xg": 0.08204519562423229,
+      "mean_xg": 0.041022597812116146
+    },
+    {
+      "player": "Michael Kayode",
+      "shots": 1,
+      "total_xg": 0.07878369092941284,
+      "mean_xg": 0.07878369092941284
+    },
+    {
+      "player": "Brajan Gruda",
+      "shots": 1,
+      "total_xg": 0.07877591997385025,
+      "mean_xg": 0.07877591997385025
+    },
+    {
+      "player": "Lloyd Kelly",
+      "shots": 1,
+      "total_xg": 0.0783141553401947,
+      "mean_xg": 0.0783141553401947
+    },
+    {
+      "player": "Boubacar Kamara",
+      "shots": 1,
+      "total_xg": 0.07690291851758957,
+      "mean_xg": 0.07690291851758957
+    },
+    {
+      "player": "Patrick Dorgu",
+      "shots": 2,
+      "total_xg": 0.07568129152059555,
+      "mean_xg": 0.037840645760297775
+    },
+    {
+      "player": "Antony",
+      "shots": 1,
+      "total_xg": 0.07551882416009903,
+      "mean_xg": 0.07551882416009903
+    },
+    {
+      "player": "Tyler Adams",
+      "shots": 2,
+      "total_xg": 0.07536151260137558,
+      "mean_xg": 0.03768075630068779
+    },
+    {
+      "player": "Will Hughes",
+      "shots": 2,
+      "total_xg": 0.07367531023919582,
+      "mean_xg": 0.03683765511959791
+    },
+    {
+      "player": "Lewis Hall",
+      "shots": 2,
+      "total_xg": 0.07357317954301834,
+      "mean_xg": 0.03678658977150917
+    },
+    {
+      "player": "Flynn Downes",
+      "shots": 1,
+      "total_xg": 0.07251161336898804,
+      "mean_xg": 0.07251161336898804
+    },
+    {
+      "player": "Nathan Patterson",
+      "shots": 1,
+      "total_xg": 0.07110223919153214,
+      "mean_xg": 0.07110223919153214
+    },
+    {
+      "player": "Max Kilman",
+      "shots": 2,
+      "total_xg": 0.06885848008096218,
+      "mean_xg": 0.03442924004048109
+    },
+    {
+      "player": "Adam Lallana",
+      "shots": 1,
+      "total_xg": 0.0687064453959465,
+      "mean_xg": 0.0687064453959465
+    },
+    {
+      "player": "Ben Chilwell",
+      "shots": 1,
+      "total_xg": 0.06846939772367477,
+      "mean_xg": 0.06846939772367477
+    },
+    {
+      "player": "Kepa",
+      "shots": 1,
+      "total_xg": 0.06839418411254883,
+      "mean_xg": 0.06839418411254883
+    },
+    {
+      "player": "Murillo",
+      "shots": 3,
+      "total_xg": 0.0666370065882802,
+      "mean_xg": 0.022212335529426735
+    },
+    {
+      "player": "Oliver Skipp",
+      "shots": 2,
+      "total_xg": 0.06606487929821014,
+      "mean_xg": 0.03303243964910507
+    },
+    {
+      "player": "James Garner",
+      "shots": 2,
+      "total_xg": 0.0655299723148346,
+      "mean_xg": 0.0327649861574173
+    },
+    {
+      "player": "Axel Tuanzebe",
+      "shots": 2,
+      "total_xg": 0.06516369991004467,
+      "mean_xg": 0.032581849955022335
+    },
+    {
+      "player": "Craig Dawson",
+      "shots": 1,
+      "total_xg": 0.0649482011795044,
+      "mean_xg": 0.0649482011795044
+    },
+    {
+      "player": "Trevoh Chalobah",
+      "shots": 2,
+      "total_xg": 0.0635326448827982,
+      "mean_xg": 0.0317663224413991
+    },
+    {
+      "player": "Rúben Dias",
+      "shots": 4,
+      "total_xg": 0.06258635595440865,
+      "mean_xg": 0.01564658898860216
+    },
+    {
+      "player": "Ethan Pinnock",
+      "shots": 2,
+      "total_xg": 0.06129800621420145,
+      "mean_xg": 0.030649003107100725
+    },
+    {
+      "player": "Sven Botman",
+      "shots": 1,
+      "total_xg": 0.06125294789671898,
+      "mean_xg": 0.06125294789671898
+    },
+    {
+      "player": "Kristoffer Ajer",
+      "shots": 1,
+      "total_xg": 0.06112140789628029,
+      "mean_xg": 0.06112140789628029
+    },
+    {
+      "player": "Jake O'Brien",
+      "shots": 1,
+      "total_xg": 0.060623448342084885,
+      "mean_xg": 0.060623448342084885
+    },
+    {
+      "player": "Jens Cajuste",
+      "shots": 2,
+      "total_xg": 0.06026477739214897,
+      "mean_xg": 0.030132388696074486
+    },
+    {
+      "player": "Jannik Vestergaard",
+      "shots": 1,
+      "total_xg": 0.06015235558152199,
+      "mean_xg": 0.06015235558152199
+    },
+    {
+      "player": "Bobby Reid",
+      "shots": 2,
+      "total_xg": 0.05931691266596317,
+      "mean_xg": 0.029658456332981586
+    },
+    {
+      "player": "Jeffrey Schlupp",
+      "shots": 1,
+      "total_xg": 0.05891111493110657,
+      "mean_xg": 0.05891111493110657
+    },
+    {
+      "player": "Axel Disasi",
+      "shots": 2,
+      "total_xg": 0.05832025781273842,
+      "mean_xg": 0.02916012890636921
+    },
+    {
+      "player": "Tom Cairney",
+      "shots": 2,
+      "total_xg": 0.05733906105160713,
+      "mean_xg": 0.028669530525803566
+    },
+    {
+      "player": "Joe Willock",
+      "shots": 1,
+      "total_xg": 0.05669195577502251,
+      "mean_xg": 0.05669195577502251
+    },
+    {
+      "player": "Miguel Almirón",
+      "shots": 1,
+      "total_xg": 0.055992960929870605,
+      "mean_xg": 0.055992960929870605
+    },
+    {
+      "player": "Tosin Adarabioyo",
+      "shots": 3,
+      "total_xg": 0.05472483579069376,
+      "mean_xg": 0.018241611930231254
+    },
+    {
+      "player": "Edson Álvarez",
+      "shots": 2,
+      "total_xg": 0.054518623277544975,
+      "mean_xg": 0.027259311638772488
+    },
+    {
+      "player": "Callum Hudson-Odoi",
+      "shots": 1,
+      "total_xg": 0.05362221598625183,
+      "mean_xg": 0.05362221598625183
+    },
+    {
+      "player": "Cheick Oumar Doucoure",
+      "shots": 1,
+      "total_xg": 0.0534110851585865,
+      "mean_xg": 0.0534110851585865
+    },
+    {
+      "player": "Mikey Moore",
+      "shots": 1,
+      "total_xg": 0.05237334221601486,
+      "mean_xg": 0.05237334221601486
+    },
+    {
+      "player": "William Saliba",
+      "shots": 1,
+      "total_xg": 0.05231256037950516,
+      "mean_xg": 0.05231256037950516
+    },
+    {
+      "player": "Abdul Fatawu",
+      "shots": 3,
+      "total_xg": 0.0520233940333128,
+      "mean_xg": 0.0173411313444376
+    },
+    {
+      "player": "Michael Keane",
+      "shots": 1,
+      "total_xg": 0.048977162688970566,
+      "mean_xg": 0.048977162688970566
+    },
+    {
+      "player": "Jack Taylor",
+      "shots": 2,
+      "total_xg": 0.04796763602644205,
+      "mean_xg": 0.023983818013221025
+    },
+    {
+      "player": "Jacob Greaves",
+      "shots": 2,
+      "total_xg": 0.047543798573315144,
+      "mean_xg": 0.023771899286657572
+    },
+    {
+      "player": "John McGinn",
+      "shots": 1,
+      "total_xg": 0.04703458398580551,
+      "mean_xg": 0.04703458398580551
+    },
+    {
+      "player": "Ashley Young",
+      "shots": 1,
+      "total_xg": 0.04675908386707306,
+      "mean_xg": 0.04675908386707306
+    },
+    {
+      "player": "Daniel Podence",
+      "shots": 1,
+      "total_xg": 0.044891152530908585,
+      "mean_xg": 0.044891152530908585
+    },
+    {
+      "player": "Mathias Jensen",
+      "shots": 2,
+      "total_xg": 0.04228344094008207,
+      "mean_xg": 0.021141720470041037
+    },
+    {
+      "player": "Matheus Nunes",
+      "shots": 2,
+      "total_xg": 0.04175162874162197,
+      "mean_xg": 0.020875814370810986
+    },
+    {
+      "player": "Adam Wharton",
+      "shots": 2,
+      "total_xg": 0.04035910777747631,
+      "mean_xg": 0.020179553888738155
+    },
+    {
+      "player": "Thomas Partey",
+      "shots": 2,
+      "total_xg": 0.03965700697153807,
+      "mean_xg": 0.019828503485769033
+    },
+    {
+      "player": "Tommy Doyle",
+      "shots": 2,
+      "total_xg": 0.03960329107940197,
+      "mean_xg": 0.019801645539700985
+    },
+    {
+      "player": "Ayden Heaven",
+      "shots": 1,
+      "total_xg": 0.03896466642618179,
+      "mean_xg": 0.03896466642618179
+    },
+    {
+      "player": "Aaron Cresswell",
+      "shots": 2,
+      "total_xg": 0.03880015201866627,
+      "mean_xg": 0.019400076009333134
+    },
+    {
+      "player": "Jarrad Branthwaite",
+      "shots": 1,
+      "total_xg": 0.03876006230711937,
+      "mean_xg": 0.03876006230711937
+    },
+    {
+      "player": "Toti",
+      "shots": 1,
+      "total_xg": 0.036476220935583115,
+      "mean_xg": 0.036476220935583115
+    },
+    {
+      "player": "Hee-Chan Hwang",
+      "shots": 1,
+      "total_xg": 0.03500880300998688,
+      "mean_xg": 0.03500880300998688
+    },
+    {
+      "player": "Carlos Forbs",
+      "shots": 1,
+      "total_xg": 0.034817419946193695,
+      "mean_xg": 0.034817419946193695
+    },
+    {
+      "player": "Joël Veltman",
+      "shots": 1,
+      "total_xg": 0.03381064534187317,
+      "mean_xg": 0.03381064534187317
+    },
+    {
+      "player": "Kieran Trippier",
+      "shots": 1,
+      "total_xg": 0.03274005651473999,
+      "mean_xg": 0.03274005651473999
+    },
+    {
+      "player": "Luke Shaw",
+      "shots": 1,
+      "total_xg": 0.03137751296162605,
+      "mean_xg": 0.03137751296162605
+    },
+    {
+      "player": "Aaron Wan-Bissaka",
+      "shots": 2,
+      "total_xg": 0.030937999486923218,
+      "mean_xg": 0.015468999743461609
+    },
+    {
+      "player": "Oliver Scarles",
+      "shots": 1,
+      "total_xg": 0.030363930389285088,
+      "mean_xg": 0.030363930389285088
+    },
+    {
+      "player": "Vladimir Coufal",
+      "shots": 1,
+      "total_xg": 0.029832908883690834,
+      "mean_xg": 0.029832908883690834
+    },
+    {
+      "player": "Malo Gusto",
+      "shots": 1,
+      "total_xg": 0.02740347571671009,
+      "mean_xg": 0.02740347571671009
+    },
+    {
+      "player": "Adam Smith",
+      "shots": 1,
+      "total_xg": 0.025202248245477676,
+      "mean_xg": 0.025202248245477676
+    },
+    {
+      "player": "Boubakary Soumare",
+      "shots": 1,
+      "total_xg": 0.02385243959724903,
+      "mean_xg": 0.02385243959724903
+    },
+    {
+      "player": "Yukinari Sugawara",
+      "shots": 1,
+      "total_xg": 0.023647576570510864,
+      "mean_xg": 0.023647576570510864
+    },
+    {
+      "player": "Willian",
+      "shots": 1,
+      "total_xg": 0.02360101044178009,
+      "mean_xg": 0.02360101044178009
+    },
+    {
+      "player": "Kevin Danso",
+      "shots": 1,
+      "total_xg": 0.022361963987350464,
+      "mean_xg": 0.022361963987350464
+    },
+    {
+      "player": "Guido Rodríguez",
+      "shots": 1,
+      "total_xg": 0.022360438480973244,
+      "mean_xg": 0.022360438480973244
+    },
+    {
+      "player": "Kasey McAteer",
+      "shots": 1,
+      "total_xg": 0.021347910165786743,
+      "mean_xg": 0.021347910165786743
+    },
+    {
+      "player": "Jesper Lindstrom",
+      "shots": 1,
+      "total_xg": 0.020508941262960434,
+      "mean_xg": 0.020508941262960434
+    },
+    {
+      "player": "Jakub Kiwior",
+      "shots": 1,
+      "total_xg": 0.020107939839363098,
+      "mean_xg": 0.020107939839363098
+    },
+    {
+      "player": "Justin Devenny",
+      "shots": 1,
+      "total_xg": 0.019895857200026512,
+      "mean_xg": 0.019895857200026512
+    },
+    {
+      "player": "Leif Davis",
+      "shots": 1,
+      "total_xg": 0.019623424857854843,
+      "mean_xg": 0.019623424857854843
+    },
+    {
+      "player": "Yves Bissouma",
+      "shots": 1,
+      "total_xg": 0.017810992896556854,
+      "mean_xg": 0.017810992896556854
+    },
+    {
+      "player": "Djed Spence",
+      "shots": 1,
+      "total_xg": 0.01711953990161419,
+      "mean_xg": 0.01711953990161419
+    },
+    {
+      "player": "Ibrahim Sangare",
+      "shots": 1,
+      "total_xg": 0.016365941613912582,
+      "mean_xg": 0.016365941613912582
+    },
+    {
+      "player": "André",
+      "shots": 1,
+      "total_xg": 0.01625990681350231,
+      "mean_xg": 0.01625990681350231
+    },
+    {
+      "player": "Jorge Cuenca",
+      "shots": 1,
+      "total_xg": 0.01599409058690071,
+      "mean_xg": 0.01599409058690071
+    },
+    {
+      "player": "Lewis Orford",
+      "shots": 1,
+      "total_xg": 0.01565716043114662,
+      "mean_xg": 0.01565716043114662
+    },
+    {
+      "player": "Abduqodir Khusanov",
+      "shots": 1,
+      "total_xg": 0.015545766800642014,
+      "mean_xg": 0.015545766800642014
+    },
+    {
+      "player": "James Ward-Prowse",
+      "shots": 1,
+      "total_xg": 0.015168030746281147,
+      "mean_xg": 0.015168030746281147
+    },
+    {
+      "player": "Tim Iroegbunam",
+      "shots": 1,
+      "total_xg": 0.014627642929553986,
+      "mean_xg": 0.014627642929553986
+    },
+    {
+      "player": "Riccardo Calafiori",
+      "shots": 1,
+      "total_xg": 0.013000396080315113,
+      "mean_xg": 0.013000396080315113
+    },
+    {
+      "player": "Harry Winks",
+      "shots": 1,
+      "total_xg": 0.01038340013474226,
+      "mean_xg": 0.01038340013474226
+    },
+    {
+      "player": "Casemiro",
+      "shots": 1,
+      "total_xg": 0.010082212276756763,
+      "mean_xg": 0.010082212276756763
+    },
+    {
+      "player": "Ryan Manning",
+      "shots": 1,
+      "total_xg": 0.007836267352104187,
+      "mean_xg": 0.007836267352104187
+    },
+    {
+      "player": "James Tarkowski",
+      "shots": 1,
+      "total_xg": 0.007663548458367586,
+      "mean_xg": 0.007663548458367586
+    },
+    {
+      "player": "Alphonse Areola",
+      "shots": 1,
+      "total_xg": 0.0,
+      "mean_xg": 0.0
+    },
+    {
+      "player": "Archie Gray",
+      "shots": 1,
+      "total_xg": 0.0,
+      "mean_xg": 0.0
+    }
+  ]
+}

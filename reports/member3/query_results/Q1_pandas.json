@@ -1,0 +1,1409 @@
+{
+  "source": "Pandas reference, not Cypher execution",
+  "rows": [
+    {
+      "player": "Mohamed Salah",
+      "shots": 22
+    },
+    {
+      "player": "Antoine Semenyo",
+      "shots": 19
+    },
+    {
+      "player": "Erling Haaland",
+      "shots": 18
+    },
+    {
+      "player": "Harvey Barnes",
+      "shots": 18
+    },
+    {
+      "player": "Bruno Fernandes",
+      "shots": 17
+    },
+    {
+      "player": "Bryan Mbeumo",
+      "shots": 17
+    },
+    {
+      "player": "Cole Palmer",
+      "shots": 17
+    },
+    {
+      "player": "Raúl Jiménez",
+      "shots": 17
+    },
+    {
+      "player": "Ollie Watkins",
+      "shots": 16
+    },
+    {
+      "player": "Luis Díaz",
+      "shots": 15
+    },
+    {
+      "player": "Morgan Gibbs-White",
+      "shots": 15
+    },
+    {
+      "player": "Nicolas Jackson",
+      "shots": 15
+    },
+    {
+      "player": "Alexander Isak",
+      "shots": 14
+    },
+    {
+      "player": "Gabriel Martinelli",
+      "shots": 14
+    },
+    {
+      "player": "Dango Ouattara",
+      "shots": 13
+    },
+    {
+      "player": "Eberechi Eze",
+      "shots": 13
+    },
+    {
+      "player": "Pedro Neto",
+      "shots": 13
+    },
+    {
+      "player": "Mateo Kovacic",
+      "shots": 12
+    },
+    {
+      "player": "Matheus Cunha",
+      "shots": 12
+    },
+    {
+      "player": "Rodrigo Muniz",
+      "shots": 12
+    },
+    {
+      "player": "Alejandro Garnacho",
+      "shots": 11
+    },
+    {
+      "player": "Danny Welbeck",
+      "shots": 11
+    },
+    {
+      "player": "Jarrod Bowen",
+      "shots": 11
+    },
+    {
+      "player": "Leandro Trossard",
+      "shots": 11
+    },
+    {
+      "player": "Sávio",
+      "shots": 11
+    },
+    {
+      "player": "Yoane Wissa",
+      "shots": 11
+    },
+    {
+      "player": "Alex Iwobi",
+      "shots": 10
+    },
+    {
+      "player": "Chris Wood",
+      "shots": 10
+    },
+    {
+      "player": "Julio Enciso",
+      "shots": 10
+    },
+    {
+      "player": "Justin Kluivert",
+      "shots": 10
+    },
+    {
+      "player": "Kevin Schade",
+      "shots": 10
+    },
+    {
+      "player": "Marcus Tavernier",
+      "shots": 10
+    },
+    {
+      "player": "Mateus Fernandes",
+      "shots": 10
+    },
+    {
+      "player": "Omari Hutchinson",
+      "shots": 10
+    },
+    {
+      "player": "Pedro Porro",
+      "shots": 10
+    },
+    {
+      "player": "Anthony Gordon",
+      "shots": 9
+    },
+    {
+      "player": "Declan Rice",
+      "shots": 9
+    },
+    {
+      "player": "Georginio Rutter",
+      "shots": 9
+    },
+    {
+      "player": "João Pedro",
+      "shots": 9
+    },
+    {
+      "player": "Jørgen Strand Larsen",
+      "shots": 9
+    },
+    {
+      "player": "Liam Delap",
+      "shots": 9
+    },
+    {
+      "player": "Mikel Merino",
+      "shots": 9
+    },
+    {
+      "player": "Amad Diallo Traore",
+      "shots": 8
+    },
+    {
+      "player": "Andreas Pereira",
+      "shots": 8
+    },
+    {
+      "player": "Anthony Elanga",
+      "shots": 8
+    },
+    {
+      "player": "Bukayo Saka",
+      "shots": 8
+    },
+    {
+      "player": "Dominic Calvert-Lewin",
+      "shots": 8
+    },
+    {
+      "player": "Evanilson",
+      "shots": 8
+    },
+    {
+      "player": "Ismaila Sarr",
+      "shots": 8
+    },
+    {
+      "player": "Jhon Durán",
+      "shots": 8
+    },
+    {
+      "player": "Kai Havertz",
+      "shots": 8
+    },
+    {
+      "player": "Kevin De Bruyne",
+      "shots": 8
+    },
+    {
+      "player": "Mohammed Kudus",
+      "shots": 8
+    },
+    {
+      "player": "Morgan Rogers",
+      "shots": 8
+    },
+    {
+      "player": "Noni Madueke",
+      "shots": 8
+    },
+    {
+      "player": "Omar Marmoush",
+      "shots": 8
+    },
+    {
+      "player": "Yankuba Minteh",
+      "shots": 8
+    },
+    {
+      "player": "Cody Gakpo",
+      "shots": 7
+    },
+    {
+      "player": "Daniel Muñoz",
+      "shots": 7
+    },
+    {
+      "player": "Darwin Núñez",
+      "shots": 7
+    },
+    {
+      "player": "Dejan Kulusevski",
+      "shots": 7
+    },
+    {
+      "player": "Diogo Jota",
+      "shots": 7
+    },
+    {
+      "player": "Dominik Szoboszlai",
+      "shots": 7
+    },
+    {
+      "player": "Emile Smith-Rowe",
+      "shots": 7
+    },
+    {
+      "player": "Harry Wilson",
+      "shots": 7
+    },
+    {
+      "player": "Neco Williams",
+      "shots": 7
+    },
+    {
+      "player": "Pape Sarr",
+      "shots": 7
+    },
+    {
+      "player": "Paul Onuachu",
+      "shots": 7
+    },
+    {
+      "player": "Rayan Ait Nouri",
+      "shots": 7
+    },
+    {
+      "player": "Sandro Tonali",
+      "shots": 7
+    },
+    {
+      "player": "Son Heung-Min",
+      "shots": 7
+    },
+    {
+      "player": "Tomas Soucek",
+      "shots": 7
+    },
+    {
+      "player": "Alexis Mac Allister",
+      "shots": 6
+    },
+    {
+      "player": "Carlos Alcaraz",
+      "shots": 6
+    },
+    {
+      "player": "Christopher Nkunku",
+      "shots": 6
+    },
+    {
+      "player": "David Brooks",
+      "shots": 6
+    },
+    {
+      "player": "Eddie Nketiah",
+      "shots": 6
+    },
+    {
+      "player": "Elliot Anderson",
+      "shots": 6
+    },
+    {
+      "player": "Gonçalo Guedes",
+      "shots": 6
+    },
+    {
+      "player": "Ibrahima Konaté",
+      "shots": 6
+    },
+    {
+      "player": "Idrissa Gueye",
+      "shots": 6
+    },
+    {
+      "player": "Iliman Ndiaye",
+      "shots": 6
+    },
+    {
+      "player": "Ilkay Gündogan",
+      "shots": 6
+    },
+    {
+      "player": "Jack Clarke",
+      "shots": 6
+    },
+    {
+      "player": "Jamie Vardy",
+      "shots": 6
+    },
+    {
+      "player": "Joachim Andersen",
+      "shots": 6
+    },
+    {
+      "player": "Joshua Zirkzee",
+      "shots": 6
+    },
+    {
+      "player": "João Gomes",
+      "shots": 6
+    },
+    {
+      "player": "Kaoru Mitoma",
+      "shots": 6
+    },
+    {
+      "player": "Manuel Akanji",
+      "shots": 6
+    },
+    {
+      "player": "Manuel Ugarte",
+      "shots": 6
+    },
+    {
+      "player": "Marcus Rashford",
+      "shots": 6
+    },
+    {
+      "player": "Pablo Sarabia",
+      "shots": 6
+    },
+    {
+      "player": "Yasin Ayari",
+      "shots": 6
+    },
+    {
+      "player": "Adam Armstrong",
+      "shots": 5
+    },
+    {
+      "player": "Bernardo Silva",
+      "shots": 5
+    },
+    {
+      "player": "Bilal El Khannouss",
+      "shots": 5
+    },
+    {
+      "player": "Christian Nørgaard",
+      "shots": 5
+    },
+    {
+      "player": "Gabriel",
+      "shots": 5
+    },
+    {
+      "player": "Harvey Elliott",
+      "shots": 5
+    },
+    {
+      "player": "Jack Harrison",
+      "shots": 5
+    },
+    {
+      "player": "Jacob Murphy",
+      "shots": 5
+    },
+    {
+      "player": "Jaden Philogene-Bidace",
+      "shots": 5
+    },
+    {
+      "player": "James Justin",
+      "shots": 5
+    },
+    {
+      "player": "James Maddison",
+      "shots": 5
+    },
+    {
+      "player": "Jean-Philippe Mateta",
+      "shots": 5
+    },
+    {
+      "player": "Jefferson Lerma",
+      "shots": 5
+    },
+    {
+      "player": "Joelinton",
+      "shots": 5
+    },
+    {
+      "player": "Jéremy Doku",
+      "shots": 5
+    },
+    {
+      "player": "Kenny Tete",
+      "shots": 5
+    },
+    {
+      "player": "Lucas Paquetá",
+      "shots": 5
+    },
+    {
+      "player": "Marc Cucurella",
+      "shots": 5
+    },
+    {
+      "player": "Marco Asensio",
+      "shots": 5
+    },
+    {
+      "player": "Martin Odegaard",
+      "shots": 5
+    },
+    {
+      "player": "Mason Mount",
+      "shots": 5
+    },
+    {
+      "player": "Matthew Cash",
+      "shots": 5
+    },
+    {
+      "player": "Maxence Lacroix",
+      "shots": 5
+    },
+    {
+      "player": "Mikkel Damsgaard",
+      "shots": 5
+    },
+    {
+      "player": "Patson Daka",
+      "shots": 5
+    },
+    {
+      "player": "Phil Foden",
+      "shots": 5
+    },
+    {
+      "player": "Ryan Christie",
+      "shots": 5
+    },
+    {
+      "player": "Simon Adingra",
+      "shots": 5
+    },
+    {
+      "player": "Trent Alexander-Arnold",
+      "shots": 5
+    },
+    {
+      "player": "Abdoulaye Doucouré",
+      "shots": 4
+    },
+    {
+      "player": "Andrew Robertson",
+      "shots": 4
+    },
+    {
+      "player": "Beto",
+      "shots": 4
+    },
+    {
+      "player": "Brennan Johnson",
+      "shots": 4
+    },
+    {
+      "player": "Carlos Baleba",
+      "shots": 4
+    },
+    {
+      "player": "Crysencio Summerville",
+      "shots": 4
+    },
+    {
+      "player": "Curtis Jones",
+      "shots": 4
+    },
+    {
+      "player": "Dan Burn",
+      "shots": 4
+    },
+    {
+      "player": "Emerson",
+      "shots": 4
+    },
+    {
+      "player": "Estupiñán",
+      "shots": 4
+    },
+    {
+      "player": "Ethan Nwaneri",
+      "shots": 4
+    },
+    {
+      "player": "Facundo Buonanotte",
+      "shots": 4
+    },
+    {
+      "player": "Harry Maguire",
+      "shots": 4
+    },
+    {
+      "player": "Ian Maatsen",
+      "shots": 4
+    },
+    {
+      "player": "Jack Hinshelwood",
+      "shots": 4
+    },
+    {
+      "player": "Jordan Ayew",
+      "shots": 4
+    },
+    {
+      "player": "Josko Gvardiol",
+      "shots": 4
+    },
+    {
+      "player": "Leon Bailey",
+      "shots": 4
+    },
+    {
+      "player": "Lucas Bergvall",
+      "shots": 4
+    },
+    {
+      "player": "Luis Sinisterra",
+      "shots": 4
+    },
+    {
+      "player": "Michail Antonio",
+      "shots": 4
+    },
+    {
+      "player": "Milos Kerkez",
+      "shots": 4
+    },
+    {
+      "player": "Moisés Caicedo",
+      "shots": 4
+    },
+    {
+      "player": "Nathan Broadhead",
+      "shots": 4
+    },
+    {
+      "player": "Pau Torres",
+      "shots": 4
+    },
+    {
+      "player": "Ryan Yates",
+      "shots": 4
+    },
+    {
+      "player": "Rúben Dias",
+      "shots": 4
+    },
+    {
+      "player": "Sasa Lukic",
+      "shots": 4
+    },
+    {
+      "player": "Vitaly Janelt",
+      "shots": 4
+    },
+    {
+      "player": "Wilfred Ndidi",
+      "shots": 4
+    },
+    {
+      "player": "Wilson Odobert",
+      "shots": 4
+    },
+    {
+      "player": "Abdul Fatawu",
+      "shots": 3
+    },
+    {
+      "player": "Adama Traoré",
+      "shots": 3
+    },
+    {
+      "player": "Alex Scott",
+      "shots": 3
+    },
+    {
+      "player": "Bruno Guimarães",
+      "shots": 3
+    },
+    {
+      "player": "Carlos Soler",
+      "shots": 3
+    },
+    {
+      "player": "Cristian Romero",
+      "shots": 3
+    },
+    {
+      "player": "Daichi Kamada",
+      "shots": 3
+    },
+    {
+      "player": "Dominic Solanke",
+      "shots": 3
+    },
+    {
+      "player": "Dwight McNeil",
+      "shots": 3
+    },
+    {
+      "player": "Enzo Fernández",
+      "shots": 3
+    },
+    {
+      "player": "Fabian Schär",
+      "shots": 3
+    },
+    {
+      "player": "Jacob Ramsey",
+      "shots": 3
+    },
+    {
+      "player": "Jadon Sancho",
+      "shots": 3
+    },
+    {
+      "player": "Jan Paul van Hecke",
+      "shots": 3
+    },
+    {
+      "player": "Jean-Ricner Bellegarde",
+      "shots": 3
+    },
+    {
+      "player": "Jota Silva",
+      "shots": 3
+    },
+    {
+      "player": "Kalvin Phillips",
+      "shots": 3
+    },
+    {
+      "player": "Kamaldeen Sulemana",
+      "shots": 3
+    },
+    {
+      "player": "Konstantinos Mavropanos",
+      "shots": 3
+    },
+    {
+      "player": "Levi Colwill",
+      "shots": 3
+    },
+    {
+      "player": "Lewis Cook",
+      "shots": 3
+    },
+    {
+      "player": "Marc Guehi",
+      "shots": 3
+    },
+    {
+      "player": "Mario Lemina",
+      "shots": 3
+    },
+    {
+      "player": "Mathys Tel",
+      "shots": 3
+    },
+    {
+      "player": "Mats Wieffer",
+      "shots": 3
+    },
+    {
+      "player": "Matt O'Riley",
+      "shots": 3
+    },
+    {
+      "player": "Murillo",
+      "shots": 3
+    },
+    {
+      "player": "Noussair Mazraoui",
+      "shots": 3
+    },
+    {
+      "player": "Nélson Semedo",
+      "shots": 3
+    },
+    {
+      "player": "Orel Mangala",
+      "shots": 3
+    },
+    {
+      "player": "Rasmus Højlund",
+      "shots": 3
+    },
+    {
+      "player": "Ross Barkley",
+      "shots": 3
+    },
+    {
+      "player": "Ryan Gravenberch",
+      "shots": 3
+    },
+    {
+      "player": "Sammie Szmodics",
+      "shots": 3
+    },
+    {
+      "player": "Stephy Mavididi",
+      "shots": 3
+    },
+    {
+      "player": "Taylor Harwood-Bellis",
+      "shots": 3
+    },
+    {
+      "player": "Tosin Adarabioyo",
+      "shots": 3
+    },
+    {
+      "player": "Tyler Dibling",
+      "shots": 3
+    },
+    {
+      "player": "Virgil van Dijk",
+      "shots": 3
+    },
+    {
+      "player": "Vitalii Mykolenko",
+      "shots": 3
+    },
+    {
+      "player": "William Smallbone",
+      "shots": 3
+    },
+    {
+      "player": "Wout Faes",
+      "shots": 3
+    },
+    {
+      "player": "Youri Tielemans",
+      "shots": 3
+    },
+    {
+      "player": "Aaron Cresswell",
+      "shots": 2
+    },
+    {
+      "player": "Aaron Wan-Bissaka",
+      "shots": 2
+    },
+    {
+      "player": "Adam Wharton",
+      "shots": 2
+    },
+    {
+      "player": "Amadou Onana",
+      "shots": 2
+    },
+    {
+      "player": "Axel Disasi",
+      "shots": 2
+    },
+    {
+      "player": "Axel Tuanzebe",
+      "shots": 2
+    },
+    {
+      "player": "Ben Brereton Díaz",
+      "shots": 2
+    },
+    {
+      "player": "Bobby Reid",
+      "shots": 2
+    },
+    {
+      "player": "Calvin Bassey",
+      "shots": 2
+    },
+    {
+      "player": "Cameron Burgess",
+      "shots": 2
+    },
+    {
+      "player": "Chimuanya Ugochukwu",
+      "shots": 2
+    },
+    {
+      "player": "Christian Eriksen",
+      "shots": 2
+    },
+    {
+      "player": "Conor Chaplin",
+      "shots": 2
+    },
+    {
+      "player": "Dara O'Shea",
+      "shots": 2
+    },
+    {
+      "player": "Diego Gómez",
+      "shots": 2
+    },
+    {
+      "player": "Diogo Dalot",
+      "shots": 2
+    },
+    {
+      "player": "Donyell Malen",
+      "shots": 2
+    },
+    {
+      "player": "Edson Álvarez",
+      "shots": 2
+    },
+    {
+      "player": "Emmanuel Agbadou",
+      "shots": 2
+    },
+    {
+      "player": "Enes Ünal",
+      "shots": 2
+    },
+    {
+      "player": "Ethan Pinnock",
+      "shots": 2
+    },
+    {
+      "player": "Evan Ferguson",
+      "shots": 2
+    },
+    {
+      "player": "Gabriel Jesus",
+      "shots": 2
+    },
+    {
+      "player": "George Hirst",
+      "shots": 2
+    },
+    {
+      "player": "Issa Diop",
+      "shots": 2
+    },
+    {
+      "player": "Jack Grealish",
+      "shots": 2
+    },
+    {
+      "player": "Jack Taylor",
+      "shots": 2
+    },
+    {
+      "player": "Jacob Greaves",
+      "shots": 2
+    },
+    {
+      "player": "James Garner",
+      "shots": 2
+    },
+    {
+      "player": "Jean-Clair Todibo",
+      "shots": 2
+    },
+    {
+      "player": "Jens Cajuste",
+      "shots": 2
+    },
+    {
+      "player": "Lewis Hall",
+      "shots": 2
+    },
+    {
+      "player": "Lewis Miley",
+      "shots": 2
+    },
+    {
+      "player": "Lisandro Martínez",
+      "shots": 2
+    },
+    {
+      "player": "Luke Thomas",
+      "shots": 2
+    },
+    {
+      "player": "Mads Roerslev",
+      "shots": 2
+    },
+    {
+      "player": "Marshall Munetsi",
+      "shots": 2
+    },
+    {
+      "player": "Matheus Nunes",
+      "shots": 2
+    },
+    {
+      "player": "Mathias Jensen",
+      "shots": 2
+    },
+    {
+      "player": "Matt Doherty",
+      "shots": 2
+    },
+    {
+      "player": "Max Kilman",
+      "shots": 2
+    },
+    {
+      "player": "Niclas Füllkrug",
+      "shots": 2
+    },
+    {
+      "player": "Nico O'Reilly",
+      "shots": 2
+    },
+    {
+      "player": "Nicolás Domínguez",
+      "shots": 2
+    },
+    {
+      "player": "Nikola Milenkovic",
+      "shots": 2
+    },
+    {
+      "player": "Oliver Skipp",
+      "shots": 2
+    },
+    {
+      "player": "Patrick Dorgu",
+      "shots": 2
+    },
+    {
+      "player": "Ramón Sosa",
+      "shots": 2
+    },
+    {
+      "player": "Reiss Nelson",
+      "shots": 2
+    },
+    {
+      "player": "Renato Veiga",
+      "shots": 2
+    },
+    {
+      "player": "Rodrigo Bentancur",
+      "shots": 2
+    },
+    {
+      "player": "Sean Longstaff",
+      "shots": 2
+    },
+    {
+      "player": "Sepp van den Berg",
+      "shots": 2
+    },
+    {
+      "player": "Taiwo Awoniyi",
+      "shots": 2
+    },
+    {
+      "player": "Thomas Partey",
+      "shots": 2
+    },
+    {
+      "player": "Timothy Castagne",
+      "shots": 2
+    },
+    {
+      "player": "Tom Cairney",
+      "shots": 2
+    },
+    {
+      "player": "Tommy Doyle",
+      "shots": 2
+    },
+    {
+      "player": "Trevoh Chalobah",
+      "shots": 2
+    },
+    {
+      "player": "Tyler Adams",
+      "shots": 2
+    },
+    {
+      "player": "Will Hughes",
+      "shots": 2
+    },
+    {
+      "player": "Yehor Yarmolyuk",
+      "shots": 2
+    },
+    {
+      "player": "Álex Moreno",
+      "shots": 2
+    },
+    {
+      "player": "Abduqodir Khusanov",
+      "shots": 1
+    },
+    {
+      "player": "Adam Lallana",
+      "shots": 1
+    },
+    {
+      "player": "Adam Smith",
+      "shots": 1
+    },
+    {
+      "player": "Alphonse Areola",
+      "shots": 1
+    },
+    {
+      "player": "André",
+      "shots": 1
+    },
+    {
+      "player": "Antonee Robinson",
+      "shots": 1
+    },
+    {
+      "player": "Antony",
+      "shots": 1
+    },
+    {
+      "player": "Archie Gray",
+      "shots": 1
+    },
+    {
+      "player": "Armel Bella Kotchap",
+      "shots": 1
+    },
+    {
+      "player": "Ashley Young",
+      "shots": 1
+    },
+    {
+      "player": "Ayden Heaven",
+      "shots": 1
+    },
+    {
+      "player": "Ben Chilwell",
+      "shots": 1
+    },
+    {
+      "player": "Boubacar Kamara",
+      "shots": 1
+    },
+    {
+      "player": "Boubakary Soumare",
+      "shots": 1
+    },
+    {
+      "player": "Brajan Gruda",
+      "shots": 1
+    },
+    {
+      "player": "Callum Hudson-Odoi",
+      "shots": 1
+    },
+    {
+      "player": "Callum Wilson",
+      "shots": 1
+    },
+    {
+      "player": "Carlos Forbs",
+      "shots": 1
+    },
+    {
+      "player": "Casemiro",
+      "shots": 1
+    },
+    {
+      "player": "Cheick Oumar Doucoure",
+      "shots": 1
+    },
+    {
+      "player": "Conor Bradley",
+      "shots": 1
+    },
+    {
+      "player": "Craig Dawson",
+      "shots": 1
+    },
+    {
+      "player": "Daniel Jebbison",
+      "shots": 1
+    },
+    {
+      "player": "Daniel Podence",
+      "shots": 1
+    },
+    {
+      "player": "Danny Ings",
+      "shots": 1
+    },
+    {
+      "player": "Djed Spence",
+      "shots": 1
+    },
+    {
+      "player": "Ezri Konsa Ngoyo",
+      "shots": 1
+    },
+    {
+      "player": "Fabio Carvalho",
+      "shots": 1
+    },
+    {
+      "player": "Flynn Downes",
+      "shots": 1
+    },
+    {
+      "player": "Guido Rodríguez",
+      "shots": 1
+    },
+    {
+      "player": "Harry Winks",
+      "shots": 1
+    },
+    {
+      "player": "Hee-Chan Hwang",
+      "shots": 1
+    },
+    {
+      "player": "Ibrahim Sangare",
+      "shots": 1
+    },
+    {
+      "player": "Illia Zabarnyi",
+      "shots": 1
+    },
+    {
+      "player": "Iyenoma Destiny Udogie",
+      "shots": 1
+    },
+    {
+      "player": "Jake O'Brien",
+      "shots": 1
+    },
+    {
+      "player": "Jakub Kiwior",
+      "shots": 1
+    },
+    {
+      "player": "James McAtee",
+      "shots": 1
+    },
+    {
+      "player": "James Tarkowski",
+      "shots": 1
+    },
+    {
+      "player": "James Ward-Prowse",
+      "shots": 1
+    },
+    {
+      "player": "Jannik Vestergaard",
+      "shots": 1
+    },
+    {
+      "player": "Jarrad Branthwaite",
+      "shots": 1
+    },
+    {
+      "player": "Jeffrey Schlupp",
+      "shots": 1
+    },
+    {
+      "player": "Jesper Lindstrom",
+      "shots": 1
+    },
+    {
+      "player": "Joe Ayodele-Aribo",
+      "shots": 1
+    },
+    {
+      "player": "Joe Willock",
+      "shots": 1
+    },
+    {
+      "player": "John McGinn",
+      "shots": 1
+    },
+    {
+      "player": "Jorge Cuenca",
+      "shots": 1
+    },
+    {
+      "player": "João Félix",
+      "shots": 1
+    },
+    {
+      "player": "Joël Veltman",
+      "shots": 1
+    },
+    {
+      "player": "Justin Devenny",
+      "shots": 1
+    },
+    {
+      "player": "Kasey McAteer",
+      "shots": 1
+    },
+    {
+      "player": "Kepa",
+      "shots": 1
+    },
+    {
+      "player": "Kevin Danso",
+      "shots": 1
+    },
+    {
+      "player": "Kieran Trippier",
+      "shots": 1
+    },
+    {
+      "player": "Kiernan Dewsbury-Hall",
+      "shots": 1
+    },
+    {
+      "player": "Kobbie Mainoo",
+      "shots": 1
+    },
+    {
+      "player": "Kristoffer Ajer",
+      "shots": 1
+    },
+    {
+      "player": "Leif Davis",
+      "shots": 1
+    },
+    {
+      "player": "Lewis Orford",
+      "shots": 1
+    },
+    {
+      "player": "Lloyd Kelly",
+      "shots": 1
+    },
+    {
+      "player": "Luke Shaw",
+      "shots": 1
+    },
+    {
+      "player": "Malo Gusto",
+      "shots": 1
+    },
+    {
+      "player": "Michael Kayode",
+      "shots": 1
+    },
+    {
+      "player": "Michael Keane",
+      "shots": 1
+    },
+    {
+      "player": "Miguel Almirón",
+      "shots": 1
+    },
+    {
+      "player": "Mikey Moore",
+      "shots": 1
+    },
+    {
+      "player": "Nathan Butler-Oyedeji",
+      "shots": 1
+    },
+    {
+      "player": "Nathan Patterson",
+      "shots": 1
+    },
+    {
+      "player": "Nico González",
+      "shots": 1
+    },
+    {
+      "player": "Ola Aina",
+      "shots": 1
+    },
+    {
+      "player": "Oliver Scarles",
+      "shots": 1
+    },
+    {
+      "player": "Radu Dragusin",
+      "shots": 1
+    },
+    {
+      "player": "Raheem Sterling",
+      "shots": 1
+    },
+    {
+      "player": "Reece James",
+      "shots": 1
+    },
+    {
+      "player": "Riccardo Calafiori",
+      "shots": 1
+    },
+    {
+      "player": "Richarlison",
+      "shots": 1
+    },
+    {
+      "player": "Rico Lewis",
+      "shots": 1
+    },
+    {
+      "player": "Ryan Manning",
+      "shots": 1
+    },
+    {
+      "player": "Ryan Sessegnon",
+      "shots": 1
+    },
+    {
+      "player": "Sven Botman",
+      "shots": 1
+    },
+    {
+      "player": "Takehiro Tomiyasu",
+      "shots": 1
+    },
+    {
+      "player": "Tim Iroegbunam",
+      "shots": 1
+    },
+    {
+      "player": "Toti",
+      "shots": 1
+    },
+    {
+      "player": "Tyrick Mitchell",
+      "shots": 1
+    },
+    {
+      "player": "Vladimir Coufal",
+      "shots": 1
+    },
+    {
+      "player": "William Saliba",
+      "shots": 1
+    },
+    {
+      "player": "Willian",
+      "shots": 1
+    },
+    {
+      "player": "Willy Boly",
+      "shots": 1
+    },
+    {
+      "player": "Yukinari Sugawara",
+      "shots": 1
+    },
+    {
+      "player": "Yves Bissouma",
+      "shots": 1
+    }
+  ]
+}
