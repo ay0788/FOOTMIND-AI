@@ -39,8 +39,8 @@ A goal tells you **what happened**. An expected-goals model helps describe **the
 ##  Explore the platform
 
 <table>
-<tr><td width="50%"><h3>📊 Football intelligence</h3>Analyze shooting volume, cumulative/average xG, individual and collective performance, temporal patterns and game situations.</td><td width="50%"><h3>🗺️ Shot intelligence</h3>Understand where shots originate on the pitch, which regions create higher-quality chances, and how position relates to xG.</td></tr>
-<tr><td><h3>🧠 Predictive xG</h3>Compare Linear Regression, Random Forest and Gradient Boosting to approximate <code>understat_xg</code> from pre-shot features.</td><td><h3>🕸️ Knowledge Explorer</h3>Explore players, teams, matches, shots, situations and zones through Neo4j graph relationships and predefined Cypher questions.</td></tr>
+<tr><td width="50%"><h3> Football intelligence</h3>Analyze shooting volume, cumulative/average xG, individual and collective performance, temporal patterns and game situations.</td><td width="50%"><h3> Shot intelligence</h3>Understand where shots originate on the pitch, which regions create higher-quality chances, and how position relates to xG.</td></tr>
+<tr><td><h3> Predictive xG</h3>Compare Linear Regression, Random Forest and Gradient Boosting to approximate <code>understat_xg</code> from pre-shot features.</td><td><h3> Knowledge Explorer</h3>Explore players, teams, matches, shots, situations and zones through Neo4j graph relationships and predefined Cypher questions.</td></tr>
 </table>
 
 ### Shot exploration — visual concept
