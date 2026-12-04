@@ -20,7 +20,7 @@
 
 ---
 
-## 🎯 The idea
+##  The idea
 
 A goal tells you **what happened**. An expected-goals model helps describe **the quality of the chance**. A knowledge graph helps uncover **how players, teams, matches and shots are connected**.
 
@@ -36,7 +36,7 @@ A goal tells you **what happened**. An expected-goals model helps describe **the
 
 *The sample size is a project specification, not a claim that the current local dataset has been freshly revalidated. Statistics and model scores should be reported from actual generated outputs.*
 
-## ✨ Explore the platform
+##  Explore the platform
 
 <table>
 <tr><td width="50%"><h3>📊 Football intelligence</h3>Analyze shooting volume, cumulative/average xG, individual and collective performance, temporal patterns and game situations.</td><td width="50%"><h3>🗺️ Shot intelligence</h3>Understand where shots originate on the pitch, which regions create higher-quality chances, and how position relates to xG.</td></tr>
@@ -60,7 +60,7 @@ A goal tells you **what happened**. An expected-goals model helps describe **the
 
 > We intentionally do **not** publish guessed model scores. Insert measured results only after evaluating the trained models on the documented held-out fixtures.
 
-## 🧩 System architecture
+##  System architecture
 
 ![FootMind AI architecture diagram](docs/readme-assets/architecture.svg)
 
@@ -80,7 +80,7 @@ flowchart TB
     H --> I
 ```
 
-## 🗂️ Data & methodology
+##  Data & methodology
 
 **Source:** [Understat historical data distributed by xGTables](https://www.xgtables.io/understat-archive/premier-league/2024-25/). xGTables is an independent archive distributor, not the official Understat service.
 
@@ -103,7 +103,7 @@ The academic specification targets a reproducible sample of **1,500 shots** (fix
 
 </details>
 
-## 🕸️ Connected football knowledge
+##  Connected football knowledge
 
 ![Conceptual football graph](docs/readme-assets/knowledge-graph-concept.svg)
 
@@ -132,7 +132,7 @@ LIMIT 10;
 
 The repository also contains a dedicated graph importer and a Knowledge Explorer page; graph-based results require a running Neo4j database populated with the project dataset.
 
-## 🚀 Getting started
+##  Getting started
 
 > These instructions distinguish the parts visible in the repository from the parts requiring local configuration. The root `app/app.py` on the inspected `main` revision is empty, so running it does **not** currently provide a verified full multi-page launcher. The graph explorer can be run directly as indicated below.
 
@@ -224,7 +224,7 @@ python -m pytest tests/ -v
 
 Some Neo4j integration tests require a running database; do not interpret skipped tests as executed integration coverage.
 
-## 📁 Repository map
+##  Repository map
 
 ```text
 FOOTMIND-AI/
@@ -247,13 +247,13 @@ FOOTMIND-AI/
 
 Selected technical references: [Knowledge Graph documentation](docs/knowledge_graph/) · [xG inference contract](docs/) · [Graph importer](src/graph/build_graph.py) · [Knowledge Explorer](app/pages/04_Knowledge_Explorer.py).
 
-## 🔬 Evaluation & trust
+##  Evaluation & trust
 
 **Prediction quality:** report MAE, RMSE, R² and diagnostic plots from genuine held-out fixtures. **Graph quality:** cross-check Neo4j aggregations against Pandas for the same sampled records. **Data quality:** document exclusions, unresolved assists, sample coverage, and reproducibility.
 
 **No invented benchmarks.** Real screenshots and model charts can be added to this README only after being captured from an executed application or saved evaluation run; the three SVG illustrations above are designed showcase graphics, not evidence.
 
-## 🚧 Enhancement directions
+##  Enhancement directions
 
 | Direction | Value | Reporting rule |
 |---|---|---|
@@ -265,7 +265,7 @@ Selected technical references: [Knowledge Graph documentation](docs/knowledge_gr
 
 These are improvement directions, not an assertion that each is deployed or verified.
 
-## 👥 The team
+##  The team
 
 | Contributor | Focus |
 |---|---|
@@ -276,7 +276,7 @@ These are improvement directions, not an assertion that each is deployed or veri
 
 *Developed as an academic Cognitive Computing and Knowledge Graphs project.*
 
-## 📚 References & acknowledgments
+##  References & acknowledgments
 
 - [Understat historical EPL 2024/25 archive — xGTables](https://www.xgtables.io/understat-archive/premier-league/2024-25/)
 - [Scikit-learn documentation](https://scikit-learn.org/stable/)
@@ -287,4 +287,4 @@ Historical football statistics are attributed to **Understat**, with **xGTables*
 
 ---
 
-<div align="center"><strong>FOOTMIND AI</strong><br/><sub>Understand the chance · Explore the connection · Explain the insight</sub></div>
+<div align="center"><strong>FOOTMIND AI - Made with LOVE by us</strong><br/><sub>Understand the chance · Explore the connection · Explain the insight</sub></div>
