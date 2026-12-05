@@ -3,7 +3,7 @@
 
 <img src="docs/readme-assets/hero.svg" alt="FootMind AI — football intelligence" width="100%" />
 
-# ⚽ FootMind AI
+# ⚽ FootMind AI ⚽
 ### Football analytics, predictive xG & connected knowledge
 
 **From shots to insights. From data to decisions.**
